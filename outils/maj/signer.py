@@ -14,7 +14,6 @@ s'arrête en erreur (une signature que les jeux refuseraient ne doit pas être p
 """
 import argparse
 import base64
-import binascii
 import hashlib
 import json
 import os
@@ -52,13 +51,10 @@ def manifeste(version, fichiers, date=None):
 
 def graine_du_secret(texte):
     """Le secret (base64 de 32 octets) → la graine, ou une erreur claire (sans jamais afficher le secret)."""
-    try:
-        g = base64.b64decode(texte.strip().encode("ascii"), validate=True)
-    except (ValueError, binascii.Error, UnicodeError):
-        g = b""
-    if len(g) != 32:
+    g = signature.graine_du_texte(texte)
+    if g is None:
         raise SystemExit(f"✖ le secret {SECRET} n'est pas une clé valide (attendu : 32 octets en base64, "
-                         "tels qu'affichés par outils/maj/creer_cle.py)")
+                         "comme ce qu'affiche `openssl rand -base64 32` ou outils/maj/creer_cle.py)")
     return g
 
 

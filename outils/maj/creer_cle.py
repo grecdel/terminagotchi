@@ -1,5 +1,16 @@
 #!/usr/bin/env python3
-"""Crée la paire de clés qui signe les mises à jour de Terminagotchi (Ed25519). À faire UNE fois, par le propriétaire.
+"""Crée la paire de clés qui signe les mises à jour de Terminagotchi (Ed25519) — AUTRE POSSIBILITÉ.
+
+LE PLUS SIMPLE (rien à installer ni à committer) : créer seulement le secret GitHub, la fabrication fait le reste
+(outils/maj/poser_cle_publique.py calcule la clé publique et l'écrit dans le jeu avant de compiler) :
+  1. ouvrir un terminal (sur Fedora : touche Super, taper « Terminal », Entrée) ;
+  2. taper : openssl rand -base64 32   puis Entrée ; une ligne de 44 caractères s'affiche (elle finit par « = ») ;
+  3. la copier (sélectionner, puis Ctrl+Maj+C) ;
+  4. sur GitHub : dépôt terminagotchi › Settings › Secrets and variables › Actions › New repository secret ;
+     Name : TGT_UPDATE_KEY · Secret : coller la ligne · Add secret ;
+  5. fermer le terminal (la ligne ne doit rester nulle part ailleurs que dans le secret).
+
+Ce script-ci fait la même chose autrement (il faut le dépôt cloné) :
 
     python3 outils/maj/creer_cle.py
 

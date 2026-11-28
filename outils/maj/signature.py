@@ -5,12 +5,26 @@ courbe sont ceux du jeu (pc/tg/maj_signature.py, qui ne sait que vérifier) : ce
 Remarque : ce code n'est pas « à temps constant » ; il ne tourne que sur la machine de fabrication, jamais chez les
 joueurs.
 """
+import base64
+import binascii
 import hashlib
 import os
 import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "pc"))
 from tg import maj_signature as ed  # noqa: E402
+
+
+def graine_du_texte(texte):
+    """Le texte du secret TGT_UPDATE_KEY → la graine (32 octets), ou None s'il est mal formé.
+    Espaces et retours à la ligne (même au milieu, copier-coller) sont retirés ; puis du base64 standard strict,
+    exactement 32 octets une fois décodé (ce que donne `openssl rand -base64 32` ou creer_cle.py)."""
+    try:
+        propre = "".join((texte or "").split())
+        g = base64.b64decode(propre.encode("ascii"), validate=True)
+    except (ValueError, binascii.Error, UnicodeError):
+        return None
+    return g if len(g) == 32 else None
 
 
 def _secret(graine):

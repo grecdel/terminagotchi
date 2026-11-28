@@ -24,6 +24,7 @@ de la fabrication du projet.
 
 | Fichier | Rôle |
 |---|---|
+| `poser_cle_publique.py` | à la fabrication : calcule la clé publique depuis le secret et l'écrit dans le jeu |
 | `creer_cle.py` | crée la paire de clés : affiche la clé privée **une fois** (à coller dans le secret), écrit la clé publique dans `pc/tg/maj_cle.py` et `app/src/maj/java/fr/terminagotchi/MajCle.kt` |
 | `signer.py` | fabrique `maj.json` et, si `TGT_UPDATE_KEY` est là, `maj.json.sig` |
 | `poser_version.py` | écrit le numéro de version dans le jeu PC avant de faire le `.pyz` |
@@ -31,12 +32,17 @@ de la fabrication du projet.
 
 ## Mettre la clé en place (une fois)
 
-```
-python3 outils/maj/creer_cle.py
-```
+Le plus simple : créer seulement le secret GitHub `TGT_UPDATE_KEY` avec la ligne donnée par
+`openssl rand -base64 32` (marche à suivre pas à pas : README, « Mettre à jour »). À chaque fabrication,
+`poser_cle_publique.py` en déduit la clé publique, l'affiche dans le journal (elle doit rester la même d'une fois à
+l'autre) et l'écrit dans le jeu avant de compiler l'APK stable, le `.pyz` et l'installeur Windows (jamais committée).
+Secret absent : clé vide, lien seulement. Secret mal formé : la fabrication s'arrête, sans afficher la valeur.
 
-puis : coller la clé privée affichée dans le secret GitHub `TGT_UPDATE_KEY`, committer les deux fichiers de la clé
-publique, envoyer sur `main`. Les versions fabriquées ensuite savent vérifier et installer.
+Autre possibilité : `python3 outils/maj/creer_cle.py` (affiche la clé privée une fois, écrit la clé publique dans le
+dépôt, à committer).
+
+Ni la version F-Droid, ni les essais, ni le jeu lancé depuis le code ne reçoivent la clé : seule `apk.yml` (envois sur
+`main`, jamais les pull requests) lit le secret.
 
 ## Ce qui n'a pas de mise à jour intégrée
 

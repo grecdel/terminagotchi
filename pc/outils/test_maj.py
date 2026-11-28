@@ -494,6 +494,79 @@ r2 = subprocess.run([sys.executable, str(RACINE / "outils/maj/creer_cle.py"), "-
 verifier(r2.returncode != 0 and "déjà" in (r2.stdout + r2.stderr) and
          re.search(r'CLE_PUBLIQUE = "([^"]*)"', (FAUX_DEPOT / "pc/tg/maj_cle.py").read_text(encoding="utf-8")).group(1) == publique,
          "relancé : refuse d'écraser la clé (il faut --remplacer)")
+# poser_cle_publique.py : la fabrication calcule la clé publique depuis le secret (le propriétaire n'a que le secret à créer)
+POSER = str(RACINE / "outils/maj/poser_cle_publique.py")
+
+
+def depot_vide(nom):
+    d = TMP / nom
+    for f in ("pc/tg/maj_cle.py", "app/src/maj/java/fr/terminagotchi/MajCle.kt"):
+        (d / f).parent.mkdir(parents=True, exist_ok=True)
+        (d / f).write_text(re.sub(r'CLE_PUBLIQUE = "[^"]*"', 'CLE_PUBLIQUE = ""', (RACINE / f).read_text(encoding="utf-8")), encoding="utf-8")
+    return d
+
+
+def cles_de(d):
+    return [re.search(r'CLE_PUBLIQUE = "([^"]*)"', (d / f).read_text(encoding="utf-8")).group(1)
+            for f in ("pc/tg/maj_cle.py", "app/src/maj/java/fr/terminagotchi/MajCle.kt")]
+
+
+def poser(d, secret):
+    e = dict(env)
+    if secret is not None:
+        e["TGT_UPDATE_KEY"] = secret
+    return subprocess.run([sys.executable, POSER, "--racine", str(d)], capture_output=True, text=True, env=e)
+
+
+d = depot_vide("pose_absent")
+r1, r2 = poser(d, None), poser(d, "  \n")
+verifier(r1.returncode == 0 and r2.returncode == 0 and cles_de(d) == ["", ""] and "laissée vide" in r1.stdout,
+         "poser_cle_publique.py SANS secret (absent ou vide) : rien d'écrit, clé vide, la fabrication continue")
+graine_p = os.urandom(32)
+attendue = base64.b64encode(signature.cle_publique(graine_p)).decode()
+b64 = base64.b64encode(graine_p).decode()
+d = depot_vide("pose_bon")
+r = poser(d, b64 + "\n")
+verifier(r.returncode == 0 and cles_de(d) == [attendue, attendue] and attendue in r.stdout and b64 not in r.stdout + r.stderr,
+         "secret valide : la même clé publique que signature.cle_publique, écrite dans les deux fichiers et affichée ; le secret jamais")
+d = depot_vide("pose_espaces")
+r = poser(d, "\n  " + b64[:20] + " \n" + b64[20:] + "\r\n\t")
+verifier(r.returncode == 0 and cles_de(d) == [attendue, attendue], "espaces et retours à la ligne en trop (copier-coller) : tolérés")
+r = poser(d, b64)
+verifier(r.returncode == 0 and cles_de(d) == [attendue, attendue], "relancé avec le même secret : rien ne change")
+r = poser(d, base64.b64encode(os.urandom(32)).decode())
+verifier(r.returncode != 0 and cles_de(d) == [attendue, attendue] and "ne va pas" in r.stderr,
+         "une clé publique déjà écrite qui ne va pas avec le secret : échec, rien de changé")
+mauvais_ok = True
+for mauvais in (base64.b64encode(os.urandom(31)).decode(), base64.b64encode(os.urandom(33)).decode(), "Faux-Secret-Du-Test-42",
+                b64[:-1], "é" * 44, base64.urlsafe_b64encode(b"\xff" * 32).decode()):
+    d = depot_vide("pose_mauvais")
+    r = poser(d, mauvais)
+    mauvais_ok = mauvais_ok and r.returncode != 0 and cles_de(d) == ["", ""] and mauvais not in r.stdout + r.stderr \
+        and "mal formé" in r.stderr and "openssl rand -base64 32" in r.stderr
+    shutil.rmtree(d)
+verifier(mauvais_ok, "secret mal formé (31 ou 33 octets, pas du base64, tronqué, base64 « url ») : ÉCHEC clair, rien d'écrit, valeur jamais affichée")
+if shutil.which("openssl"):
+    sortie = subprocess.run(["openssl", "rand", "-base64", "32"], capture_output=True, text=True).stdout
+    d = depot_vide("pose_openssl")
+    r = poser(d, sortie)
+    k = base64.b64encode(signature.cle_publique(base64.b64decode(sortie.strip()))).decode()
+    verifier(len(sortie.strip()) == 44 and sortie.strip().endswith("=") and r.returncode == 0 and cles_de(d) == [k, k],
+             "la ligne de `openssl rand -base64 32` (44 caractères, avec « = ») est acceptée telle quelle")
+else:
+    print("  (openssl absent : essai de `openssl rand -base64 32` sauté)")
+
+# l'étape de la fabrication, simulée : clé posée depuis le secret, puis manifeste signé, accepté par un jeu qui a cette clé
+d = depot_vide("pose_fabrication")
+poser(d, b64)
+cle_jeu = cles_de(d)[0]
+r = subprocess.run([sys.executable, str(RACINE / "outils/maj/signer.py"), "--version", "0.1.90", "--sortie", str(TMP / "dist_f"), str(NOUVEAU)],
+                   capture_output=True, text=True, env=dict(env, TGT_UPDATE_KEY=" " + b64 + "\n"))
+octets_f = (TMP / "dist_f" / "maj.json").read_bytes()
+sig_f = (TMP / "dist_f" / "maj.json.sig").read_text() if (TMP / "dist_f" / "maj.json.sig").is_file() else ""
+verifier(r.returncode == 0 and maj.decider("0.1.5", octets_f, sig_f, cle_jeu, "pyz")["etat"] == "verifiee" and b64 not in r.stdout + r.stderr,
+         "fabrication simulée (graine jetable) : clé posée depuis le secret, manifeste signé, accepté par le jeu")
+
 SORTIE = TMP / "dist"
 cmd = [sys.executable, str(RACINE / "outils/maj/signer.py"), "--version", "0.1.77", "--sortie", str(SORTIE), str(NOUVEAU), str(EXE)]
 r = subprocess.run(cmd, capture_output=True, text=True, env=env)
@@ -554,8 +627,12 @@ k1, k2 = re.search(r'CLE_PUBLIQUE = "([^"]*)"', kt).group(1), re.search(r'CLE_PU
 verifier(k1 == k2, f"la même clé publique pour le PC et Android ({'vide : pas encore de clé' if not k1 else 'présente'})")
 flux = (RACINE / ".github/workflows/apk.yml").read_text(encoding="utf-8")
 verifier("secrets.TGT_UPDATE_KEY" in flux and flux.count("TGT_UPDATE_KEY") >= 1 and "outils/maj/signer.py" in flux
-         and "outils/maj/poser_version.py" in flux and "-Pcanal=stable" in flux,
-         "la fabrication pose la version, fabrique le manifeste et lit la clé privée dans le secret TGT_UPDATE_KEY")
+         and "outils/maj/poser_version.py" in flux and "-Pcanal=stable" in flux
+         and flux.count("outils/maj/poser_cle_publique.py") == 3
+         and flux.index("poser_cle_publique.py") < flux.index("gradle assembleRelease")
+         and "pull_request" not in flux,
+         "la fabrication (jamais pour une pull request) pose la clé publique depuis le secret TGT_UPDATE_KEY avant de compiler, "
+         "pose la version, fabrique le manifeste")
 suspects = []
 for p in list((RACINE / "outils" / "maj").rglob("*")) + [RACINE / "pc/tg/maj.py", RACINE / "pc/tg/maj_cle.py", RACINE / ".github/workflows/apk.yml"]:
     if p.is_file() and re.search(r"BEGIN [A-Z ]*PRIVATE KEY", p.read_text(encoding="utf-8", errors="replace")):

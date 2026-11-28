@@ -205,6 +205,16 @@ que si sa signature est bonne (clé gardée par le projet), si elle est plus ré
 sont exactes ; sur PC l'ancienne version reste à côté (`tg maj retour`). La version F-Droid n'a pas cette fonction :
 F-Droid fait les mises à jour lui-même.
 
+*Pour le propriétaire du dépôt, une seule fois, pour que les mises à jour s'installent toutes seules* (sans cela, le
+jeu montre seulement le lien de téléchargement) :
+1. ouvrir un terminal (sur Fedora : touche Super, taper « Terminal », Entrée) ;
+2. taper `openssl rand -base64 32` puis Entrée : une ligne de 44 caractères s'affiche (elle finit par `=`) ;
+3. la copier (sélectionner, puis Ctrl+Maj+C) ;
+4. sur GitHub : ce dépôt → **Settings** → **Secrets and variables** → **Actions** → **New repository secret** ;
+   nom `TGT_UPDATE_KEY`, coller la ligne, **Add secret** ;
+5. fermer le terminal. La fabrication suivante en déduit toute seule la clé publique et signe les versions.
+   Ne jamais montrer cette ligne à personne ; si elle a fui, refaire un nouveau secret de la même façon.
+
 **Bon à savoir** : au début, seuls l'œuf et quelques commandes sont visibles, le reste se débloque petit à petit.
 Pour tout ouvrir d'un coup : `debloquer tout` (téléphone) ou `tg debloquer tout` (PC). Les commandes copiées-collées
 ne rapportent rien : il faut les taper.

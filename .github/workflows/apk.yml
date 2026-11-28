@@ -23,6 +23,15 @@ jobs:
         with:
           gradle-version: "8.9"
 
+      # La clé PUBLIQUE des mises à jour, calculée depuis le secret TGT_UPDATE_KEY (la clé privée, jamais affichée) et
+      # écrite dans le jeu avant de compiler (pc/tg/maj_cle.py, MajCle.kt ; jamais committée). Sans secret : clé vide,
+      # les jeux montrent seulement le lien. Secret mal formé : la fabrication s'arrête. (Cette fabrication ne tourne
+      # que sur main et à la main : jamais pour une pull request venue d'un fork.)
+      - name: Clé publique des mises à jour
+        env:
+          TGT_UPDATE_KEY: ${{ secrets.TGT_UPDATE_KEY }}
+        run: python3 outils/maj/poser_cle_publique.py
+
       # -Pcanal=stable : l'appli reçoit la mise à jour intégrée (app/src/maj, coupée par défaut ; outils/maj/LISEZMOI.md).
       # La version F-Droid (-Ppublication=fdroid) et les essais (apk-essai.yml) ne l'ont pas.
       - name: Compiler
@@ -64,7 +73,12 @@ jobs:
           python-version: "3.12"
       - name: Préparer (jeu .pyz, Python, icône)
         shell: pwsh
+        env:
+          TGT_UPDATE_KEY: ${{ secrets.TGT_UPDATE_KEY }}
+          PYTHONUTF8: "1"
         run: |
+          python outils/maj/poser_cle_publique.py
+          if ($LASTEXITCODE -ne 0) { exit 1 }
           python outils/maj/poser_version.py 0.1.${{ github.run_number }}
           python installeur/windows/preparer.py installeur/windows/build
       - name: Fabriquer l'installeur (Inno Setup)
@@ -129,6 +143,7 @@ jobs:
         env:
           TGT_UPDATE_KEY: ${{ secrets.TGT_UPDATE_KEY }}
         run: |
+          python3 outils/maj/poser_cle_publique.py
           python3 outils/maj/signer.py --version 0.1.${{ github.run_number }} --sortie publie/maj \
             publie/terminagotchi.apk publie/terminagotchi.pyz publie/terminagotchi-installeur.exe
       - name: Ajouter le manifeste à la publication
