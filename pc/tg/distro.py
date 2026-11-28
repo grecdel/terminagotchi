@@ -10,6 +10,7 @@ zypper) et le Linux virtuel du jeu (Windows). Mêmes règles dans l'appli : Dist
 """
 import json
 import os
+import pkgutil
 from pathlib import Path
 
 from .langue import t
@@ -20,7 +21,8 @@ _D = None
 def donnees():
     global _D
     if _D is None:
-        _D = json.loads((Path(__file__).with_name("distros.json")).read_text(encoding="utf-8"))
+        # pkgutil (comme les autres modules) : dans le .pyz, distros.json est DANS l'archive, pas sur le disque
+        _D = json.loads(pkgutil.get_data(__package__, "distros.json").decode("utf-8"))
     return _D
 
 
