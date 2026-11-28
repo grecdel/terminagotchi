@@ -54,6 +54,10 @@ serveur, dont le code est libre (`site/`).
   l'APK GitHub. C'est pour cela que je propose que F-Droid **signe avec sa propre clé** (fiche prête ainsi) ; la
   fiche demande aussi à F-Droid de retirer ce fichier avant de construire (`scandelete`). Pour l'APK GitHub, voir la
   question 3.
+- **Pas de mise à jour intégrée dans la version F-Droid** : les versions stables de GitHub savent chercher et
+  installer leur nouvelle version (coupé par défaut, `outils/maj/LISEZMOI.md`), mais F-Droid refuse les applis qui
+  se mettent à jour toutes seules. Avec `-Ppublication=fdroid`, ce code n'est pas compilé (`app/src/sansmaj/`), et
+  l'APK n'a ni la permission d'installer des applis ni le fournisseur de fichiers (vérifié avec `aapt`).
 - F-Droid peut signaler des « anti-fonctions » (étiquettes d'avertissement). Je n'en vois pas d'obligatoire ; au pire,
   ils pourraient demander de préciser que le compte en ligne est facultatif (c'est déjà écrit dans la description).
 

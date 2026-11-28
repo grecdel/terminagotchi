@@ -115,7 +115,8 @@ Les exploits dans chaque monde font rencontrer de nouvelles créatures et des va
 - 🗺 **La carte qui pousse** : ton vrai terrain dessiné en pixel art, qui se dévoile au fil de tes découvertes.
 - 🌍 **14 langues** : français, anglais, espagnol, allemand, italien, portugais, chinois, russe, japonais, hindi,
   arabe, bengali, indonésien, ourdou.
-- 📴 **Hors ligne** : le jeu se joue sans internet.
+- 📴 **Hors ligne** : le jeu se joue sans internet. La recherche des nouvelles versions est **coupée par défaut** ;
+  le jeu la propose une seule fois à l'adulte (voir « Mettre à jour » plus bas).
 - 🔒 **Sans risque** : sur téléphone, le jeu ne peut rien abîmer en dehors de son terrain de jeu ; la sauvegarde
   est protégée.
 - 🚫 **Aucun achat, aucune publicité.**
@@ -193,6 +194,16 @@ Depuis le code source : `git clone` ce dépôt, puis `python3 pc` dans le dossie
 fichier `.tgsauve` à copier où l'on veut (clé USB, autre ordinateur) ; `importer` la fait revenir comme une partie de
 plus, sans rien remplacer. Le jeu vérifie aussi ses fichiers à chaque lancement et répare doucement ce qui peut
 l'être (`tg verifier` pour le faire tout de suite).
+
+**Mettre à jour** : télécharger la nouvelle version et l'installer par-dessus suffit (la créature est gardée). Les
+versions stables de GitHub savent aussi le faire elles-mêmes, **si un adulte l'a permis** : c'est coupé par défaut, le
+jeu pose la question une seule fois (« Chercher les nouvelles versions du jeu sur internet ? Rien d'autre n'est
+envoyé. »), puis ⚙ Réglages → **Mises à jour** (téléphone), ⚙ Options ou `tg maj on` / `tg maj off` (PC).
+Quand c'est permis, le jeu lit au plus une fois par jour la page publique des versions de ce dépôt, sans compte ni
+identifiant, et rien d'autre n'est envoyé ; jamais pendant une séance de classe. Une nouvelle version n'est installée
+que si sa signature est bonne (clé gardée par le projet), si elle est plus récente, et si sa taille et son empreinte
+sont exactes ; sur PC l'ancienne version reste à côté (`tg maj retour`). La version F-Droid n'a pas cette fonction :
+F-Droid fait les mises à jour lui-même.
 
 **Bon à savoir** : au début, seuls l'œuf et quelques commandes sont visibles, le reste se débloque petit à petit.
 Pour tout ouvrir d'un coup : `debloquer tout` (téléphone) ou `tg debloquer tout` (PC). Les commandes copiées-collées

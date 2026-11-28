@@ -23,12 +23,15 @@ jobs:
         with:
           gradle-version: "8.9"
 
+      # -Pcanal=stable : l'appli reçoit la mise à jour intégrée (app/src/maj, coupée par défaut ; outils/maj/LISEZMOI.md).
+      # La version F-Droid (-Ppublication=fdroid) et les essais (apk-essai.yml) ne l'ont pas.
       - name: Compiler
-        run: gradle assembleRelease --stacktrace --no-daemon
+        run: gradle assembleRelease -Pcanal=stable --stacktrace --no-daemon
 
       - name: Préparer l'APK et la version PC
         run: |
           cp app/build/outputs/apk/release/app-release.apk terminagotchi.apk
+          python3 outils/maj/poser_version.py 0.1.${{ github.run_number }}
           python3 -m zipapp pc -c -o terminagotchi.pyz -p "/usr/bin/env python3"
 
       - name: Publier dans les Releases
@@ -40,6 +43,7 @@ jobs:
             📱 **terminagotchi.apk** : à ouvrir sur ton téléphone (Android te demandera d'autoriser l'installation : c'est normal).
             💻 **terminagotchi.pyz** : la version PC, à lancer avec `python3 terminagotchi.pyz`.
             🪟 **terminagotchi-installeur.exe** : Windows en un clic, sans rien installer d'autre (SmartScreen : « Informations complémentaires » puis « Exécuter quand même »).
+            🔏 **maj.json** (et **maj.json.sig**) : la liste signée des fichiers, pour la mise à jour depuis le jeu (coupée par défaut).
           files: |
             terminagotchi.apk
             terminagotchi.pyz
@@ -60,7 +64,9 @@ jobs:
           python-version: "3.12"
       - name: Préparer (jeu .pyz, Python, icône)
         shell: pwsh
-        run: python installeur/windows/preparer.py installeur/windows/build
+        run: |
+          python outils/maj/poser_version.py 0.1.${{ github.run_number }}
+          python installeur/windows/preparer.py installeur/windows/build
       - name: Fabriquer l'installeur (Inno Setup)
         shell: pwsh
         run: |
@@ -101,3 +107,36 @@ jobs:
           tag_name: v0.1.${{ github.run_number }}
           name: Terminagotchi 0.1.${{ github.run_number }}
           files: terminagotchi-installeur.exe
+
+  # La mise à jour depuis le jeu (outils/maj/LISEZMOI.md) : une fois les trois fichiers publiés, on les relit depuis la
+  # publication elle-même, et on ajoute maj.json (version, nom, taille et empreinte SHA-256 de chaque fichier) et sa
+  # signature Ed25519 maj.json.sig, faite avec la clé privée du secret TGT_UPDATE_KEY (jamais affichée).
+  # Sans ce secret : maj.json est publié SANS signature, la fabrication continue, et les jeux montrent seulement
+  # « nouvelle version disponible » avec le lien (ils n'installent rien qui ne soit pas signé).
+  manifeste:
+    needs: [apk, installeur-windows]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Relire les fichiers publiés
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download "v0.1.${{ github.run_number }}" --repo "${{ github.repository }}" --dir publie \
+            -p terminagotchi.apk -p terminagotchi.pyz -p terminagotchi-installeur.exe
+          ls -l publie
+      - name: Manifeste et signature
+        env:
+          TGT_UPDATE_KEY: ${{ secrets.TGT_UPDATE_KEY }}
+        run: |
+          python3 outils/maj/signer.py --version 0.1.${{ github.run_number }} --sortie publie/maj \
+            publie/terminagotchi.apk publie/terminagotchi.pyz publie/terminagotchi-installeur.exe
+      - name: Ajouter le manifeste à la publication
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v0.1.${{ github.run_number }}
+          name: Terminagotchi 0.1.${{ github.run_number }}
+          fail_on_unmatched_files: false
+          files: |
+            publie/maj/maj.json
+            publie/maj/maj.json.sig
