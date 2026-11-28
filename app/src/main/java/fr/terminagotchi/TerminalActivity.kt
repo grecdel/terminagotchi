@@ -355,6 +355,7 @@ class TerminalActivity : Activity() {
             rafraichir()
             if (::commandes.isInitialized && Recensement.aUnCompte(jeu)) commandes.sync(forcer = false, silencieux = true)
             if (::contenu.isInitialized) majObservatoire(null)
+            Maj.auLancement(this, jeu) { ecrire(it, Commandes.ROSE) }   // la question (une fois), puis une recherche par jour au plus
         }
     }
 
@@ -1036,6 +1037,8 @@ class TerminalActivity : Activity() {
         f.gros("🔊", t("ui.reg.son").removePrefix("🔊 "), "") { fermerFiche(); reglagesSon() }
         f.gros("🔤", t("ui.reg.confort").removePrefix("🔤 "), "") { fermerFiche(); ecrire(Confort.commande(jeu, emptyList()), Commandes.ROSE); appliquerConfort() }
         f.gros("🌍", t("ui.reg.langue").removePrefix("🌍 "), "") { fermerFiche(); ecrire(langue(null), Commandes.ROSE) }
+        // les mises à jour par internet (coupées par défaut ; absentes de la version F-Droid et des essais : Maj.kt)
+        if (Maj.DISPONIBLE) f.gros("🆕", Maj.ligneReglage(this), t("ui.maj.reg.aide")) { fermerFiche(); Maj.reglages(this, jeu) { ecrire(it, Commandes.ROSE) } }
     }
 
     /** L'assistance de l'adulte (idée 1, réglable depuis le 28 nov.) : les conseils pour l'adulte à côté. */
@@ -1695,6 +1698,11 @@ class TerminalActivity : Activity() {
                 ecrire(if (mot2 == null) Distro.ecran(jeu).joinToString("\n") else Distro.changer(jeu, mot2), Commandes.ROSE)
                 jeu.sauver()
                 rafraichir()
+                return
+            }
+            "maj" -> {                                   // la mise à jour depuis l'appli (Maj.kt ; coupée par défaut)
+                val mot2 = ligne.trim().split(Regex("\\s+")).getOrNull(1)?.lowercase()
+                Maj.commande(this, jeu, mot2) { ecrire(it, Commandes.ROSE) }.takeIf { it.isNotEmpty() }?.let { ecrire(it, Commandes.ROSE) }
                 return
             }
             "assistance" -> {                            // 28 nov. : l'assistance de l'adulte, aussi dans ⚙ Réglages

@@ -698,6 +698,8 @@ def menu_options(state, clav):
         print(" 14. " + t("conf.formes") + " : " + onoff(rc["formes"]))
         print(" 15. " + t("conf.calme") + " : " + onoff(rc["calme"]) + f" {DIM}({t('conf.calme.aide')}){RESET}")
         print(" 16. " + t("ui.reg.pur.pc", etat=onoff(cfg.get("affichage") == "pur")) + f" {DIM}({t('ui.reg.pur.aide')}){RESET}")
+        from . import maj
+        print(" 17. " + maj.ligne_reglage() + f" {DIM}({t('ui.maj.reg.aide')}){RESET}")
         sec("app.opt.grands")
         print(" 11. " + t("app.options.tout", etat=onoff(apparence.a_(st).get("tout"))))
         print(f"     {DIM}" + t("app.opt.tout.aide") + RESET)
@@ -754,6 +756,9 @@ def menu_options(state, clav):
         elif r == "16":                   # variante A « terminal pur » (pour les grands), sinon B « terminal + mission »
             core.modifier(lambda s: s["config"].update(affichage=None if s["config"].get("affichage") == "pur" else "pur"))
             msg = "✓ " + t("ui.pur.on.pc" if (core.load() or {}).get("config", {}).get("affichage") == "pur" else "ui.pur.off.pc")
+        elif r == "17":                   # les mises à jour par internet (coupées par défaut, maj.py)
+            from . import maj
+            msg = maj.menu(clav)
 
 
 def apercu_theme(th):
@@ -1180,7 +1185,7 @@ def veille():
 
 def aide():
     return "\n".join(langue.remplir(l, {}) for l in langue.liste("app.aide") + langue.liste("app.aide.histoire")
-                     + [t("env.aide"), t("cr.aide"), t("sat.aide"), t("aura.aide"), t("ent.aide"), t("esp.aide"), t("classe.aide.courte"), t("son.aide.courte"), "",
+                     + [t("env.aide"), t("cr.aide"), t("sat.aide"), t("aura.aide"), t("ent.aide"), t("esp.aide"), t("classe.aide.courte"), t("son.aide.courte"), t("ui.maj.aide"), "",
                         t("app.licences")])
 
 
@@ -1258,6 +1263,13 @@ def main():
         f = sur.noter_trace()
         print(RESET + t("core.sur.bug", fichier=sur.relatif(f) if f else "?"))
         print(t("bug.apres"))                  # idée 76 : une vraie panne du jeu → `tg bug` (un adulte relit et envoie)
+        try:                                   # une version tout juste installée qui plante : l'ancienne revient
+            from . import maj
+            retour = maj.apres_plantage()
+            if retour:
+                print(retour)
+        except Exception:                      # noqa: BLE001
+            pass
         raise SystemExit(1)
 
 
@@ -1284,6 +1296,10 @@ def _main():
         from . import sante
         for ligne in sante.textes(repares):
             print(ligne)
+    if mode in ("maj", "miseajour", "update"):  # tg maj … : la mise à jour depuis le jeu (maj.py ; coupée par défaut)
+        from . import maj
+        print(maj.commande(args[1:])[0])
+        return
     if mode == "prompt":                       # appelé par le shell : ne doit jamais gêner
         try:
             compagnon.prompt(etape)
@@ -1669,6 +1685,8 @@ def _main():
     # lancement (on va directement à « nouvelle partie »), ni pour --une-fois, le prompt ou les sous-commandes
     if (mode == "parties" or (not mode and not once and sys.stdin.isatty() and sys.stdout.isatty())) \
             and not parties.aucune():
+        from . import maj                      # la question (une seule fois) et l'annonce d'une nouvelle version
+        maj.au_lancement()
         if not accueil.menu():
             print(t("app.a_bientot"))
             return
@@ -1707,3 +1725,5 @@ def _main():
         print(t("app.mode_inconnu", mode=mode))
     else:
         fenetre(once)
+    from . import maj
+    maj.confirmer_demarrage()                  # une version tout juste installée est allée au bout : elle est adoptée

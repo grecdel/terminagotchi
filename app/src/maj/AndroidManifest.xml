@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ajouté à l'appli seulement dans les versions stables de GitHub (app/build.gradle.kts, -Pcanal=stable) : la mise à
+     jour depuis l'appli (Maj.kt). Absent de la version F-Droid (F-Droid met à jour lui-même) et des versions d'essai. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- pour proposer d'installer la nouvelle version téléchargée et vérifiée (Android demande toujours l'accord) -->
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+
+    <application>
+        <!-- prête à l'installeur d'Android, en lecture seule, le seul fichier de la mise à jour vérifiée -->
+        <provider
+            android:name=".MajFournisseur"
+            android:authorities="fr.terminagotchi.maj"
+            android:exported="false"
+            android:grantUriPermissions="true" />
+    </application>
+</manifest>

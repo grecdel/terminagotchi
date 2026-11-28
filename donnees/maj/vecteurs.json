@@ -1,0 +1,957 @@
+{
+ "note": "pc/outils/vecteurs_maj.py — clés d'essai PUBLIQUES (RFC 8032), jamais utilisées pour une vraie version",
+ "cle": "11qYAYKxCrfVS/7TyWQHOg7hcvPapiMlrwIaaPcHURo=",
+ "versions": [
+  {
+   "a": "0.1.10",
+   "b": "0.1.9",
+   "plus_recente": true
+  },
+  {
+   "a": "0.1.9",
+   "b": "0.1.10",
+   "plus_recente": false
+  },
+  {
+   "a": "0.1.9",
+   "b": "0.1.9",
+   "plus_recente": false
+  },
+  {
+   "a": "0.2.0",
+   "b": "0.1.999",
+   "plus_recente": true
+  },
+  {
+   "a": "1.0",
+   "b": "0.9.9",
+   "plus_recente": true
+  },
+  {
+   "a": "0.1",
+   "b": "0.1.0",
+   "plus_recente": false
+  },
+  {
+   "a": "0.1.0",
+   "b": "0.1",
+   "plus_recente": false
+  },
+  {
+   "a": "0.1.0.1",
+   "b": "0.1",
+   "plus_recente": true
+  },
+  {
+   "a": "0.1.123",
+   "b": "0.1.122",
+   "plus_recente": true
+  },
+  {
+   "a": "0.1.9-beta",
+   "b": "0.1.8",
+   "plus_recente": false
+  },
+  {
+   "a": "v0.1.9",
+   "b": "0.1.8",
+   "plus_recente": false
+  },
+  {
+   "a": "",
+   "b": "0.1",
+   "plus_recente": false
+  },
+  {
+   "a": "0.1.9",
+   "b": "",
+   "plus_recente": false
+  },
+  {
+   "a": "0.1.9 ",
+   "b": "0.1.8",
+   "plus_recente": false
+  },
+  {
+   "a": "0.1.9\n",
+   "b": "0.1.8",
+   "plus_recente": false
+  },
+  {
+   "a": "٠.١.٩",
+   "b": "0.1.8",
+   "plus_recente": false
+  },
+  {
+   "a": "0.1.9",
+   "b": "0.1.x",
+   "plus_recente": false
+  },
+  {
+   "a": "1",
+   "b": "0.1",
+   "plus_recente": false
+  },
+  {
+   "a": "0.01.10",
+   "b": "0.1.9",
+   "plus_recente": true
+  },
+  {
+   "a": "0.1.1234567890",
+   "b": "0.1.9",
+   "plus_recente": false
+  }
+ ],
+ "rfc8032": [
+  {
+   "cle": "d75a980182b10ab7d54bfed3c964073a0ee172f3daa62325af021a68f707511a",
+   "message": "",
+   "signature": "e5564300c360ac729086e2cc806e828a84877f1eb8e5d974d873e065224901555fb8821590a33bacc61e39701cf9b46bd25bf5f0595bbe24655141438e7a100b"
+  },
+  {
+   "cle": "3d4017c3e843895a92b70aa74d1b7ebc9c982ccf2ec4968cc0cd55f12af4660c",
+   "message": "72",
+   "signature": "92a009a9f0d4cab8720e820b5f642540a2b27b5416503f8fb3762223ebdb69da085ac1e43e15996e458f3613d0f11d8c387b2eaeb4302aeeb00d291612bb0c00"
+  },
+  {
+   "cle": "fc51cd8e6218a1a38da47ed00230f0580816ed13ba3303ac5deb911548908025",
+   "message": "af82",
+   "signature": "6291d657deec24024827e69c3abe01a30ce548a284743a445e3680d7db5ac3ac18ff9b538d16f290ae67f760984dc6594a7c15e9716ed28dc027beceea1ec40a"
+  }
+ ],
+ "decisions": [
+  {
+   "nom": "signé et plus récent (android) : on peut installer",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": 51234567,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  },\n  {\n   \"nom\": \"terminagotchi.pyz\",\n   \"taille\": 9123456,\n   \"sha256\": \"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\"\n  },\n  {\n   \"nom\": \"terminagotchi-installeur.exe\",\n   \"taille\": 23456789,\n   \"sha256\": \"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\"\n  }\n ]\n}\n",
+   "signature": "4VYffuIryo7KnQSPEyiPuiPwAQir51TI56iSUtPAQlHyjiWEaJ7iFX1x82BVubA5LCGl7Dv2JM/OjZgkg/wwCw==",
+   "cle": "11qYAYKxCrfVS/7TyWQHOg7hcvPapiMlrwIaaPcHURo=",
+   "forme": "android",
+   "attendu": {
+    "etat": "verifiee",
+    "version": "0.1.124",
+    "fichier": "terminagotchi.apk"
+   }
+  },
+  {
+   "nom": "signé et plus récent (pyz) : on peut installer",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": 51234567,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  },\n  {\n   \"nom\": \"terminagotchi.pyz\",\n   \"taille\": 9123456,\n   \"sha256\": \"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\"\n  },\n  {\n   \"nom\": \"terminagotchi-installeur.exe\",\n   \"taille\": 23456789,\n   \"sha256\": \"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\"\n  }\n ]\n}\n",
+   "signature": "4VYffuIryo7KnQSPEyiPuiPwAQir51TI56iSUtPAQlHyjiWEaJ7iFX1x82BVubA5LCGl7Dv2JM/OjZgkg/wwCw==",
+   "cle": "11qYAYKxCrfVS/7TyWQHOg7hcvPapiMlrwIaaPcHURo=",
+   "forme": "pyz",
+   "attendu": {
+    "etat": "verifiee",
+    "version": "0.1.124",
+    "fichier": "terminagotchi.pyz"
+   }
+  },
+  {
+   "nom": "signé et plus récent (windows) : on peut installer",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": 51234567,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  },\n  {\n   \"nom\": \"terminagotchi.pyz\",\n   \"taille\": 9123456,\n   \"sha256\": \"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\"\n  },\n  {\n   \"nom\": \"terminagotchi-installeur.exe\",\n   \"taille\": 23456789,\n   \"sha256\": \"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\"\n  }\n ]\n}\n",
+   "signature": "4VYffuIryo7KnQSPEyiPuiPwAQir51TI56iSUtPAQlHyjiWEaJ7iFX1x82BVubA5LCGl7Dv2JM/OjZgkg/wwCw==",
+   "cle": "11qYAYKxCrfVS/7TyWQHOg7hcvPapiMlrwIaaPcHURo=",
+   "forme": "windows",
+   "attendu": {
+    "etat": "verifiee",
+    "version": "0.1.124",
+    "fichier": "terminagotchi-installeur.exe"
+   }
+  },
+  {
+   "nom": "signé, même version : à jour",
+   "courante": "0.1.124",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": 51234567,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  },\n  {\n   \"nom\": \"terminagotchi.pyz\",\n   \"taille\": 9123456,\n   \"sha256\": \"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\"\n  },\n  {\n   \"nom\": \"terminagotchi-installeur.exe\",\n   \"taille\": 23456789,\n   \"sha256\": \"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\"\n  }\n ]\n}\n",
+   "signature": "4VYffuIryo7KnQSPEyiPuiPwAQir51TI56iSUtPAQlHyjiWEaJ7iFX1x82BVubA5LCGl7Dv2JM/OjZgkg/wwCw==",
+   "cle": "11qYAYKxCrfVS/7TyWQHOg7hcvPapiMlrwIaaPcHURo=",
+   "forme": "android",
+   "attendu": {
+    "etat": "a_jour",
+    "version": "0.1.124",
+    "fichier": null
+   }
+  },
+  {
+   "nom": "signé, version plus ANCIENNE que la nôtre : jamais de retour en arrière",
+   "courante": "0.1.200",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": 51234567,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  },\n  {\n   \"nom\": \"terminagotchi.pyz\",\n   \"taille\": 9123456,\n   \"sha256\": \"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\"\n  },\n  {\n   \"nom\": \"terminagotchi-installeur.exe\",\n   \"taille\": 23456789,\n   \"sha256\": \"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\"\n  }\n ]\n}\n",
+   "signature": "4VYffuIryo7KnQSPEyiPuiPwAQir51TI56iSUtPAQlHyjiWEaJ7iFX1x82BVubA5LCGl7Dv2JM/OjZgkg/wwCw==",
+   "cle": "11qYAYKxCrfVS/7TyWQHOg7hcvPapiMlrwIaaPcHURo=",
+   "forme": "android",
+   "attendu": {
+    "etat": "a_jour",
+    "version": "0.1.124",
+    "fichier": null
+   }
+  },
+  {
+   "nom": "signé, vieille version rejouée (0.1.5) : jamais de retour en arrière",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.5\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": 51234567,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  },\n  {\n   \"nom\": \"terminagotchi.pyz\",\n   \"taille\": 9123456,\n   \"sha256\": \"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\"\n  },\n  {\n   \"nom\": \"terminagotchi-installeur.exe\",\n   \"taille\": 23456789,\n   \"sha256\": \"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\"\n  }\n ]\n}\n",
+   "signature": "BysGCC+xjMxMASRvNc9YsxYyqRBpanEKqU0Gr5Qo30jhD8YtE4KH8fNdgBFkOjgnkKmncG+VLZ/8RCpEoJJVBw==",
+   "cle": "11qYAYKxCrfVS/7TyWQHOg7hcvPapiMlrwIaaPcHURo=",
+   "forme": "android",
+   "attendu": {
+    "etat": "a_jour",
+    "version": "0.1.5",
+    "fichier": null
+   }
+  },
+  {
+   "nom": "manifeste falsifié après la signature (empreinte changée) : refusé",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": 51234567,\n   \"sha256\": \"cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc\"\n  },\n  {\n   \"nom\": \"terminagotchi.pyz\",\n   \"taille\": 9123456,\n   \"sha256\": \"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\"\n  },\n  {\n   \"nom\": \"terminagotchi-installeur.exe\",\n   \"taille\": 23456789,\n   \"sha256\": \"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\"\n  }\n ]\n}\n",
+   "signature": "4VYffuIryo7KnQSPEyiPuiPwAQir51TI56iSUtPAQlHyjiWEaJ7iFX1x82BVubA5LCGl7Dv2JM/OjZgkg/wwCw==",
+   "cle": "11qYAYKxCrfVS/7TyWQHOg7hcvPapiMlrwIaaPcHURo=",
+   "forme": "android",
+   "attendu": {
+    "etat": "refusee",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "manifeste falsifié (version gonflée) : refusé",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.999\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": 51234567,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  },\n  {\n   \"nom\": \"terminagotchi.pyz\",\n   \"taille\": 9123456,\n   \"sha256\": \"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\"\n  },\n  {\n   \"nom\": \"terminagotchi-installeur.exe\",\n   \"taille\": 23456789,\n   \"sha256\": \"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\"\n  }\n ]\n}\n",
+   "signature": "4VYffuIryo7KnQSPEyiPuiPwAQir51TI56iSUtPAQlHyjiWEaJ7iFX1x82BVubA5LCGl7Dv2JM/OjZgkg/wwCw==",
+   "cle": "11qYAYKxCrfVS/7TyWQHOg7hcvPapiMlrwIaaPcHURo=",
+   "forme": "android",
+   "attendu": {
+    "etat": "refusee",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "un espace ajouté à la fin du manifeste : refusé",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": 51234567,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  },\n  {\n   \"nom\": \"terminagotchi.pyz\",\n   \"taille\": 9123456,\n   \"sha256\": \"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\"\n  },\n  {\n   \"nom\": \"terminagotchi-installeur.exe\",\n   \"taille\": 23456789,\n   \"sha256\": \"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\"\n  }\n ]\n}\n ",
+   "signature": "4VYffuIryo7KnQSPEyiPuiPwAQir51TI56iSUtPAQlHyjiWEaJ7iFX1x82BVubA5LCGl7Dv2JM/OjZgkg/wwCw==",
+   "cle": "11qYAYKxCrfVS/7TyWQHOg7hcvPapiMlrwIaaPcHURo=",
+   "forme": "android",
+   "attendu": {
+    "etat": "refusee",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "signature faite avec une AUTRE clé : refusé",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": 51234567,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  },\n  {\n   \"nom\": \"terminagotchi.pyz\",\n   \"taille\": 9123456,\n   \"sha256\": \"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\"\n  },\n  {\n   \"nom\": \"terminagotchi-installeur.exe\",\n   \"taille\": 23456789,\n   \"sha256\": \"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\"\n  }\n ]\n}\n",
+   "signature": "v6FEFPT0m7ivboesZRUnqP+dRmhYWuFyLVmWnvi8E9gxAXReAc+o2N9FXFACUvvFV0U0O9dPYBUp5EgRyL8dBw==",
+   "cle": "11qYAYKxCrfVS/7TyWQHOg7hcvPapiMlrwIaaPcHURo=",
+   "forme": "android",
+   "attendu": {
+    "etat": "refusee",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "signature qui n'est pas du base64 : refusé",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": 51234567,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  },\n  {\n   \"nom\": \"terminagotchi.pyz\",\n   \"taille\": 9123456,\n   \"sha256\": \"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\"\n  },\n  {\n   \"nom\": \"terminagotchi-installeur.exe\",\n   \"taille\": 23456789,\n   \"sha256\": \"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\"\n  }\n ]\n}\n",
+   "signature": "ceci n'est pas une signature",
+   "cle": "11qYAYKxCrfVS/7TyWQHOg7hcvPapiMlrwIaaPcHURo=",
+   "forme": "android",
+   "attendu": {
+    "etat": "refusee",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "signature trop courte : refusé",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": 51234567,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  },\n  {\n   \"nom\": \"terminagotchi.pyz\",\n   \"taille\": 9123456,\n   \"sha256\": \"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\"\n  },\n  {\n   \"nom\": \"terminagotchi-installeur.exe\",\n   \"taille\": 23456789,\n   \"sha256\": \"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\"\n  }\n ]\n}\n",
+   "signature": "eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHg=",
+   "cle": "11qYAYKxCrfVS/7TyWQHOg7hcvPapiMlrwIaaPcHURo=",
+   "forme": "android",
+   "attendu": {
+    "etat": "refusee",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "signature avec un bit changé : refusé",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": 51234567,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  },\n  {\n   \"nom\": \"terminagotchi.pyz\",\n   \"taille\": 9123456,\n   \"sha256\": \"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\"\n  },\n  {\n   \"nom\": \"terminagotchi-installeur.exe\",\n   \"taille\": 23456789,\n   \"sha256\": \"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\"\n  }\n ]\n}\n",
+   "signature": "4VYffuIqyo7KnQSPEyiPuiPwAQir51TI56iSUtPAQlHyjiWEaJ7iFX1x82BVubA5LCGl7Dv2JM/OjZgkg/wwCw==",
+   "cle": "11qYAYKxCrfVS/7TyWQHOg7hcvPapiMlrwIaaPcHURo=",
+   "forme": "android",
+   "attendu": {
+    "etat": "refusee",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "clé embarquée, pas de signature publiée : seulement le lien",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": 51234567,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  },\n  {\n   \"nom\": \"terminagotchi.pyz\",\n   \"taille\": 9123456,\n   \"sha256\": \"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\"\n  },\n  {\n   \"nom\": \"terminagotchi-installeur.exe\",\n   \"taille\": 23456789,\n   \"sha256\": \"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\"\n  }\n ]\n}\n",
+   "signature": null,
+   "cle": "11qYAYKxCrfVS/7TyWQHOg7hcvPapiMlrwIaaPcHURo=",
+   "forme": "android",
+   "attendu": {
+    "etat": "lien",
+    "version": "0.1.124",
+    "fichier": null
+   }
+  },
+  {
+   "nom": "clé embarquée, signature vide : seulement le lien",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": 51234567,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  },\n  {\n   \"nom\": \"terminagotchi.pyz\",\n   \"taille\": 9123456,\n   \"sha256\": \"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\"\n  },\n  {\n   \"nom\": \"terminagotchi-installeur.exe\",\n   \"taille\": 23456789,\n   \"sha256\": \"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\"\n  }\n ]\n}\n",
+   "signature": "",
+   "cle": "11qYAYKxCrfVS/7TyWQHOg7hcvPapiMlrwIaaPcHURo=",
+   "forme": "android",
+   "attendu": {
+    "etat": "lien",
+    "version": "0.1.124",
+    "fichier": null
+   }
+  },
+  {
+   "nom": "PAS de clé embarquée, manifeste signé : seulement le lien (jamais d'installation)",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": 51234567,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  },\n  {\n   \"nom\": \"terminagotchi.pyz\",\n   \"taille\": 9123456,\n   \"sha256\": \"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\"\n  },\n  {\n   \"nom\": \"terminagotchi-installeur.exe\",\n   \"taille\": 23456789,\n   \"sha256\": \"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\"\n  }\n ]\n}\n",
+   "signature": "4VYffuIryo7KnQSPEyiPuiPwAQir51TI56iSUtPAQlHyjiWEaJ7iFX1x82BVubA5LCGl7Dv2JM/OjZgkg/wwCw==",
+   "cle": "",
+   "forme": "android",
+   "attendu": {
+    "etat": "lien",
+    "version": "0.1.124",
+    "fichier": null
+   }
+  },
+  {
+   "nom": "PAS de clé embarquée, pas de signature : seulement le lien",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": 51234567,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  },\n  {\n   \"nom\": \"terminagotchi.pyz\",\n   \"taille\": 9123456,\n   \"sha256\": \"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\"\n  },\n  {\n   \"nom\": \"terminagotchi-installeur.exe\",\n   \"taille\": 23456789,\n   \"sha256\": \"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\"\n  }\n ]\n}\n",
+   "signature": null,
+   "cle": "",
+   "forme": "android",
+   "attendu": {
+    "etat": "lien",
+    "version": "0.1.124",
+    "fichier": null
+   }
+  },
+  {
+   "nom": "PAS de clé embarquée, même version : à jour",
+   "courante": "0.1.124",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": 51234567,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  },\n  {\n   \"nom\": \"terminagotchi.pyz\",\n   \"taille\": 9123456,\n   \"sha256\": \"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\"\n  },\n  {\n   \"nom\": \"terminagotchi-installeur.exe\",\n   \"taille\": 23456789,\n   \"sha256\": \"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\"\n  }\n ]\n}\n",
+   "signature": null,
+   "cle": "",
+   "forme": "android",
+   "attendu": {
+    "etat": "a_jour",
+    "version": "0.1.124",
+    "fichier": null
+   }
+  },
+  {
+   "nom": "clé embarquée illisible : refusé",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": 51234567,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  },\n  {\n   \"nom\": \"terminagotchi.pyz\",\n   \"taille\": 9123456,\n   \"sha256\": \"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\"\n  },\n  {\n   \"nom\": \"terminagotchi-installeur.exe\",\n   \"taille\": 23456789,\n   \"sha256\": \"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\"\n  }\n ]\n}\n",
+   "signature": "4VYffuIryo7KnQSPEyiPuiPwAQir51TI56iSUtPAQlHyjiWEaJ7iFX1x82BVubA5LCGl7Dv2JM/OjZgkg/wwCw==",
+   "cle": "pas-une-cle",
+   "forme": "android",
+   "attendu": {
+    "etat": "refusee",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "signé, plus récent, mais pas de fichier pour cette forme : seulement le lien",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.pyz\",\n   \"taille\": 10,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  }\n ]\n}\n",
+   "signature": "lGhImfXaMxivleeiXchFJD/YKuG5O5XUjsZOA8f22zcUIYi9D2iuzfo2f45WrRwtijhbzJdEuHRL21a88IZeAA==",
+   "cle": "11qYAYKxCrfVS/7TyWQHOg7hcvPapiMlrwIaaPcHURo=",
+   "forme": "android",
+   "attendu": {
+    "etat": "lien",
+    "version": "0.1.124",
+    "fichier": null
+   }
+  },
+  {
+   "nom": "version de l'appli inconnue : illisible",
+   "courante": "",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": 51234567,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  },\n  {\n   \"nom\": \"terminagotchi.pyz\",\n   \"taille\": 9123456,\n   \"sha256\": \"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\"\n  },\n  {\n   \"nom\": \"terminagotchi-installeur.exe\",\n   \"taille\": 23456789,\n   \"sha256\": \"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\"\n  }\n ]\n}\n",
+   "signature": "4VYffuIryo7KnQSPEyiPuiPwAQir51TI56iSUtPAQlHyjiWEaJ7iFX1x82BVubA5LCGl7Dv2JM/OjZgkg/wwCw==",
+   "cle": "11qYAYKxCrfVS/7TyWQHOg7hcvPapiMlrwIaaPcHURo=",
+   "forme": "android",
+   "attendu": {
+    "etat": "illisible",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "version de l'appli mal écrite : illisible",
+   "courante": "essai-12",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": 51234567,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  },\n  {\n   \"nom\": \"terminagotchi.pyz\",\n   \"taille\": 9123456,\n   \"sha256\": \"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\"\n  },\n  {\n   \"nom\": \"terminagotchi-installeur.exe\",\n   \"taille\": 23456789,\n   \"sha256\": \"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\"\n  }\n ]\n}\n",
+   "signature": "4VYffuIryo7KnQSPEyiPuiPwAQir51TI56iSUtPAQlHyjiWEaJ7iFX1x82BVubA5LCGl7Dv2JM/OjZgkg/wwCw==",
+   "cle": "11qYAYKxCrfVS/7TyWQHOg7hcvPapiMlrwIaaPcHURo=",
+   "forme": "android",
+   "attendu": {
+    "etat": "illisible",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "manifeste mal fait (pas du JSON), sans signature : illisible",
+   "courante": "0.1.123",
+   "manifeste": "{ceci n'est pas du JSON",
+   "signature": null,
+   "cle": "",
+   "forme": "android",
+   "attendu": {
+    "etat": "illisible",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "manifeste mal fait (pas du JSON), pourtant bien signé : illisible",
+   "courante": "0.1.123",
+   "manifeste": "{ceci n'est pas du JSON",
+   "signature": "bnjVI78/7/PAqkWY+QbN9RQt64GTZrfUxOacakh2yA3w45PqekvAIg1oQdMH300WAp6x0EE38DK7SUWo79iKDA==",
+   "cle": "11qYAYKxCrfVS/7TyWQHOg7hcvPapiMlrwIaaPcHURo=",
+   "forme": "android",
+   "attendu": {
+    "etat": "illisible",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "manifeste mal fait (une liste), sans signature : illisible",
+   "courante": "0.1.123",
+   "manifeste": "[1, 2]",
+   "signature": null,
+   "cle": "",
+   "forme": "android",
+   "attendu": {
+    "etat": "illisible",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "manifeste mal fait (une liste), pourtant bien signé : illisible",
+   "courante": "0.1.123",
+   "manifeste": "[1, 2]",
+   "signature": "U3KNYrEIZNa4WLwgMp/edUqtlmNueDyiwuOkExRq2yfMBkOhiWAZTshMrMZkdbS4dFs4tBjrM9OajpcB6ydqAA==",
+   "cle": "11qYAYKxCrfVS/7TyWQHOg7hcvPapiMlrwIaaPcHURo=",
+   "forme": "android",
+   "attendu": {
+    "etat": "illisible",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "manifeste mal fait (autre projet), sans signature : illisible",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"rembobine\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": 51234567,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  },\n  {\n   \"nom\": \"terminagotchi.pyz\",\n   \"taille\": 9123456,\n   \"sha256\": \"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\"\n  },\n  {\n   \"nom\": \"terminagotchi-installeur.exe\",\n   \"taille\": 23456789,\n   \"sha256\": \"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\"\n  }\n ]\n}\n",
+   "signature": null,
+   "cle": "",
+   "forme": "android",
+   "attendu": {
+    "etat": "illisible",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "manifeste mal fait (autre projet), pourtant bien signé : illisible",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"rembobine\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": 51234567,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  },\n  {\n   \"nom\": \"terminagotchi.pyz\",\n   \"taille\": 9123456,\n   \"sha256\": \"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\"\n  },\n  {\n   \"nom\": \"terminagotchi-installeur.exe\",\n   \"taille\": 23456789,\n   \"sha256\": \"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\"\n  }\n ]\n}\n",
+   "signature": "m4sklut9+kvRSpKqfQSTL0K9SVx84m2O/z8lhJgVwE4OR8rDitLVwirqbsWdj6yorjkz+u9NXD5UmUHO+ZlJDw==",
+   "cle": "11qYAYKxCrfVS/7TyWQHOg7hcvPapiMlrwIaaPcHURo=",
+   "forme": "android",
+   "attendu": {
+    "etat": "illisible",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "manifeste mal fait (canal d'essai), sans signature : illisible",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"essai\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": 51234567,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  },\n  {\n   \"nom\": \"terminagotchi.pyz\",\n   \"taille\": 9123456,\n   \"sha256\": \"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\"\n  },\n  {\n   \"nom\": \"terminagotchi-installeur.exe\",\n   \"taille\": 23456789,\n   \"sha256\": \"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\"\n  }\n ]\n}\n",
+   "signature": null,
+   "cle": "",
+   "forme": "android",
+   "attendu": {
+    "etat": "illisible",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "manifeste mal fait (canal d'essai), pourtant bien signé : illisible",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"essai\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": 51234567,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  },\n  {\n   \"nom\": \"terminagotchi.pyz\",\n   \"taille\": 9123456,\n   \"sha256\": \"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\"\n  },\n  {\n   \"nom\": \"terminagotchi-installeur.exe\",\n   \"taille\": 23456789,\n   \"sha256\": \"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\"\n  }\n ]\n}\n",
+   "signature": "q4EsrmmcyV+gz0Y1qp+ksMPfGrhJyqOzXa+nFQK7eQtHUChrvWjb1jrSyA+stkT+xmpEBjaJ4Byi36DD5YNkAg==",
+   "cle": "11qYAYKxCrfVS/7TyWQHOg7hcvPapiMlrwIaaPcHURo=",
+   "forme": "android",
+   "attendu": {
+    "etat": "illisible",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "manifeste mal fait (format 2), sans signature : illisible",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 2,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": 51234567,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  },\n  {\n   \"nom\": \"terminagotchi.pyz\",\n   \"taille\": 9123456,\n   \"sha256\": \"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\"\n  },\n  {\n   \"nom\": \"terminagotchi-installeur.exe\",\n   \"taille\": 23456789,\n   \"sha256\": \"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\"\n  }\n ]\n}\n",
+   "signature": null,
+   "cle": "",
+   "forme": "android",
+   "attendu": {
+    "etat": "illisible",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "manifeste mal fait (format 2), pourtant bien signé : illisible",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 2,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": 51234567,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  },\n  {\n   \"nom\": \"terminagotchi.pyz\",\n   \"taille\": 9123456,\n   \"sha256\": \"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\"\n  },\n  {\n   \"nom\": \"terminagotchi-installeur.exe\",\n   \"taille\": 23456789,\n   \"sha256\": \"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\"\n  }\n ]\n}\n",
+   "signature": "OEwTCKpH3DTINkpEHn9WEOwIZb/J08WVVyx3q2WeXDSzURy1Qq9w8XrYjXpsOuV4+oPUh1997PsXcE7p59v/Bg==",
+   "cle": "11qYAYKxCrfVS/7TyWQHOg7hcvPapiMlrwIaaPcHURo=",
+   "forme": "android",
+   "attendu": {
+    "etat": "illisible",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "manifeste mal fait (format « 1 » en texte), sans signature : illisible",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": \"1\",\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": 51234567,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  },\n  {\n   \"nom\": \"terminagotchi.pyz\",\n   \"taille\": 9123456,\n   \"sha256\": \"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\"\n  },\n  {\n   \"nom\": \"terminagotchi-installeur.exe\",\n   \"taille\": 23456789,\n   \"sha256\": \"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\"\n  }\n ]\n}\n",
+   "signature": null,
+   "cle": "",
+   "forme": "android",
+   "attendu": {
+    "etat": "illisible",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "manifeste mal fait (format « 1 » en texte), pourtant bien signé : illisible",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": \"1\",\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": 51234567,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  },\n  {\n   \"nom\": \"terminagotchi.pyz\",\n   \"taille\": 9123456,\n   \"sha256\": \"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\"\n  },\n  {\n   \"nom\": \"terminagotchi-installeur.exe\",\n   \"taille\": 23456789,\n   \"sha256\": \"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\"\n  }\n ]\n}\n",
+   "signature": "hvoIIgQ6Jb3+o2WoGNSPqUcuU+ERwXRWXNUCbLjrK6eB3QYvr+sds5sFbSx17NbkruI9D1LaYVNnttUNkXFWDg==",
+   "cle": "11qYAYKxCrfVS/7TyWQHOg7hcvPapiMlrwIaaPcHURo=",
+   "forme": "android",
+   "attendu": {
+    "etat": "illisible",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "manifeste mal fait (version mal écrite), sans signature : illisible",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.x\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": 51234567,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  },\n  {\n   \"nom\": \"terminagotchi.pyz\",\n   \"taille\": 9123456,\n   \"sha256\": \"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\"\n  },\n  {\n   \"nom\": \"terminagotchi-installeur.exe\",\n   \"taille\": 23456789,\n   \"sha256\": \"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\"\n  }\n ]\n}\n",
+   "signature": null,
+   "cle": "",
+   "forme": "android",
+   "attendu": {
+    "etat": "illisible",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "manifeste mal fait (version mal écrite), pourtant bien signé : illisible",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.x\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": 51234567,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  },\n  {\n   \"nom\": \"terminagotchi.pyz\",\n   \"taille\": 9123456,\n   \"sha256\": \"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\"\n  },\n  {\n   \"nom\": \"terminagotchi-installeur.exe\",\n   \"taille\": 23456789,\n   \"sha256\": \"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\"\n  }\n ]\n}\n",
+   "signature": "MTKRWlE2Ezs9y+Icm1umpLALtlumc98KGulUPwjHZnlorIa1zioNeH6sHI5y3o0Npj473CUgOyVfTi+l5beyAQ==",
+   "cle": "11qYAYKxCrfVS/7TyWQHOg7hcvPapiMlrwIaaPcHURo=",
+   "forme": "android",
+   "attendu": {
+    "etat": "illisible",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "manifeste mal fait (version absente), sans signature : illisible",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": null,\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": 51234567,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  },\n  {\n   \"nom\": \"terminagotchi.pyz\",\n   \"taille\": 9123456,\n   \"sha256\": \"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\"\n  },\n  {\n   \"nom\": \"terminagotchi-installeur.exe\",\n   \"taille\": 23456789,\n   \"sha256\": \"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\"\n  }\n ]\n}\n",
+   "signature": null,
+   "cle": "",
+   "forme": "android",
+   "attendu": {
+    "etat": "illisible",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "manifeste mal fait (version absente), pourtant bien signé : illisible",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": null,\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": 51234567,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  },\n  {\n   \"nom\": \"terminagotchi.pyz\",\n   \"taille\": 9123456,\n   \"sha256\": \"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\"\n  },\n  {\n   \"nom\": \"terminagotchi-installeur.exe\",\n   \"taille\": 23456789,\n   \"sha256\": \"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\"\n  }\n ]\n}\n",
+   "signature": "AsUyi4JsTVtt7jw5vykA1v3xRYnDe6764ue7iu6cRzivSK+fNuIHBdQzKzNL2EI5hG5DA4ZVuzA/Ubr9up3FAw==",
+   "cle": "11qYAYKxCrfVS/7TyWQHOg7hcvPapiMlrwIaaPcHURo=",
+   "forme": "android",
+   "attendu": {
+    "etat": "illisible",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "manifeste mal fait (fichiers absents), sans signature : illisible",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": null\n}\n",
+   "signature": null,
+   "cle": "",
+   "forme": "android",
+   "attendu": {
+    "etat": "illisible",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "manifeste mal fait (fichiers absents), pourtant bien signé : illisible",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": null\n}\n",
+   "signature": "d0ZznMq32DmGyz9OYbS9R3XSZy0epjqvKeJ/p4GkRV5OmlnqY1xtlQqkzg7q5+H2iwBFef1iDG9iJD1Xhe2dBA==",
+   "cle": "11qYAYKxCrfVS/7TyWQHOg7hcvPapiMlrwIaaPcHURo=",
+   "forme": "android",
+   "attendu": {
+    "etat": "illisible",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "manifeste mal fait (nom avec un dossier), sans signature : illisible",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"../terminagotchi.apk\",\n   \"taille\": 10,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  }\n ]\n}\n",
+   "signature": null,
+   "cle": "",
+   "forme": "android",
+   "attendu": {
+    "etat": "illisible",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "manifeste mal fait (nom avec un dossier), pourtant bien signé : illisible",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"../terminagotchi.apk\",\n   \"taille\": 10,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  }\n ]\n}\n",
+   "signature": "UXkBzr4bW6uKV+nRdWOhGah/feEXWleIVqVut+b4jim304R7vnRDfkhgYOgSnMSCtINqGwKJpxbOPhr4q/SsAg==",
+   "cle": "11qYAYKxCrfVS/7TyWQHOg7hcvPapiMlrwIaaPcHURo=",
+   "forme": "android",
+   "attendu": {
+    "etat": "illisible",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "manifeste mal fait (nom avec une barre), sans signature : illisible",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"a/terminagotchi.apk\",\n   \"taille\": 10,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  }\n ]\n}\n",
+   "signature": null,
+   "cle": "",
+   "forme": "android",
+   "attendu": {
+    "etat": "illisible",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "manifeste mal fait (nom avec une barre), pourtant bien signé : illisible",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"a/terminagotchi.apk\",\n   \"taille\": 10,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  }\n ]\n}\n",
+   "signature": "HcUMw0/VwR15IJh+YJEu8RlN/IZbrvOyuNiW+c5FuRaYru5FKToT7NJKxOpuTUo0iesocUdLa0BqyZabl2p6Bg==",
+   "cle": "11qYAYKxCrfVS/7TyWQHOg7hcvPapiMlrwIaaPcHURo=",
+   "forme": "android",
+   "attendu": {
+    "etat": "illisible",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "manifeste mal fait (empreinte en majuscules), sans signature : illisible",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": 10,\n   \"sha256\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\"\n  }\n ]\n}\n",
+   "signature": null,
+   "cle": "",
+   "forme": "android",
+   "attendu": {
+    "etat": "illisible",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "manifeste mal fait (empreinte en majuscules), pourtant bien signé : illisible",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": 10,\n   \"sha256\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\"\n  }\n ]\n}\n",
+   "signature": "ISS0Iqsfhn1ZE0rF7cBlaQlkpOxqxn14yNtc5UZlHMkmC2hmQChkrHb8K4L6UVcBWZhp8HXbGoTrTGB7T4e/DA==",
+   "cle": "11qYAYKxCrfVS/7TyWQHOg7hcvPapiMlrwIaaPcHURo=",
+   "forme": "android",
+   "attendu": {
+    "etat": "illisible",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "manifeste mal fait (empreinte trop courte), sans signature : illisible",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": 10,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  }\n ]\n}\n",
+   "signature": null,
+   "cle": "",
+   "forme": "android",
+   "attendu": {
+    "etat": "illisible",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "manifeste mal fait (empreinte trop courte), pourtant bien signé : illisible",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": 10,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  }\n ]\n}\n",
+   "signature": "n46z7TEJ+lyUKr9PMsZ+74TJgSH4br6Lc3RYaQd5ZOCYRuiog0k5nXQaYUnh7Xfd/deAeiF2ZwJ/EHNTVOxAAw==",
+   "cle": "11qYAYKxCrfVS/7TyWQHOg7hcvPapiMlrwIaaPcHURo=",
+   "forme": "android",
+   "attendu": {
+    "etat": "illisible",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "manifeste mal fait (taille zéro), sans signature : illisible",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": 0,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  }\n ]\n}\n",
+   "signature": null,
+   "cle": "",
+   "forme": "android",
+   "attendu": {
+    "etat": "illisible",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "manifeste mal fait (taille zéro), pourtant bien signé : illisible",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": 0,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  }\n ]\n}\n",
+   "signature": "UUxTdUL25yMRmf6e5rn7l1+Kq7r0XG/Zy55SKAJc+2JOcZSDH/hGMq8PD9hXgfag7DGDj+QoAyuSUciNInYwCQ==",
+   "cle": "11qYAYKxCrfVS/7TyWQHOg7hcvPapiMlrwIaaPcHURo=",
+   "forme": "android",
+   "attendu": {
+    "etat": "illisible",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "manifeste mal fait (taille négative), sans signature : illisible",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": -5,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  }\n ]\n}\n",
+   "signature": null,
+   "cle": "",
+   "forme": "android",
+   "attendu": {
+    "etat": "illisible",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "manifeste mal fait (taille négative), pourtant bien signé : illisible",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": -5,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  }\n ]\n}\n",
+   "signature": "d4QLV1x213NV3O22x59joDRH5fq0yuLbkL2oEXegUxnfIkGD0f1NQUIotKewK7AxnpLtRdhDOcpU+Tu50CryDw==",
+   "cle": "11qYAYKxCrfVS/7TyWQHOg7hcvPapiMlrwIaaPcHURo=",
+   "forme": "android",
+   "attendu": {
+    "etat": "illisible",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "manifeste mal fait (taille en texte), sans signature : illisible",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": \"10\",\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  }\n ]\n}\n",
+   "signature": null,
+   "cle": "",
+   "forme": "android",
+   "attendu": {
+    "etat": "illisible",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "manifeste mal fait (taille en texte), pourtant bien signé : illisible",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": \"10\",\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  }\n ]\n}\n",
+   "signature": "SIjiPUYuv13F/YaHkJHQSR9CvYUSAt06Qbz/3lLEUYWGQq9oUXYg87r9gtD2SGSRl9vt3oB6YMRLQFedWJmuBw==",
+   "cle": "11qYAYKxCrfVS/7TyWQHOg7hcvPapiMlrwIaaPcHURo=",
+   "forme": "android",
+   "attendu": {
+    "etat": "illisible",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "manifeste mal fait (taille à virgule), sans signature : illisible",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": 10.5,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  }\n ]\n}\n",
+   "signature": null,
+   "cle": "",
+   "forme": "android",
+   "attendu": {
+    "etat": "illisible",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "manifeste mal fait (taille à virgule), pourtant bien signé : illisible",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": 10.5,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  }\n ]\n}\n",
+   "signature": "Dr9W3U6PN8gxqu9fDVnATOyKK4vXVinG/9fLZYdOIUG5NN+pbpZulI71y4frgdJI4WnBDKLGrmGwFBFxRzCLBQ==",
+   "cle": "11qYAYKxCrfVS/7TyWQHOg7hcvPapiMlrwIaaPcHURo=",
+   "forme": "android",
+   "attendu": {
+    "etat": "illisible",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "manifeste mal fait (taille énorme), sans signature : illisible",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": 419430401,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  }\n ]\n}\n",
+   "signature": null,
+   "cle": "",
+   "forme": "android",
+   "attendu": {
+    "etat": "illisible",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "manifeste mal fait (taille énorme), pourtant bien signé : illisible",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": 419430401,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  }\n ]\n}\n",
+   "signature": "5Z2MBkTmEL3OIafz9H1O5vVj9k+iYbMGPVbaHnLwYlhmx7Y+Gekk/F6mrHJJZo5szmopa/JSc5HZSwwQWIPcAw==",
+   "cle": "11qYAYKxCrfVS/7TyWQHOg7hcvPapiMlrwIaaPcHURo=",
+   "forme": "android",
+   "attendu": {
+    "etat": "illisible",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "manifeste mal fait (deux fois le même nom), sans signature : illisible",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": 10,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  },\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": 10,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  }\n ]\n}\n",
+   "signature": null,
+   "cle": "",
+   "forme": "android",
+   "attendu": {
+    "etat": "illisible",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "manifeste mal fait (deux fois le même nom), pourtant bien signé : illisible",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": 10,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  },\n  {\n   \"nom\": \"terminagotchi.apk\",\n   \"taille\": 10,\n   \"sha256\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\n  }\n ]\n}\n",
+   "signature": "MScM7qX7VxCmf6gOTURj79LaDpt/42bWF+rcVP5YPyf8fnTXi8paPjtnN8MN8HLYJhaTBzKylquVwBNk+UQeBA==",
+   "cle": "11qYAYKxCrfVS/7TyWQHOg7hcvPapiMlrwIaaPcHURo=",
+   "forme": "android",
+   "attendu": {
+    "etat": "illisible",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "manifeste mal fait (un fichier qui n'est pas un objet), sans signature : illisible",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  \"terminagotchi.apk\"\n ]\n}\n",
+   "signature": null,
+   "cle": "",
+   "forme": "android",
+   "attendu": {
+    "etat": "illisible",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "manifeste mal fait (un fichier qui n'est pas un objet), pourtant bien signé : illisible",
+   "courante": "0.1.123",
+   "manifeste": "{\n \"format\": 1,\n \"projet\": \"terminagotchi\",\n \"canal\": \"stable\",\n \"version\": \"0.1.124\",\n \"date\": \"2026-11-28T12:00:00Z\",\n \"fichiers\": [\n  \"terminagotchi.apk\"\n ]\n}\n",
+   "signature": "uFVKZCXrmcoxyS5LqD0YdunpVl6gJo3cn3jFFcwNgNnf7ZD47/XcN5Tbt5knZEJrLxIinsMEiHAsUZU0ZR82DQ==",
+   "cle": "11qYAYKxCrfVS/7TyWQHOg7hcvPapiMlrwIaaPcHURo=",
+   "forme": "android",
+   "attendu": {
+    "etat": "illisible",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "manifeste mal fait (vide), sans signature : illisible",
+   "courante": "0.1.123",
+   "manifeste": "",
+   "signature": null,
+   "cle": "",
+   "forme": "android",
+   "attendu": {
+    "etat": "illisible",
+    "version": null,
+    "fichier": null
+   }
+  },
+  {
+   "nom": "manifeste mal fait (vide), pourtant bien signé : illisible",
+   "courante": "0.1.123",
+   "manifeste": "",
+   "signature": "5VZDAMNgrHKQhuLMgG6CioSHfx645dl02HPgZSJJAVVfuIIVkKM7rMYeOXAc+bRr0lv18FlbviRlUUFDjnoQCw==",
+   "cle": "11qYAYKxCrfVS/7TyWQHOg7hcvPapiMlrwIaaPcHURo=",
+   "forme": "android",
+   "attendu": {
+    "etat": "illisible",
+    "version": null,
+    "fichier": null
+   }
+  }
+ ]
+}

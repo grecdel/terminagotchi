@@ -19,6 +19,13 @@ val versionFixe = Properties().apply {
     if (f.isFile) f.inputStream().use { load(it) }
 }
 
+// La mise à jour depuis l'appli (outils/maj/LISEZMOI.md) : seulement dans les versions stables fabriquées par GitHub
+// (`gradle assembleRelease -Pcanal=stable`, .github/workflows/apk.yml). Alors seulement, l'appli reçoit le code de
+// app/src/maj/ (recherche, téléchargement vérifié, installeur d'Android) et son bout de manifeste (permission
+// d'installer, fournisseur de fichiers). Partout ailleurs (F-Droid, qui met à jour lui-même et refuse les applis qui
+// se mettent à jour toutes seules ; versions d'essai ; constructions locales) : app/src/sansmaj/, qui ne fait rien.
+val majIntegree = !fdroid && (findProperty("canal") as String?) == "stable"
+
 android {
     namespace = "fr.terminagotchi"
     compileSdk = 34
@@ -39,6 +46,14 @@ android {
             storePassword = "terminagotchi"
             keyAlias = "terminagotchi"
             keyPassword = "terminagotchi"
+        }
+    }
+
+    sourceSets {
+        getByName("main").java.srcDir(if (majIntegree) "src/maj/java" else "src/sansmaj/java")
+        if (majIntegree) {
+            getByName("release").manifest.srcFile("src/maj/AndroidManifest.xml")
+            getByName("debug").manifest.srcFile("src/maj/AndroidManifest.xml")
         }
     }
 
