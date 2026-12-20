@@ -43,7 +43,9 @@ def preparer():
 
     def ouvrir(s):
         h = histoire.h_(s)
-        for c in K._besoin():
+        chaps, lecs = K._besoin()               # (les chapitres requis, les leçons requises)
+        h["faits"] += [l for l in lecs if l not in h["faits"]]
+        for c in chaps:
             for lid in histoire.PAR_CHAP[c]["lecons"]:
                 if lid not in h["faits"]:
                     h["faits"].append(lid)
@@ -57,7 +59,7 @@ def preparer():
         s["xp"] = 10 * 16 ** 2
         s["annonce"] = "hist.cr2.titre"
     core.modifier(ouvrir)
-    for c in K._besoin():
+    for c in K._besoin()[0]:
         (core.TERRAIN / histoire.PAR_CHAP[c].get("piece", c)).mkdir(parents=True, exist_ok=True)
     st = core.load()
     for rel, txt in K.meubles(st).items():
