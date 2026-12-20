@@ -6,10 +6,166 @@ Terminagotchi est un jeu où ta créature se nourrit des **vraies commandes** qu
 tu apprends le terminal, l'outil des informaticiens, des administrateurs, des développeurs et des hackers éthiques,
 du tout premier `ls` jusqu'aux réseaux, à la cybersécurité, à la cryptographie et à l'IA.
 
+![Terminagotchi sur PC et sur téléphone](docs/images/accroche.png)
+
 ![Le Terminaworld se réveille](docs/img/reveil_monde.gif)
 
 > 🚧 **En plein développement.** Les versions « essai » contiennent toutes les nouveautés et peuvent encore avoir
 > des défauts. Tes retours sont les bienvenus dans les *Issues*.
+
+---
+
+## Les fonctions en images
+
+Toutes ces images sont de vraies captures du jeu (version PC et application Android).
+
+### La carte du Terminaworld
+
+![La carte du Terminaworld](docs/images/carte.png)
+
+Le monde est endormi au début. Chaque lieu que tu explores se rallume sur la carte, avec ses habitants et ses secrets.
+
+### De l'œuf à la créature
+
+![De l'œuf à la créature](docs/images/evolution.png)
+
+Un œuf apparaît, éclot, puis ta créature grandit. Elle change selon les commandes que tu lui donnes et la façon dont tu la nourris.
+
+### Ses envies
+
+![Ses envies](docs/images/envies.png)
+
+Ta créature a faim, envie de jouer ou d'explorer. Elle te souffle des indices pour savoir quelle commande taper.
+
+### L'espace de travail
+
+![L'espace de travail](docs/images/espace.png)
+
+Sur PC, tout est réuni dans une seule fenêtre : le terminal, ta créature, ton équipe, la carte et la leçon du moment.
+
+### La vue déployée
+
+![La vue déployée](docs/images/vue_deployee.png)
+
+Une commande est découpée en morceaux de couleur (commande, option, tuyau, redirection) pour comprendre ce que fait chacun.
+
+### Jamais perdu
+
+<img src="docs/images/pas_de_panique.png" alt="Jamais perdu" width="320">
+
+Le bouton « Pas de panique » dit où tu es, ce que demande la leçon et la commande à taper. Rien n'est jamais cassé.
+
+### Les monstres sauvages
+
+<img src="docs/images/monstre.png" alt="Les monstres sauvages" width="320">
+
+Des créatures apparaissent dans les dossiers. Pour gagner leur confiance, il faut taper les bonnes commandes à temps.
+
+### 150 créatures et leurs variantes
+
+![150 créatures et leurs variantes](docs/images/variantes.png)
+
+Chaque créature peut avoir des couleurs rares (shiny) ou un effet « glitch ». Deux créatures ne sont jamais tout à fait pareilles.
+
+### La créature du bureau
+
+![La créature du bureau](docs/images/bureau.png)
+
+Elle peut aussi vivre sur ton bureau. Un clic ouvre son petit menu : jouer, ouvrir le terminal, s'en occuper, voir la carte.
+
+### Tout se règle
+
+![Tout se règle](docs/images/reglages.png)
+
+Thèmes de couleurs, taille du texte, disposition de l'écran, notifications : chacun règle le jeu comme il veut.
+
+### Le mode classe
+
+![Le mode classe](docs/images/classe.png)
+
+Pour l'école : un mode 100 % sur l'ordinateur, sans compte ni envoi, avec des séances guidées et un bilan pour l'enseignant.
+
+### Les mondes à explorer
+
+Après les premières leçons, le Carrefour ouvre des mondes. Chacun apprend un vrai métier de l'informatique.
+
+#### Le Port des messagers
+
+![Le Port des messagers](docs/images/port.png)
+
+Le réseau : chaque lieu a son adresse, et des petits messagers portent les paquets de l'un à l'autre.
+
+#### La Citadelle des gardiens
+
+![La Citadelle des gardiens](docs/images/citadelle.png)
+
+La sécurité : les droits sur les fichiers, les cadenas, et repérer une attaque dans un journal.
+
+#### La Crypte des Codes
+
+![La Crypte des Codes](docs/images/crypte.png)
+
+La cryptographie : les codes secrets, de la roue de César jusqu'aux signatures.
+
+#### La Salle des Rouages
+
+![La Salle des Rouages](docs/images/rouages.png)
+
+L'intérieur de l'ordinateur : processeur, mémoire, disques, et comment la machine se réveille.
+
+#### La Tour des Ondes
+
+![La Tour des Ondes](docs/images/ondes.png)
+
+Les ondes radio : Wi-Fi, Bluetooth, GPS, et comment se partager les fréquences.
+
+#### La Guilde des Bâtisseurs Libres
+
+![La Guilde des Bâtisseurs Libres](docs/images/guilde.png)
+
+Le logiciel libre : ses quatre libertés, les licences, corriger un vrai programme.
+
+#### L'Observatoire de l'IA
+
+![L'Observatoire de l'IA](docs/images/observatoire.png)
+
+L'intelligence artificielle : donner une mission claire à un robot, et vérifier ce qu'il répond.
+
+#### La Salle des Données
+
+![La Salle des Données](docs/images/donnees.png)
+
+Trier, compter et calculer sur sa collection de créatures, jusqu'à une vraie base de données.
+
+#### La Forge
+
+![La Forge](docs/images/forge.png)
+
+Écrire ses premiers scripts, un peu de Python, et même son propre petit site.
+
+#### L'Atelier des robots
+
+![L'Atelier des robots](docs/images/atelier.png)
+
+Programmer le cerveau d'un robot qui doit traverser une salle sans se cogner.
+
+#### La Bibliothèque du Temps
+
+![La Bibliothèque du Temps](docs/images/temps.png)
+
+Git : garder chaque version de son travail, remonter le temps, réparer un conflit.
+
+#### Le Poste de Contrôle
+
+![Le Poste de Contrôle](docs/images/controle.png)
+
+Administrer la machine : surveiller les processus, les paquets, et arrêter une vague de suspects.
+
+#### Le Sommet
+
+![Le Sommet](docs/images/sommet.png)
+
+Les défis des experts : expressions régulières, scripts à déboguer et un grand jeu de piste (CTF).
 
 ---
 
