@@ -1,0 +1,7 @@
+  mCurrentFocus=Window{4a78a37 u0 fr.terminagotchi/fr.terminagotchi.TerminalActivity}
+  mFocusedApp=ActivityRecord{6348829 u0 fr.terminagotchi/.TerminalActivity} t9}
+  mCurFocusedWindow=android.os.BinderProxy@230ab36 softInputMode=STATE_ALWAYS_VISIBLE|ADJUST_RESIZE|IS_FORWARD_NAVIGATION client=ClientState{c1e059 uid=10174 pid=3380 displayId=0}
+  mShowRequested=true mShowExplicitlyRequested=false mShowForced=false mInputShown=true
+  mFallbackInputConnection=RemoteInputConnectionImpl{connection=android.view.inputmethod.BaseInputConnection@af35e4d finished=false mParentInputMethodManager.isActive()=true mServedView=null}
+  mServedView=android.widget.EditText{a036332 VFED..CL. .F...... 0,0-390,113 #7f030014 app:id/saisie aid=1073741824}
+  mServedInputConnection=RemoteInputConnectionImpl{connection=com.android.internal.inputmethod.EditableInputConnection@9ef6050 finished=false mParentInputMethodManager.isActive()=true mServedView=android.widget.EditText{a036332 VFED..CL. .F...... 0,0-390,113 #7f030014 app:id/saisie aid=1073741824}}

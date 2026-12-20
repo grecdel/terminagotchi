@@ -1,0 +1,36 @@
+--------- beginning of main
+12-20 07:25:21.747  3380  3380 I TG      : commande : pwd
+12-20 07:27:08.113  3380  3380 I TG      : commande : ls
+12-20 07:29:01.663  3380  3380 I TG      : commande : echo Pixel
+12-20 07:30:55.777  3380  3380 I TG      : commande : whoami
+12-20 07:37:45.904  3380  3380 I TG      : commande : oui
+12-20 07:43:12.692  3380  3380 I TG      : commande : pwd
+12-20 07:48:39.525  3380  3380 I TG      : commande : ls
+12-20 07:54:05.799  3380  3380 I TG      : commande : cd
+12-20 07:59:33.113  3380  3380 I TG      : commande : mkdir terrain_terminagotchi
+12-20 08:04:58.987  3380  3380 I TG      : commande : cd terrain_terminagotchi
+12-20 08:10:25.654  3380  3380 I TG      : commande : mkdir nid
+12-20 08:15:54.964  3380  3380 I TG      : commande : echo pomme > nid/repas.txt
+12-20 08:21:24.268  3380  3380 I TG      : commande : cat nid/repas.txt
+12-20 08:26:53.898  3380  3380 I TG      : commande : grep pomme nid/repas.txt
+12-20 08:32:20.399  3380  3380 I TG      : commande : ls -l nid
+12-20 08:37:49.080  3380  3380 I TG      : commande : chmod 444 nid/repas.txt
+12-20 08:43:17.045  3380  3380 I TG      : commande : echo poire >> nid/repas.txt
+12-20 08:48:48.014  3380  3380 I TG      : commande : cp nid/repas.txt nid/secours.txt
+12-20 08:54:16.828  3380  3380 I TG      : commande : mv nid/secours.txt reserve.txt
+12-20 08:59:42.621  3380  3380 I TG      : commande : rm reserve.txt
+12-20 09:10:46.011  3380  3380 I TG      : commande : cd terrain_terminagotchi/nid
+12-20 09:16:12.347  3380  3380 I TG      : commande : pwd
+12-20 09:21:35.864  3380  3380 I TG      : commande : ls
+12-20 09:27:39.679  3380  3380 I TG      : commande : pwd
+12-20 09:33:29.366  3380  3380 I TG      : commande : pwd
+12-20 09:44:37.142  3380  3380 I TG      : commande : sleep 6
+12-20 09:49:58.330  3380  3380 I TG      : commande : ls
+12-20 09:55:35.849  3380  3380 I TG      : commande : sleep 15
+12-20 10:00:57.693  3380  3380 I TG      : commande : pwd
+12-20 10:11:55.030  3380  3380 I TG      : commande : cd nid/
+12-20 11:06:15.591  3380  3380 I TG      : commande : fichier_inexistant
+12-20 11:23:03.779  3380  3380 I TG      : commande : cat ~/terrain_terminagotchi/monstre_abyssor.txt
+12-20 11:23:23.940  3380  3380 I TG      : commande : find ~/terrain_terminagotchi -name repaire_abyssor
+12-20 11:25:42.969  3380  3380 I TG      : commande : cd 01_cache
+12-20 11:25:50.528  3380  3380 I TG      : commande : ls -a
