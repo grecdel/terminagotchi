@@ -1,0 +1,67 @@
+# AGENTS.md — Termina (dépôt terminagotchi)
+
+Aventure éducative pixel art de culture numérique, destinée notamment aux enfants. Le projet reste libre/gratuit, hors ligne, sans publicité/achats ni mécanismes punitifs ; compte facultatif créé par parent, classe locale. Conserver l'Arbre-Racine, les illustrations de référence et le premier parcours pédagogique. Lire `CLAUDE.md`, `CONTRIBUTING.md`, `docs/programme.md`, `docs/plan_de_bataille.md` et les documents ciblés. L'ancienne consigne de fusion automatique dans main est remplacée par validation explicite et travail sur branche/candidat privé.
+
+## Reprise au 28 décembre 2026 — état vérifiable dans Git
+- Dernière base publique constatée `main` : `e01f54a4eaaac3ee5c395248b964af452fc044b6`. Le jeu dispose d'une implémentation PC, d'une Android et d'un site distinct. Les versions d'essai sont séparées de la distribution stable.
+- Des vérifications de candidats et sauvegardes sont menées séparément. Récupérer auprès de l'intégrateur le dernier candidat de test, sa source exacte et les preuves ; ne pas prétendre que le SHA public ou la version historique du README est la version actuelle testée. Les accès et détails de sécurité des audits privés ne vont pas dans le dépôt public.
+- P0 : isolation et permissions du terminal enfant ; pérennité de l'identité de signature ; sauvegardes atomiques, récupération après coupure et migrations sans perte ; vérifier autorisation des entrées Android et préparer cible Play sans déploiement. P1 : cohérence de la pédagogie et parcours, saisie, accessibilité, écran étroit, rotation ; P2 : contenus et distribution lorsque le parcours est validé. Une compilation ou un émulateur ne constituent pas une validation physique.
+- Ne pas désinstaller l'application ni remplacer ses données/signature pour contourner une incompatibilité ; utiliser une copie de données de test et une stratégie de migration validée. Pas de publication, notamment sur main, avant décision spécifique.
+
+## Contrats de conception et sécurité
+- Un terminal Linux virtuel, sur PC et Android ; les commandes dans le jeu ne doivent pas agir sur la machine, ouvrir de vraies applications, envoyer de SMS ou communiquer sans consentement. Les tests de fidélité aux sorties réelles s'exécutent uniquement dans un environnement contrôlé jetable, hors compte utilisateur. Pas d'accès aux secrets, fichiers externes ou réseau par le terminal éducatif. Tester les tentatives de sortie de périmètre sans exploiter de système tiers.
+- Traductions coordonnées depuis le français, vocabulaire progressif, commande verte, explications enfant/adulte, feedback non punitif. Conserver les références pixel art et les droits des ressources (code GPL v3+, images CC BY-NC-SA, mascotte du site tous droits réservés selon `CLAUDE.md`).
+- Privilégier les méthodes `audit-projets`, `gameplay-qa`, `audit-interface`, tests natifs Python/Kotlin et visuels Android ; son original Pulse si approprié, sans dépendance inutile au réseau. Inspecter le manifeste, les permissions et le comportement de la version effectivement assemblée.
+
+## Repères et tests présents sur la base
+`pc/` Python ; `app/` Android Kotlin/Gradle ; `donnees/` programme ; `tests/` parcours et anti-triche ; `site/` Cloudflare et migrations, isoler les essais de la production. `fdroid/`, `fastlane/` préparation de distribution.
+Sur environnement isolé sans secrets ni données privées, les points d'entrée documentés incluent :
+```sh
+python3 pc
+python3 pc/outils/test_terminal.py
+python3 pc/outils/test_atelier.py
+python3 pc/outils/test_maj.py
+gradle assembleRelease --no-daemon
+```
+Gradle 8.9/JDK17 dans CI ; vérifier prérequis locaux et profil d'identité distinct avant build/installation. Les workflows `apk.yml`, `apk-essai.yml`, `site.yml` peuvent publier : ne pas les lancer. Les tests site utilisent `cd site && node --no-warnings test/test.mjs`, `test/tirage.mjs` et `test/migrations.mjs` localement uniquement (sans données distantes ni action réelle). Voir `tests/audit_ecrans.sh` pour un émulateur correctement configuré ; tester aussi sur appareil Android réel, clavier, accessibilité, rotation et hors ligne. Ces commandes sont des repères lus, non exécutés pendant cette passation.
+
+## Méthode de travail (pour tout agent)
+1. Lire ce fichier avant toute modification, puis `README.md`, `CLAUDE.md` et les notes ciblées. Les décisions ultérieures validées et consignées ici priment sur les anciennes notes contradictoires. Vérifier `git status --short`, la branche, le SHA (`git rev-parse HEAD`), la cible et les changements en cours ; ne pas effacer le travail d'autrui. Comparer avec le dernier candidat testable, pas seulement avec main. Utiliser une branche/copie de travail dédiée, sans fusion ou publication automatique.
+2. Cadrer en quelques lignes : problème observable, résultat attendu, contraintes, hypothèses et critères vérifiables. Classer P0 (bloquant, sécurité/données), P1 (qualité/usage), P2 (extension). Étudier les options avant une refonte et demander la validation humaine pour changements de règle, DA ou décisions produit importantes.
+3. Équipe selon la taille du chantier : pilote/intégrateur unique ; spécialistes logique/données, interface/DA, performance et QA ; relecture indépendante, tests sur des copies ou périmètres non concurrents. Un seul intégrateur assemble les changements et tient ce fichier à jour. Pas de doublons ni de tâches sans résultat exploitable.
+4. Reproduire le défaut sur le candidat réel ; écrire le test de non-régression avant correction lorsque possible ; modifier au minimum, mesurer avant/après, tester et vérifier l'entrée utilisateur réelle. Ne pas masquer les problèmes, supprimer arbitrairement un test, ou confondre résultat simulé, émulateur, navigateur et appareil physique.
+5. Contexte compact : lire d'abord l'index, les décisions et les fichiers utiles ; `git diff`, `rg`/ripgrep, ast-grep ou carte de symboles Aider si disponibles et utiles. Vérifier le code réel et les symboles avant modification. Ne pas charger systématiquement tout l'historique, les binaires ou tous les journaux.
+6. Livraison : un seul candidat de validation à jour (même entrée privée ou même canal d'essai), référencé par SHA, version interne et empreinte de l'artefact. Après intégration, vérifier sur le candidat assemblé : démarrage, parcours critique, nouveaux comportements/rendus, sauvegarde, redémarrage, retour arrière. Fournir captures comparables (même cadrage, échelle, appareil) ou preuve de test. L'artefact ne vaut pas déploiement ; ne jamais annoncer un ancien candidat comme nouveau. Aucun changement de main, lancement de CI de publication, mise en production, achat, compte, ni publication Play Store sans accord spécifique.
+7. À chaque fin de lot : compléter la section « Passation » avec date UTC, SHA de base et SHA source testé, branche, fichiers modifiés, commandes exactes et résultats, candidat effectivement accessible et empreinte (si pertinent), limites/échec, prochain P0/P1/P2 et décision attendue. Si aucun changement, conserver l'état précédent et dater la vérification. Maintenir les preuves et les états séparément des promesses. Ne pas créer un nouveau checkpoint pour cacher une intégration manquante. Les journaux détaillés restent dans les notes existantes ou le dossier de contrôle. Ne publier ni secrets, données personnelles, accès privés ni preuves confidentielles dans le dépôt.
+
+## Outils et skills : sélectionner, pas empiler
+- `gstack-workflows` : cadrage, revue de plan, design, revue de code, build-check, QA, sécurité, CI, préparation de livraison et passation.
+- `matt-pocock-skills` : diagnostic, TDD, architecture/domaine, refactorisation, prototype, specs/tickets et handoff.
+- `karpathy-guidelines` : hypothèses explicites, solution simple, changements chirurgicaux, critères de réussite.
+- `conception-jeux-protegee`, `audit-projets`, `audit-interface`, `gameplay-qa`, `optimisation-moteur` : choisir selon la tâche et le moteur. `audit-3d` et `animation-3d` uniquement lorsqu'une véritable scène/animation 3D le justifie.
+- `sound-design-toolkit` si besoin : Openverse (sons non musicaux, licence vérifiée), Clipwing Real SFX pour placement temporel (vérifier licence et accès), Earshot pour bruitage original. Musique originale/licenciée uniquement, pas de recréation de musique protégée. Ne jamais présenter ces outils comme des dépendances installées du logiciel : ces noms sont des méthodes/skills d'agents, disponibles selon l'environnement. Aucun téléchargement, permission ou installation systématique ; vérifier version, provenance, coût et gain mesurable, et préférer les outils natifs.
+
+## 12 critères de contrôle (adapter à la tranche)
+1. Vision, périmètre, DA et décisions validées.
+2. Architecture, modularité, contrats et dette technique.
+3. Build reproductible, versions, dépendances et licences.
+4. Gameplay/pédagogie, règles, progression et cohérence.
+5. UI/UX, lisibilité, parcours, gestes et rotation.
+6. Rendu, animation, échelle et style.
+7. Audio, accessibilité et localisation.
+8. Fiabilité des données, sauvegarde/reprise, migrations, export et retour arrière.
+9. Sécurité, permissions, vie privée, hors ligne et absence d'effets externes inattendus.
+10. Performance, ressources, démarrage et fluidité sur cibles réelles.
+11. QA : cas limites, non-régression, tests déterministes et validation humaine.
+12. Livrable, preuve, distribution autorisée et passation. Pour chaque critère : état vérifié / reste à vérifier / non applicable justifié ; ne pas inventer de résultats.
+
+## Format de passation à maintenir
+```text
+Date UTC :
+Branche / base SHA / source SHA :
+Candidat réellement testé (version / hash) :
+Changements :
+Tests (commandes + résultats + environnement) :
+Limites / décisions attendues :
+Prochaine étape (P0 / P1 / P2) :
+```
