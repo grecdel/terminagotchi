@@ -65,3 +65,14 @@ Tests (commandes + résultats + environnement) :
 Limites / décisions attendues :
 Prochaine étape (P0 / P1 / P2) :
 ```
+
+## Direction d'animation — prévisualisation à quatre pistes (à appliquer, pas encore validée)
+
+Inspiration méthodologique : [reel dryxio.us](https://www.instagram.com/reel/DhNtgN-vbmn/). Adaptation au jeu éducatif Termina, sans installation du skill du créateur ni reproduction revendiquée de son procédé exact.
+
+- **Mouvement** : gestes courts, prévisibles et adaptés à l'âge (anticipation, accélération/freinage progressifs, inertie, chevauchement/prolongement du mouvement et contacts). Expression par le pixel art, sans animation arbitraire, sans bloquer la commande ou l'étape suivante.
+- **Lumière** : hiérarchiser l'information utile (commande, résultat, indice, créature) par contrastes lisibles et respect de la DA ; pas de flash, d'effet distrayant ni d'information uniquement codée par couleur.
+- **Caméra/cadrage** : cadrer pour garder visibles la saisie et le retour éducatif, préserver la continuité et le contrôle de navigation du joueur. Pas de mouvement imposé nuisible ; réduire/supprimer les transitions lorsque le mouvement réduit est demandé.
+- **Son** : signaux brefs originaux ou sous licence vérifiée, déclenchés par le vrai résultat ou contact (sans révéler une réponse), option silence/volume ; aucune indication essentielle par le seul son. Pas de musique protégée reconstruite. Ne pas prétendre avoir écouté lorsqu'on n'a inspecté que des données.
+
+Prévisualiser dans les moteurs/interface natifs PC et Android, sans nouvelle dépendance : quatre pistes coordonnées sur une ligne commune, déclencheur/état, temps ou image pour les captures, fin et interruption, checkpoints et contraintes de lisibilité/coût. En jeu, synchroniser par événements réels de la commande et de sa réponse, non par délai filmé ; préserver les résultats pédagogiques, le clavier et l'accessibilité. Comparer avant/après même cadrage, éclairage, échelle et cadence ; séparer validation visuelle, tests logiciels, mesures de réactivité, essai Android réel, accessibilité et écoute effective. Aucun résultat visuel, auditif ou matériel n'est déclaré acquis. Préserver la DA pixel art, le hors ligne et le terminal virtuel.
