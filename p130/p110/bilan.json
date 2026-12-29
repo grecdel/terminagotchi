@@ -1,0 +1,7655 @@
+{
+  "baseCode": "9e3964c5e102e416ed9b60a9171ea5762e60ab83",
+  "avant": "87be89f56a01b3813a7a5a26fec7f61cdc803111",
+  "apres": "94c5520b62502dda88de64230f44e148e3959405",
+  "profils": [
+    "fr",
+    "en"
+  ],
+  "acquis": [
+    "t0",
+    "reveil1",
+    "racine",
+    "nid0",
+    "debarras",
+    "nid1",
+    "secrets",
+    "biblio0",
+    "biblio1",
+    "tuyaux0",
+    "tuyaux1",
+    "port0",
+    "port1",
+    "port2",
+    "port3",
+    "port4",
+    "port5",
+    "grenier0",
+    "t4",
+    "cave0",
+    "t3",
+    "gardien",
+    "port6",
+    "port7",
+    "port8",
+    "port9",
+    "port10",
+    "port11",
+    "machines0",
+    "systeme1",
+    "systeme2",
+    "dortoir0",
+    "dortoir1",
+    "sm0",
+    "sm1",
+    "sm2",
+    "sm3",
+    "sm4",
+    "sm5",
+    "sm6",
+    "ct0",
+    "ct1",
+    "ct2",
+    "ct3",
+    "ct4",
+    "coeur0",
+    "coeur1",
+    "coeur2",
+    "cit0",
+    "cit1",
+    "cit2",
+    "cit3",
+    "cit4",
+    "cit5",
+    "dn0",
+    "dn1",
+    "dn2",
+    "atelier0",
+    "scripts0",
+    "scripts1",
+    "scripts2",
+    "createur0",
+    "createur1",
+    "createur2",
+    "dn3",
+    "dn4",
+    "dn5",
+    "dn6",
+    "cit6",
+    "cit7",
+    "cit8",
+    "cit9",
+    "fo0",
+    "fo1",
+    "fo2",
+    "fo3",
+    "fo4",
+    "fo5",
+    "fo6",
+    "fo7",
+    "at0",
+    "at1",
+    "at2",
+    "at3",
+    "at4",
+    "at5",
+    "at6",
+    "at7",
+    "on0",
+    "on1",
+    "on2",
+    "on3",
+    "on4",
+    "on5",
+    "on6",
+    "on7",
+    "on8",
+    "on9",
+    "on10"
+  ],
+  "nouveaux": [
+    "on0",
+    "on1",
+    "on2",
+    "on3",
+    "on4",
+    "on5",
+    "on6",
+    "on7",
+    "on8",
+    "on9",
+    "on10"
+  ],
+  "joues": {
+    "lecons": 10,
+    "etapes": 40,
+    "commandes": 6,
+    "modeles": 39
+  },
+  "tracesP13": {
+    "lecons": 15,
+    "etapes": 66,
+    "commandes": 25,
+    "modeles": 56
+  },
+  "tracesP14": {
+    "lecons": 10,
+    "etapes": 34,
+    "commandes": 17,
+    "modeles": 34
+  },
+  "tracesP15": {
+    "lecons": 6,
+    "etapes": 11,
+    "commandes": 7,
+    "modeles": 9
+  },
+  "tracesP16": {
+    "lecons": 4,
+    "etapes": 31,
+    "commandes": 9,
+    "modeles": 31
+  },
+  "tracesP17": {
+    "lecons": 7,
+    "etapes": 34,
+    "commandes": 15,
+    "modeles": 34
+  },
+  "tracesP18": {
+    "lecons": 4,
+    "etapes": 24,
+    "commandes": 6,
+    "modeles": 24
+  },
+  "tracesP19": {
+    "lecons": 7,
+    "etapes": 36,
+    "commandes": 8,
+    "modeles": 35
+  },
+  "horsParcours": [],
+  "gardeFo4": {
+    "index": 3,
+    "commande": "doom",
+    "remplacement": "forge apercu",
+    "resultatAttendu": "refus partout",
+    "executionVerifiee": true
+  },
+  "refusAcquis": [
+    {
+      "verificationFichier": true,
+      "classe": "refusée",
+      "expert": true,
+      "reseauFacultatif": false,
+      "echecAttendu": false,
+      "commande": "cp -r grenier/fouillis grenier/fouillis_secours",
+      "id": "t4",
+      "etape": 4
+    }
+  ],
+  "refusRestantsAvant": {
+    "lecons": 71,
+    "etapes": 377,
+    "commandes": 59,
+    "modeles": 363
+  },
+  "refusRestants": {
+    "lecons": 61,
+    "etapes": 337,
+    "commandes": 55,
+    "modeles": 324
+  },
+  "retablis": {
+    "lecons": 10,
+    "etapes": 40,
+    "commandes": 6,
+    "modeles": 39
+  },
+  "parFiltre": {
+    "Shell.exercice": {
+      "lecons": 0,
+      "etapes": 0,
+      "commandes": 0,
+      "modeles": 0,
+      "detail": []
+    },
+    "Commandes.locale": {
+      "lecons": 10,
+      "etapes": 40,
+      "commandes": 6,
+      "modeles": 39,
+      "detail": [
+        {
+          "commande": "ondes",
+          "lecons": [
+            "on1",
+            "on10",
+            "on2",
+            "on3",
+            "on4",
+            "on5",
+            "on6",
+            "on8",
+            "on9"
+          ],
+          "etapes": 28,
+          "modeles": [
+            "ondes adulte",
+            "ondes anonyme",
+            "ondes avions",
+            "ondes canaux",
+            "ondes choix",
+            "ondes choix ? ? ? ?",
+            "ondes defi",
+            "ondes ecoute",
+            "ondes libre",
+            "ondes libre ? ? ? ? ? ?",
+            "ondes longueur ?",
+            "ondes lora",
+            "ondes maillage",
+            "ondes messages ?",
+            "ondes mur",
+            "ondes noeud",
+            "ondes onde",
+            "ondes onde lora",
+            "ondes passerelle",
+            "ondes radios",
+            "ondes regle",
+            "ondes regle ? ? ? ? ? ?",
+            "ondes spectre",
+            "ondes temps",
+            "ondes traverse ?",
+            "ondes vallee",
+            "ondes vallee ?",
+            "ondes voisins"
+          ]
+        },
+        {
+          "commande": "echo",
+          "lecons": [
+            "on1",
+            "on5"
+          ],
+          "etapes": 3,
+          "modeles": [
+            "echo $((300000000 / 2400000))",
+            "echo $((3600 * 1 / 100))",
+            "echo $((4096 * 1000000 / 125000))"
+          ]
+        },
+        {
+          "commande": "mesh-coupe",
+          "lecons": [
+            "on7",
+            "on8"
+          ],
+          "etapes": 3,
+          "modeles": [
+            "mesh-coupe -r",
+            "mesh-coupe ?",
+            "mesh-coupe roche"
+          ]
+        },
+        {
+          "commande": "mesh-envoie",
+          "lecons": [
+            "on7",
+            "on8"
+          ],
+          "etapes": 3,
+          "modeles": [
+            "mesh-envoie ? \"SOS\"",
+            "mesh-envoie feu \"bonjour\""
+          ]
+        },
+        {
+          "commande": "mesh-route",
+          "lecons": [
+            "on7"
+          ],
+          "etapes": 2,
+          "modeles": [
+            "mesh-route",
+            "mesh-route feu"
+          ]
+        },
+        {
+          "commande": "grep",
+          "lecons": [
+            "on10"
+          ],
+          "etapes": 1,
+          "modeles": [
+            "grep -o '\"temperature_C\": [-0-9.]*' capteurs_exemple.json"
+          ]
+        }
+      ]
+    }
+  },
+  "etapesRetablies": [
+    {
+      "verificationFichier": false,
+      "classe": "locale",
+      "expert": false,
+      "reseauFacultatif": false,
+      "echecAttendu": false,
+      "commande": "ondes onde",
+      "lieu": "ondes",
+      "id": "on1",
+      "etape": 1
+    },
+    {
+      "verificationFichier": false,
+      "classe": "locale",
+      "expert": false,
+      "reseauFacultatif": false,
+      "echecAttendu": false,
+      "commande": "ondes onde lora",
+      "id": "on1",
+      "etape": 2
+    },
+    {
+      "verificationFichier": false,
+      "classe": "locale",
+      "expert": false,
+      "reseauFacultatif": false,
+      "echecAttendu": false,
+      "commande": "echo $((300000000 / 2400000))",
+      "id": "on1",
+      "etape": 3
+    },
+    {
+      "verificationFichier": true,
+      "classe": "locale",
+      "expert": false,
+      "reseauFacultatif": false,
+      "echecAttendu": false,
+      "commande": "ondes longueur ?",
+      "id": "on1",
+      "etape": 4
+    },
+    {
+      "verificationFichier": false,
+      "classe": "locale",
+      "expert": false,
+      "reseauFacultatif": false,
+      "echecAttendu": false,
+      "commande": "ondes mur",
+      "id": "on1",
+      "etape": 5
+    },
+    {
+      "verificationFichier": true,
+      "classe": "locale",
+      "expert": false,
+      "reseauFacultatif": false,
+      "echecAttendu": false,
+      "commande": "ondes traverse ?",
+      "id": "on1",
+      "etape": 6
+    },
+    {
+      "verificationFichier": false,
+      "classe": "locale",
+      "expert": false,
+      "reseauFacultatif": false,
+      "echecAttendu": false,
+      "commande": "ondes canaux",
+      "lieu": "ondes",
+      "id": "on2",
+      "etape": 1
+    },
+    {
+      "verificationFichier": false,
+      "classe": "locale",
+      "expert": false,
+      "reseauFacultatif": false,
+      "echecAttendu": false,
+      "commande": "ondes voisins",
+      "id": "on2",
+      "etape": 2
+    },
+    {
+      "verificationFichier": false,
+      "classe": "locale",
+      "expert": false,
+      "reseauFacultatif": false,
+      "echecAttendu": false,
+      "commande": "ondes radios",
+      "lieu": "ondes",
+      "id": "on3",
+      "etape": 1
+    },
+    {
+      "verificationFichier": false,
+      "classe": "locale",
+      "expert": false,
+      "reseauFacultatif": false,
+      "echecAttendu": false,
+      "commande": "ondes spectre",
+      "lieu": "ondes",
+      "id": "on4",
+      "etape": 1
+    },
+    {
+      "verificationFichier": false,
+      "classe": "locale",
+      "expert": false,
+      "reseauFacultatif": false,
+      "echecAttendu": false,
+      "commande": "ondes regle",
+      "id": "on4",
+      "etape": 2
+    },
+    {
+      "verificationFichier": true,
+      "classe": "locale",
+      "expert": false,
+      "reseauFacultatif": false,
+      "echecAttendu": false,
+      "commande": "ondes regle ? ? ? ? ? ?",
+      "id": "on4",
+      "etape": 3
+    },
+    {
+      "verificationFichier": false,
+      "classe": "locale",
+      "expert": false,
+      "reseauFacultatif": false,
+      "echecAttendu": false,
+      "commande": "ondes libre",
+      "id": "on4",
+      "etape": 4
+    },
+    {
+      "verificationFichier": true,
+      "classe": "locale",
+      "expert": false,
+      "reseauFacultatif": false,
+      "echecAttendu": false,
+      "commande": "ondes libre ? ? ? ? ? ?",
+      "id": "on4",
+      "etape": 5
+    },
+    {
+      "verificationFichier": false,
+      "classe": "locale",
+      "expert": false,
+      "reseauFacultatif": false,
+      "echecAttendu": false,
+      "commande": "ondes lora",
+      "lieu": "ondes",
+      "id": "on5",
+      "etape": 1
+    },
+    {
+      "verificationFichier": false,
+      "classe": "locale",
+      "expert": false,
+      "reseauFacultatif": false,
+      "echecAttendu": false,
+      "commande": "echo $((4096 * 1000000 / 125000))",
+      "id": "on5",
+      "etape": 2
+    },
+    {
+      "verificationFichier": false,
+      "classe": "locale",
+      "expert": false,
+      "reseauFacultatif": false,
+      "echecAttendu": false,
+      "commande": "ondes temps",
+      "id": "on5",
+      "etape": 3
+    },
+    {
+      "verificationFichier": false,
+      "classe": "locale",
+      "expert": false,
+      "reseauFacultatif": false,
+      "echecAttendu": false,
+      "commande": "ondes vallee",
+      "id": "on5",
+      "etape": 4
+    },
+    {
+      "verificationFichier": true,
+      "classe": "locale",
+      "expert": false,
+      "reseauFacultatif": false,
+      "echecAttendu": false,
+      "commande": "ondes vallee ?",
+      "id": "on5",
+      "etape": 5
+    },
+    {
+      "verificationFichier": false,
+      "classe": "locale",
+      "expert": false,
+      "reseauFacultatif": false,
+      "echecAttendu": false,
+      "commande": "echo $((3600 * 1 / 100))",
+      "id": "on5",
+      "etape": 6
+    },
+    {
+      "verificationFichier": true,
+      "classe": "locale",
+      "expert": false,
+      "reseauFacultatif": false,
+      "echecAttendu": false,
+      "commande": "ondes messages ?",
+      "id": "on5",
+      "etape": 7
+    },
+    {
+      "verificationFichier": false,
+      "classe": "locale",
+      "expert": false,
+      "reseauFacultatif": false,
+      "echecAttendu": false,
+      "commande": "ondes passerelle",
+      "lieu": "ondes",
+      "id": "on6",
+      "etape": 1
+    },
+    {
+      "verificationFichier": false,
+      "classe": "locale",
+      "expert": false,
+      "reseauFacultatif": false,
+      "echecAttendu": false,
+      "commande": "ondes maillage",
+      "id": "on6",
+      "etape": 2
+    },
+    {
+      "verificationFichier": false,
+      "classe": "locale",
+      "expert": false,
+      "reseauFacultatif": false,
+      "echecAttendu": false,
+      "commande": "ondes choix",
+      "id": "on6",
+      "etape": 3
+    },
+    {
+      "verificationFichier": true,
+      "classe": "locale",
+      "expert": false,
+      "reseauFacultatif": false,
+      "echecAttendu": false,
+      "commande": "ondes choix ? ? ? ?",
+      "id": "on6",
+      "etape": 4
+    },
+    {
+      "verificationFichier": false,
+      "classe": "locale",
+      "expert": false,
+      "reseauFacultatif": false,
+      "echecAttendu": false,
+      "commande": "mesh-route",
+      "lieu": "ondes",
+      "id": "on7",
+      "etape": 1
+    },
+    {
+      "verificationFichier": true,
+      "classe": "locale",
+      "expert": false,
+      "reseauFacultatif": false,
+      "echecAttendu": false,
+      "commande": "mesh-envoie feu \"bonjour\"",
+      "id": "on7",
+      "etape": 2
+    },
+    {
+      "verificationFichier": true,
+      "classe": "locale",
+      "expert": false,
+      "reseauFacultatif": false,
+      "echecAttendu": false,
+      "commande": "mesh-coupe roche",
+      "id": "on7",
+      "etape": 3
+    },
+    {
+      "verificationFichier": true,
+      "classe": "locale",
+      "expert": false,
+      "reseauFacultatif": false,
+      "echecAttendu": false,
+      "commande": "mesh-envoie feu \"bonjour\"",
+      "id": "on7",
+      "etape": 4
+    },
+    {
+      "verificationFichier": false,
+      "classe": "locale",
+      "expert": false,
+      "reseauFacultatif": false,
+      "echecAttendu": false,
+      "commande": "mesh-route feu",
+      "id": "on7",
+      "etape": 5
+    },
+    {
+      "verificationFichier": true,
+      "classe": "locale",
+      "expert": false,
+      "reseauFacultatif": false,
+      "echecAttendu": false,
+      "commande": "mesh-coupe -r",
+      "id": "on7",
+      "etape": 6
+    },
+    {
+      "verificationFichier": false,
+      "classe": "locale",
+      "expert": false,
+      "reseauFacultatif": false,
+      "echecAttendu": false,
+      "commande": "ondes defi",
+      "lieu": "ondes",
+      "id": "on8",
+      "etape": 1
+    },
+    {
+      "verificationFichier": true,
+      "classe": "locale",
+      "expert": false,
+      "reseauFacultatif": false,
+      "echecAttendu": false,
+      "commande": "mesh-coupe ?",
+      "id": "on8",
+      "etape": 2
+    },
+    {
+      "verificationFichier": true,
+      "classe": "locale",
+      "expert": false,
+      "reseauFacultatif": false,
+      "echecAttendu": false,
+      "commande": "mesh-envoie ? \"SOS\"",
+      "id": "on8",
+      "etape": 3
+    },
+    {
+      "verificationFichier": false,
+      "classe": "locale",
+      "expert": false,
+      "reseauFacultatif": false,
+      "echecAttendu": false,
+      "commande": "ondes adulte",
+      "lieu": "ondes",
+      "id": "on9",
+      "etape": 1
+    },
+    {
+      "verificationFichier": false,
+      "classe": "locale",
+      "expert": false,
+      "reseauFacultatif": false,
+      "echecAttendu": false,
+      "commande": "ondes noeud",
+      "id": "on9",
+      "etape": 2
+    },
+    {
+      "verificationFichier": false,
+      "classe": "locale",
+      "expert": false,
+      "reseauFacultatif": false,
+      "echecAttendu": false,
+      "commande": "ondes ecoute",
+      "lieu": "ondes",
+      "id": "on10",
+      "etape": 1
+    },
+    {
+      "verificationFichier": false,
+      "classe": "locale",
+      "expert": false,
+      "reseauFacultatif": false,
+      "echecAttendu": false,
+      "commande": "ondes avions",
+      "id": "on10",
+      "etape": 2
+    },
+    {
+      "verificationFichier": false,
+      "classe": "locale",
+      "expert": false,
+      "reseauFacultatif": false,
+      "echecAttendu": false,
+      "commande": "grep -o '\"temperature_C\": [-0-9.]*' capteurs_exemple.json",
+      "id": "on10",
+      "etape": 4
+    },
+    {
+      "verificationFichier": false,
+      "classe": "locale",
+      "expert": false,
+      "reseauFacultatif": false,
+      "echecAttendu": false,
+      "commande": "ondes anonyme",
+      "id": "on10",
+      "etape": 5
+    }
+  ],
+  "reculs": [],
+  "modelesModifies": [],
+  "priorites": [
+    {
+      "commande": "echo",
+      "lecons": [
+        "cr1",
+        "cr10",
+        "cr13",
+        "cr2",
+        "cr3",
+        "cr6",
+        "cr9",
+        "ct5",
+        "ob1",
+        "ob3",
+        "ob8",
+        "som1",
+        "som4",
+        "tp1",
+        "tp2",
+        "tp3",
+        "tp4",
+        "tp5"
+      ],
+      "etapes": 21,
+      "modeles": [
+        "echo \"*.tmp\" > .gitignore",
+        "echo \"*/15 * * * * echo RONDE >> ronde.log\" >> reveils.crontab",
+        "echo \"?\" > mission.txt",
+        "echo \"CLE_API=exemple-pas-une-vraie-cle\" > .env",
+        "echo \"Jour 1\" > chronique.txt",
+        "echo \"Jour 2 : un reve\" >> chronique.txt",
+        "echo \"Jour 2 : une balade\" >> chronique.txt",
+        "echo \"Lune donne 2 plumes a Pixel\" >> registre.txt",
+        "echo \"Pixel donne 2 glands a Lune\" > echange.txt",
+        "echo \"Temps\" > mot.txt",
+        "echo \"gribouillis\" >> grimoire.txt",
+        "echo \"pierres : $(find eboulis -type f | wc -l)\"",
+        "echo $((17 % 5))",
+        "echo $((5*5*5*5*5*5 % 23))",
+        "echo $?",
+        "echo -n a | sha256sum",
+        "echo -n b | sha256sum",
+        "echo .env >> .gitignore",
+        "echo bonjour | base64",
+        "echo bonjour | tr 'a-z' 'd-za-c'",
+        "echo triche >> chaine/bloc_1.txt"
+      ]
+    },
+    {
+      "commande": "crypte",
+      "lecons": [
+        "cr1",
+        "cr10",
+        "cr11",
+        "cr12",
+        "cr13",
+        "cr14",
+        "cr2",
+        "cr3",
+        "cr5",
+        "cr6",
+        "cr7",
+        "cr8",
+        "cr9"
+      ],
+      "etapes": 18,
+      "modeles": [
+        "crypte avalanche chat chas",
+        "crypte chaine",
+        "crypte consensus ?",
+        "crypte de",
+        "crypte de ?",
+        "crypte demasque",
+        "crypte donne parchemin.enc",
+        "crypte donne secret.gpg",
+        "crypte mine",
+        "crypte mine 3",
+        "crypte peintures",
+        "crypte quiz",
+        "crypte quiz ? ? ? ? ? ?",
+        "crypte recensement",
+        "crypte registre",
+        "crypte roue ?",
+        "crypte signe echange.txt.asc",
+        "crypte vitrine"
+      ]
+    },
+    {
+      "commande": "sh",
+      "lecons": [
+        "cr10",
+        "cr12",
+        "cr14",
+        "cr4",
+        "ob2",
+        "ob9",
+        "som1",
+        "som2",
+        "som5",
+        "som6",
+        "som7"
+      ],
+      "etapes": 23,
+      "modeles": [
+        "sh -n casse.sh",
+        "sh -n casse.sh && sh casse.sh",
+        "sh -x boucle.sh",
+        "sh bivouac.sh -n 3",
+        "sh bivouac.sh -x",
+        "sh boucle.sh",
+        "sh boussole.sh --help",
+        "sh boussole.sh -c ? -p ?",
+        "sh ctf/porte.sh --help",
+        "sh ctf/porte.sh -k ?",
+        "sh dictionnaire.sh",
+        "sh fragile.sh",
+        "sh fragile.sh \"carnet de bord.txt\"",
+        "sh fragile.sh \"carnet de bord.txt\"; echo $?",
+        "sh mineur.sh 2",
+        "sh sale.sh",
+        "sh test.sh",
+        "sh tests.sh",
+        "sh verifie_chaine.sh",
+        "sh verifie_chaine.sh carnet_de_bord"
+      ]
+    },
+    {
+      "commande": "grep",
+      "lecons": [
+        "cit13",
+        "cit14",
+        "cit15",
+        "cr14",
+        "cr2",
+        "gu2",
+        "ob3",
+        "som3",
+        "som6",
+        "som7"
+      ],
+      "etapes": 14,
+      "modeles": [
+        "grep --help | grep -- '-o'",
+        "grep -E '^[0-9-]{10} \\[(ALERTE|ERREUR)\\]' journal.log > alertes.txt",
+        "grep -E '^[0-9]{4}-[0-9]{2}-[0-9]{2}' journal.log | wc -l",
+        "grep -cE 'ALERTE|ERREUR' journal.log",
+        "grep -h donnees chaine/bloc_*.txt",
+        "grep -n CLE config_partagee.txt",
+        "grep -o '[a-z]' grimoire/mystere.txt | sort | uniq -c | sort -rn | head -3",
+        "grep -oE '[0-9]{4}-[0-9]{2}-[0-9]{2}' journal.log | sort -u | wc -l",
+        "grep -oE 'fragment1=[a-z]+' ctf/registre.log",
+        "grep -r \"TG{\" boites/droits",
+        "grep -r \"TG{\" boites/enumeration",
+        "grep -r mot_de_passe boites/secrets",
+        "grep -rl \"faim\" code_du_jeu/pc/tg",
+        "grep -rn \"def etat_de\" code_du_jeu/pc/tg"
+      ]
+    },
+    {
+      "commande": "observatoire",
+      "lecons": [
+        "ob1",
+        "ob2",
+        "ob3",
+        "ob4",
+        "ob5",
+        "ob6",
+        "ob7",
+        "ob8",
+        "ob9"
+      ],
+      "etapes": 19,
+      "modeles": [
+        "observatoire agent",
+        "observatoire apprendre",
+        "observatoire biais",
+        "observatoire biais ?",
+        "observatoire confier",
+        "observatoire confier ? ? ? ? ? ?",
+        "observatoire consigne ?",
+        "observatoire decoupe ? ? ?",
+        "observatoire equipe",
+        "observatoire esprit",
+        "observatoire mission",
+        "observatoire mots",
+        "observatoire nuances",
+        "observatoire nuances ? ? ? ? ?",
+        "observatoire oubli ?",
+        "observatoire perroquet ? ? ?",
+        "observatoire piege ?",
+        "observatoire secrets",
+        "observatoire verifier"
+      ]
+    },
+    {
+      "commande": "sommet",
+      "lecons": [
+        "som1",
+        "som2",
+        "som3",
+        "som4",
+        "som5",
+        "som6",
+        "som7"
+      ],
+      "etapes": 17,
+      "modeles": [
+        "sommet alertes ?",
+        "sommet arrivee ?",
+        "sommet bivouac",
+        "sommet boussole",
+        "sommet bug ?",
+        "sommet casse",
+        "sommet ctf",
+        "sommet dates ?",
+        "sommet defi",
+        "sommet drapeau ?",
+        "sommet eboulis",
+        "sommet fragile",
+        "sommet journal",
+        "sommet ligne ?",
+        "sommet lourd ?",
+        "sommet records",
+        "sommet strace"
+      ]
+    },
+    {
+      "commande": "guilde",
+      "lecons": [
+        "gu1",
+        "gu2",
+        "gu3",
+        "gu4",
+        "gu5",
+        "gu6"
+      ],
+      "etapes": 22,
+      "modeles": [
+        "guilde certificat",
+        "guilde cle",
+        "guilde compiler",
+        "guilde contribution",
+        "guilde copie",
+        "guilde depot",
+        "guilde disque ?",
+        "guilde disques",
+        "guilde faim ?",
+        "guilde fusion",
+        "guilde gcc",
+        "guilde gratuit",
+        "guilde gratuit ? ? ? ?",
+        "guilde libertes",
+        "guilde libertes ? ? ? ?",
+        "guilde licence ?",
+        "guilde licence terminagotchi",
+        "guilde piece",
+        "guilde sauver",
+        "guilde stl",
+        "guilde trou ? ?",
+        "guilde volume ?"
+      ]
+    },
+    {
+      "commande": "citadelle",
+      "lecons": [
+        "cit11",
+        "cit12",
+        "cit13",
+        "cit14",
+        "cit15",
+        "cit16"
+      ],
+      "etapes": 12,
+      "modeles": [
+        "citadelle boites",
+        "citadelle drapeau ?",
+        "citadelle facteur",
+        "citadelle facteur ? ? ?",
+        "citadelle force",
+        "citadelle inspecteur droits",
+        "citadelle inspecteur enumeration",
+        "citadelle inspecteur secrets",
+        "citadelle rotation secrets",
+        "citadelle vague"
+      ]
+    },
+    {
+      "commande": "sed",
+      "lecons": [
+        "gu4",
+        "ob3",
+        "som1",
+        "som3",
+        "som5",
+        "tp3"
+      ],
+      "etapes": 8,
+      "modeles": [
+        "sed -E 's/^([0-9]{4})-([0-9]{2})-([0-9]{2})/\\3\\/\\2\\/\\1/' alertes.txt",
+        "sed -i '/CLE_API/d' config_partagee.txt",
+        "sed -i '/^[<=>]\\{7\\}/d' chronique.txt",
+        "sed -i '2i set -euo pipefail' fragile.sh",
+        "sed -i '6s/$/; then/' casse.sh",
+        "sed -i 's/?/?/' langues/fr.txt",
+        "sed -i 's/cp $carnet/cp \"$carnet\"/' fragile.sh",
+        "sed -i 's/totl=/total=/' boucle.sh && sh boucle.sh"
+      ]
+    },
+    {
+      "commande": "head",
+      "lecons": [
+        "cr5",
+        "cr7",
+        "gu2",
+        "gu5",
+        "ob5",
+        "som3"
+      ],
+      "etapes": 7,
+      "modeles": [
+        "head -3 porte_cle.stl",
+        "head -40 code_du_jeu/pc/tg/satiete.py",
+        "head -5 exemples.txt",
+        "head -5 journal.log",
+        "head -c 16 /dev/urandom | xxd",
+        "head -c 8 parchemin.enc",
+        "head code_du_jeu/LICENSE"
+      ]
+    },
+    {
+      "commande": "git",
+      "lecons": [
+        "tp1",
+        "tp2",
+        "tp3",
+        "tp4",
+        "tp5"
+      ],
+      "etapes": 28,
+      "modeles": [
+        "git add chronique.txt",
+        "git cat-file -p HEAD",
+        "git checkout ?~1 -- grimoire.txt",
+        "git clone . ../copie_de_mon_ami",
+        "git commit -am \"La balade\"",
+        "git commit -am \"Le reve\"",
+        "git commit -am \"Retrouve la formule secrete\"",
+        "git commit -am \"Reunit les deux histoires\"",
+        "git commit -m \"Jour 1\"",
+        "git config user.email \"apprenti@temps.invalid\"",
+        "git config user.name \"Apprenti du Temps\"",
+        "git diff",
+        "git hash-object mot.txt",
+        "git init -b main album",
+        "git log --oneline",
+        "git log --oneline --graph",
+        "git log --oneline -S secret",
+        "git merge reve",
+        "git pull ../copie_de_mon_ami",
+        "git remote -v",
+        "git restore grimoire.txt",
+        "git show ?",
+        "git status",
+        "git switch -c reve",
+        "git switch main"
+      ]
+    },
+    {
+      "commande": "sha256sum",
+      "lecons": [
+        "cr10",
+        "cr11",
+        "cr3",
+        "gu6",
+        "sm9"
+      ],
+      "etapes": 9,
+      "modeles": [
+        "sha256sum -c image_linux_exemple.iso.sha256",
+        "sha256sum -c sauvegarde.sha256",
+        "sha256sum -c sceaux.sha256",
+        "sha256sum chaine/bloc_0.txt",
+        "sha256sum copies/*/registre.txt",
+        "sha256sum copies/*/registre.txt | cut -c1-64 | sort | uniq -c",
+        "sha256sum image_linux_exemple.iso",
+        "sha256sum image_linux_exemple.iso cle_usb.img",
+        "sha256sum sauvegarde.tar.gz > sauvegarde.sha256"
+      ]
+    },
+    {
+      "commande": "temps",
+      "lecons": [
+        "tp1",
+        "tp2",
+        "tp3",
+        "tp4",
+        "tp5"
+      ],
+      "etapes": 9,
+      "modeles": [
+        "temps album",
+        "temps ami",
+        "temps bateau",
+        "temps bilan",
+        "temps branches",
+        "temps empreintes",
+        "temps grimoire",
+        "temps partage",
+        "temps perdu ?"
+      ]
+    },
+    {
+      "commande": "diff",
+      "lecons": [
+        "cit11",
+        "cr11",
+        "gu4",
+        "ob4",
+        "ob9"
+      ],
+      "etapes": 5,
+      "modeles": [
+        "diff .avant/a_nourrir.txt a_nourrir.txt",
+        "diff .origine/fr.txt langues/fr.txt",
+        "diff copies/feu/registre.txt copies/?/registre.txt",
+        "diff invites.txt liste.txt",
+        "diff vraie_lettre.txt lettre_du_facteur.txt"
+      ]
+    },
+    {
+      "commande": "controle",
+      "lecons": [
+        "ct5",
+        "ct6",
+        "ct7",
+        "ct8"
+      ],
+      "etapes": 20,
+      "modeles": [
+        "controle alerte",
+        "controle colis",
+        "controle construire ? ? ? ?",
+        "controle conteneurs",
+        "controle cron \"? ? ? ? ?\"",
+        "controle dependances",
+        "controle depots",
+        "controle distribution ?",
+        "controle familles",
+        "controle familles ? ? ? ? ?",
+        "controle formats",
+        "controle installer",
+        "controle magasin",
+        "controle ps",
+        "controle rayons ? ? ? ? ?",
+        "controle reveils",
+        "controle services",
+        "controle tableau",
+        "controle useradd ?"
+      ]
+    },
+    {
+      "commande": "machines",
+      "lecons": [
+        "sm10",
+        "sm7",
+        "sm8",
+        "sm9"
+      ],
+      "etapes": 10,
+      "modeles": [
+        "machines adulte",
+        "machines conteneur",
+        "machines demarre",
+        "machines drapeau ?",
+        "machines energie",
+        "machines ferme",
+        "machines monte",
+        "machines monte ? ? ? ? ? ?",
+        "machines panne",
+        "machines vm"
+      ]
+    },
+    {
+      "commande": "find",
+      "lecons": [
+        "cit14",
+        "som4",
+        "som7",
+        "tp5"
+      ],
+      "etapes": 6,
+      "modeles": [
+        "find . -type f -newer repere.txt",
+        "find boites/droits -perm -o+w",
+        "find ctf -name '*.frag' -print0 | xargs -0 cat",
+        "find eboulis -type f",
+        "find eboulis -type f -print0 | xargs -0 wc -c | sort -nr | head -6",
+        "find eboulis -type f | xargs wc -c"
+      ]
+    },
+    {
+      "commande": "openssl",
+      "lecons": [
+        "cit10",
+        "cr4",
+        "cr5",
+        "cr7"
+      ],
+      "etapes": 6,
+      "modeles": [
+        "openssl enc -aes-256-cbc -pbkdf2 -in lettre.txt -out lettre.enc -pass pass:licorne-violette-exemple",
+        "openssl enc -aes-256-cbc -pbkdf2 -in parchemin.txt -out parchemin.enc -pass pass:sphinx-de-givre-exemple",
+        "openssl enc -d -aes-256-cbc -pbkdf2 -in lettre.enc -pass pass:licorne-violette-exemple",
+        "openssl enc -d -aes-256-cbc -pbkdf2 -in lettre.enc -pass pass:mauvaise-cle",
+        "openssl passwd -6 licorne",
+        "openssl rand -hex 16"
+      ]
+    },
+    {
+      "commande": "wc",
+      "lecons": [
+        "cit12",
+        "ob2",
+        "ob8",
+        "ob9"
+      ],
+      "etapes": 4,
+      "modeles": [
+        "wc -l < liste.txt > compte.txt",
+        "wc -l creatures.txt tri.txt",
+        "wc -l exemples.txt",
+        "wc -l mots.txt"
+      ]
+    },
+    {
+      "commande": "assistant",
+      "lecons": [
+        "ob1",
+        "ob2",
+        "ob8"
+      ],
+      "etapes": 5,
+      "modeles": [
+        "assistant fausses ? ?",
+        "assistant mission.txt > rapport.txt",
+        "assistant mission_floue.txt",
+        "assistant mission_tri.txt > tri.txt",
+        "assistant questions"
+      ]
+    },
+    {
+      "commande": "ls",
+      "lecons": [
+        "gu2",
+        "ob9",
+        "som2"
+      ],
+      "etapes": 4,
+      "modeles": [
+        "ls -R code_du_jeu",
+        "ls brouillon.*",
+        "ls brouillon.* | wc -l",
+        "ls copies | wc -l"
+      ]
+    },
+    {
+      "commande": "chmod",
+      "lecons": [
+        "cit13",
+        "cit14",
+        "ob3"
+      ],
+      "etapes": 3,
+      "modeles": [
+        "chmod 600 .env",
+        "chmod o-rwx boites/droits/*",
+        "chmod o-rwx boites/enumeration/.cave_oubliee"
+      ]
+    },
+    {
+      "commande": "agent",
+      "lecons": [
+        "ob4",
+        "ob9"
+      ],
+      "etapes": 9,
+      "modeles": [
+        "agent bilan",
+        "agent boucle",
+        "agent equipe",
+        "agent lance",
+        "agent refuse ?",
+        "agent stop",
+        "agent valide"
+      ]
+    },
+    {
+      "commande": "devine-type",
+      "lecons": [
+        "ob5",
+        "ob6"
+      ],
+      "etapes": 6,
+      "modeles": [
+        "devine-type apprends exemples.txt",
+        "devine-type apprends volcan.txt",
+        "devine-type teste autres.txt",
+        "devine-type teste nouvelle.txt"
+      ]
+    },
+    {
+      "commande": "gpg",
+      "lecons": [
+        "cr13",
+        "cr6"
+      ],
+      "etapes": 6,
+      "modeles": [
+        "gpg --homedir .trousseau --batch --passphrase \"\" --quick-gen-key explorateur@crypte.example",
+        "gpg --homedir .trousseau --clearsign echange.txt",
+        "gpg --homedir .trousseau --clearsign message.txt",
+        "gpg --homedir .trousseau --verify echanges/faux.txt.asc",
+        "gpg --homedir .trousseau --verify message.txt.asc",
+        "gpg --homedir .trousseau -e -r creature@crypte.example -o secret.gpg secret.txt"
+      ]
+    },
+    {
+      "commande": "tr",
+      "lecons": [
+        "cr2",
+        "ob7"
+      ],
+      "etapes": 4,
+      "modeles": [
+        "tr ' ' '\\n' < histoire.txt > mots.txt",
+        "tr ' ' '\\n' < histoire.txt | sort | uniq -c | sort -rn | head -5",
+        "tr 'a-z' 'n-za-m' < grimoire/rot13.txt",
+        "tr 'd-za-c' 'a-z' < grimoire/cesar.txt"
+      ]
+    },
+    {
+      "commande": "cd",
+      "lecons": [
+        "tp4",
+        "tp5"
+      ],
+      "etapes": 3,
+      "modeles": [
+        "cd ../album",
+        "cd ../copie_de_mon_ami",
+        "cd ../empreintes"
+      ]
+    },
+    {
+      "commande": "cp",
+      "lecons": [
+        "cr10",
+        "sm9"
+      ],
+      "etapes": 3,
+      "modeles": [
+        "cp archives/bloc_1.txt chaine/",
+        "cp sauvegarde.tar.gz sauvegarde.sha256 ferme/disque_2/",
+        "cp sauvegarde.tar.gz sauvegarde.sha256 ferme/loin/"
+      ]
+    },
+    {
+      "commande": "cut",
+      "lecons": [
+        "ob5",
+        "ob6"
+      ],
+      "etapes": 3,
+      "modeles": [
+        "cut -d ' ' -f 3 volcan.txt | sort | uniq -c",
+        "cut -d ' ' -f 4 exemples.txt | sort | uniq -c",
+        "cut -d ' ' -f 4 volcan.txt | sort | uniq -c"
+      ]
+    },
+    {
+      "commande": "rm",
+      "lecons": [
+        "cit15",
+        "som2"
+      ],
+      "etapes": 2,
+      "modeles": [
+        "rm boites/secrets/.historique_fictif",
+        "rm brouillon.*"
+      ]
+    },
+    {
+      "commande": "tail",
+      "lecons": [
+        "ct6",
+        "ob7"
+      ],
+      "etapes": 2,
+      "modeles": [
+        "tail -2 equipage.txt",
+        "tail -n +2 mots.txt | paste -d ' ' mots.txt - | sort | uniq -c | sort -rn | head -5"
+      ]
+    },
+    {
+      "commande": "web",
+      "lecons": [
+        "telephone1",
+        "tour1"
+      ],
+      "etapes": 2,
+      "modeles": [
+        "web example.com",
+        "web wikipedia.org"
+      ]
+    },
+    {
+      "commande": "devine-mot",
+      "lecons": [
+        "ob7"
+      ],
+      "etapes": 2,
+      "modeles": [
+        "devine-mot phrase ?",
+        "devine-mot suite ?"
+      ]
+    },
+    {
+      "commande": "lampe",
+      "lecons": [
+        "telephone0"
+      ],
+      "etapes": 2,
+      "modeles": [
+        "lampe off",
+        "lampe on"
+      ]
+    },
+    {
+      "commande": "sort",
+      "lecons": [
+        "ob2"
+      ],
+      "etapes": 2,
+      "modeles": [
+        "sort creatures.txt > tri.txt && sh test.sh",
+        "sort creatures.txt | diff - tri.txt"
+      ]
+    },
+    {
+      "commande": "tar",
+      "lecons": [
+        "sm9"
+      ],
+      "etapes": 2,
+      "modeles": [
+        "tar czf sauvegarde.tar.gz collection.txt",
+        "tar xzf sauvegarde.tar.gz -C ../.."
+      ]
+    },
+    {
+      "commande": "applis",
+      "lecons": [
+        "telephone1"
+      ],
+      "etapes": 1,
+      "modeles": [
+        "applis"
+      ]
+    },
+    {
+      "commande": "badges",
+      "lecons": [
+        "som7"
+      ],
+      "etapes": 1,
+      "modeles": [
+        "badges grades"
+      ]
+    },
+    {
+      "commande": "base64",
+      "lecons": [
+        "cr1"
+      ],
+      "etapes": 1,
+      "modeles": [
+        "base64 -d messages/message_1.txt"
+      ]
+    },
+    {
+      "commande": "batterie",
+      "lecons": [
+        "telephone0"
+      ],
+      "etapes": 1,
+      "modeles": [
+        "batterie"
+      ]
+    },
+    {
+      "commande": "carte",
+      "lecons": [
+        "telephone1"
+      ],
+      "etapes": 1,
+      "modeles": [
+        "carte tour eiffel"
+      ]
+    },
+    {
+      "commande": "curl",
+      "lecons": [
+        "cit11"
+      ],
+      "etapes": 1,
+      "modeles": [
+        "curl -s http://localhost:8042/courrier"
+      ]
+    },
+    {
+      "commande": "dd",
+      "lecons": [
+        "gu6"
+      ],
+      "etapes": 1,
+      "modeles": [
+        "dd if=image_linux_exemple.iso of=cle_usb.img bs=64k"
+      ]
+    },
+    {
+      "commande": "dis",
+      "lecons": [
+        "telephone2"
+      ],
+      "etapes": 1,
+      "modeles": [
+        "dis bonjour"
+      ]
+    },
+    {
+      "commande": "du",
+      "lecons": [
+        "sm8"
+      ],
+      "etapes": 1,
+      "modeles": [
+        "du -sh ."
+      ]
+    },
+    {
+      "commande": "explique",
+      "lecons": [
+        "ob8"
+      ],
+      "etapes": 1,
+      "modeles": [
+        "explique rm"
+      ]
+    },
+    {
+      "commande": "export",
+      "lecons": [
+        "ob3"
+      ],
+      "etapes": 1,
+      "modeles": [
+        "export CLE_API=exemple-pas-une-vraie-cle && echo ${#CLE_API}"
+      ]
+    },
+    {
+      "commande": "ouvre",
+      "lecons": [
+        "telephone1"
+      ],
+      "etapes": 1,
+      "modeles": [
+        "ouvre parametres"
+      ]
+    },
+    {
+      "commande": "partage",
+      "lecons": [
+        "telephone2"
+      ],
+      "etapes": 1,
+      "modeles": [
+        "partage coucou"
+      ]
+    },
+    {
+      "commande": "ping",
+      "lecons": [
+        "tour0"
+      ],
+      "etapes": 1,
+      "modeles": [
+        "ping -c 3 example.com"
+      ]
+    },
+    {
+      "commande": "printf",
+      "lecons": [
+        "tp5"
+      ],
+      "etapes": 1,
+      "modeles": [
+        "printf 'blob 6\\0temps\\n' | sha1sum"
+      ]
+    },
+    {
+      "commande": "shuf",
+      "lecons": [
+        "cit12"
+      ],
+      "etapes": 1,
+      "modeles": [
+        "shuf -n 4 mots.txt"
+      ]
+    },
+    {
+      "commande": "sms",
+      "lecons": [
+        "telephone2"
+      ],
+      "etapes": 1,
+      "modeles": [
+        "sms 0612345678 coucou"
+      ]
+    },
+    {
+      "commande": "vibre",
+      "lecons": [
+        "telephone0"
+      ],
+      "etapes": 1,
+      "modeles": [
+        "vibre 300"
+      ]
+    },
+    {
+      "commande": "xxd",
+      "lecons": [
+        "cr1"
+      ],
+      "etapes": 1,
+      "modeles": [
+        "xxd -r -p messages/message_2.txt"
+      ]
+    }
+  ],
+  "portesReference": {
+    "cave": {
+      "lecons": [],
+      "ouvertProfilP1": true,
+      "chapitres": [
+        "nid"
+      ]
+    },
+    "sommet": {
+      "lecons": [],
+      "minimumMondes": 3,
+      "ouvertProfilP1": false,
+      "paliersPossibles": [
+        "at3",
+        "cit3",
+        "cr3",
+        "ct3",
+        "dn3",
+        "fo3",
+        "gu3",
+        "ob3",
+        "on3",
+        "port3",
+        "sm3",
+        "tp3"
+      ],
+      "mondesPossibles": [
+        "robots",
+        "citadelle",
+        "crypte",
+        "controle",
+        "donnees",
+        "forge",
+        "guilde",
+        "observatoire",
+        "ondes",
+        "port",
+        "machinerie",
+        "temps"
+      ],
+      "chapitres": []
+    },
+    "nid": {
+      "lecons": [],
+      "ouvertProfilP1": true,
+      "chapitres": [
+        "reveil"
+      ]
+    },
+    "telephone": {
+      "lecons": [],
+      "ouvertProfilP1": true,
+      "chapitres": [
+        "nid"
+      ]
+    },
+    "citadelle": {
+      "lecons": [],
+      "ouvertProfilP1": true,
+      "chapitres": [
+        "nid",
+        "cave",
+        "bibliotheque"
+      ]
+    },
+    "reveil": {
+      "lecons": [],
+      "ouvertProfilP1": true,
+      "chapitres": []
+    },
+    "atelier": {
+      "lecons": [],
+      "ouvertProfilP1": true,
+      "chapitres": [
+        "nid"
+      ]
+    },
+    "temps": {
+      "lecons": [],
+      "ouvertProfilP1": true,
+      "chapitres": [
+        "nid",
+        "bibliotheque"
+      ]
+    },
+    "tour": {
+      "lecons": [],
+      "ouvertProfilP1": true,
+      "chapitres": [
+        "nid"
+      ]
+    },
+    "grenier": {
+      "lecons": [],
+      "ouvertProfilP1": true,
+      "chapitres": [
+        "nid"
+      ]
+    },
+    "coeur": {
+      "lecons": [],
+      "ailesPossibles": [
+        "grenier",
+        "cave",
+        "bibliotheque",
+        "machines",
+        "dortoir",
+        "atelier",
+        "tour"
+      ],
+      "ouvertProfilP1": false,
+      "chapitres": [],
+      "minimumAiles": 5
+    },
+    "bibliotheque": {
+      "lecons": [],
+      "ouvertProfilP1": true,
+      "chapitres": [
+        "nid"
+      ]
+    },
+    "donnees": {
+      "lecons": [],
+      "ouvertProfilP1": true,
+      "chapitres": [
+        "nid",
+        "bibliotheque"
+      ]
+    },
+    "port": {
+      "lecons": [],
+      "ouvertProfilP1": true,
+      "chapitres": [
+        "nid",
+        "bibliotheque"
+      ]
+    },
+    "forge": {
+      "lecons": [],
+      "ouvertProfilP1": true,
+      "chapitres": [
+        "nid",
+        "bibliotheque"
+      ]
+    },
+    "guilde": {
+      "lecons": [],
+      "ouvertProfilP1": true,
+      "chapitres": [
+        "nid",
+        "bibliotheque"
+      ]
+    },
+    "crypte": {
+      "lecons": [
+        "cit0"
+      ],
+      "ouvertProfilP1": false,
+      "chapitres": [
+        "nid",
+        "cave",
+        "bibliotheque"
+      ]
+    },
+    "machines": {
+      "lecons": [],
+      "ouvertProfilP1": true,
+      "chapitres": [
+        "nid"
+      ]
+    },
+    "observatoire": {
+      "lecons": [],
+      "ouvertProfilP1": true,
+      "chapitres": [
+        "nid",
+        "cave",
+        "bibliotheque"
+      ]
+    },
+    "robots": {
+      "lecons": [],
+      "ouvertProfilP1": true,
+      "chapitres": [
+        "nid",
+        "bibliotheque"
+      ]
+    },
+    "ondes": {
+      "lecons": [
+        "port7",
+        "sm3"
+      ],
+      "ouvertProfilP1": false,
+      "chapitres": [
+        "nid",
+        "bibliotheque"
+      ]
+    },
+    "machinerie": {
+      "lecons": [],
+      "ouvertProfilP1": true,
+      "chapitres": [
+        "reveil",
+        "nid",
+        "bibliotheque"
+      ]
+    },
+    "controle": {
+      "lecons": [],
+      "ouvertProfilP1": true,
+      "chapitres": [
+        "reveil",
+        "nid",
+        "cave",
+        "bibliotheque"
+      ]
+    },
+    "dortoir": {
+      "lecons": [],
+      "ouvertProfilP1": true,
+      "chapitres": [
+        "nid"
+      ]
+    }
+  },
+  "referencePortes": "9c5d019",
+  "sansRefus": [
+    "cr0",
+    "gu0",
+    "ob0",
+    "tp0",
+    "som0"
+  ],
+  "restants": [
+    {
+      "id": "tour0",
+      "chapitre": "tour",
+      "titre": "Le radar",
+      "titres": {
+        "fr": {
+          "cle": "lec.reseau0.titre",
+          "texte": "Le radar"
+        },
+        "en": {
+          "cle": "lec.reseau0.titre",
+          "texte": "The radar"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": true,
+          "echecAttendu": false,
+          "commande": "ping -c 3 example.com",
+          "id": "tour0",
+          "etape": 2
+        }
+      ],
+      "admis": [
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "destination": "tour",
+          "echecAttendu": false,
+          "commande": "cd ~/terrain_terminagotchi/tour",
+          "id": "tour0",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": true,
+          "echecAttendu": false,
+          "commande": "ifconfig",
+          "id": "tour0",
+          "etape": 3
+        }
+      ],
+      "anterieuresManquantes": []
+    },
+    {
+      "id": "tour1",
+      "chapitre": "tour",
+      "titre": "Le facteur",
+      "titres": {
+        "fr": {
+          "cle": "lec.reseau1.titre",
+          "texte": "Le facteur"
+        },
+        "en": {
+          "cle": "lec.reseau1.titre",
+          "texte": "The postman"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "web example.com",
+          "id": "tour1",
+          "etape": 2
+        }
+      ],
+      "admis": [
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "hostname",
+          "id": "tour1",
+          "etape": 1
+        }
+      ],
+      "anterieuresManquantes": [
+        "tour0"
+      ]
+    },
+    {
+      "id": "telephone0",
+      "chapitre": "telephone",
+      "titre": "Les petits pouvoirs",
+      "titres": {
+        "fr": {
+          "cle": "lec.android0.titre",
+          "texte": "Les petits pouvoirs"
+        },
+        "en": {
+          "cle": "lec.android0.titre",
+          "texte": "Little powers"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "lampe on",
+          "id": "telephone0",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "lampe off",
+          "id": "telephone0",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "vibre 300",
+          "id": "telephone0",
+          "etape": 3
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "batterie",
+          "id": "telephone0",
+          "etape": 4
+        }
+      ],
+      "admis": [],
+      "anterieuresManquantes": []
+    },
+    {
+      "id": "telephone1",
+      "chapitre": "telephone",
+      "titre": "Ouvrir le monde",
+      "titres": {
+        "fr": {
+          "cle": "lec.android1.titre",
+          "texte": "Ouvrir le monde"
+        },
+        "en": {
+          "cle": "lec.android1.titre",
+          "texte": "Opening up the world"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "applis",
+          "id": "telephone1",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "ouvre parametres",
+          "id": "telephone1",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "web wikipedia.org",
+          "id": "telephone1",
+          "etape": 3
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "carte tour eiffel",
+          "id": "telephone1",
+          "etape": 4
+        }
+      ],
+      "admis": [],
+      "anterieuresManquantes": [
+        "telephone0"
+      ]
+    },
+    {
+      "id": "telephone2",
+      "chapitre": "telephone",
+      "titre": "Le messager",
+      "titres": {
+        "fr": {
+          "cle": "arbre.telephone2.titre",
+          "texte": "Le messager"
+        },
+        "en": {
+          "cle": "arbre.telephone2.titre",
+          "texte": "The messenger"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "dis bonjour",
+          "id": "telephone2",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "partage coucou",
+          "id": "telephone2",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sms 0612345678 coucou",
+          "id": "telephone2",
+          "etape": 3
+        }
+      ],
+      "admis": [],
+      "anterieuresManquantes": [
+        "telephone0",
+        "telephone1"
+      ]
+    },
+    {
+      "id": "cit10",
+      "chapitre": "citadelle",
+      "titre": "Le coffre à une clé",
+      "titres": {
+        "fr": {
+          "cle": "hist.cit10.titre",
+          "texte": "Le coffre à une clé"
+        },
+        "en": {
+          "cle": "hist.cit10.titre",
+          "texte": "The one-key chest"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "openssl enc -aes-256-cbc -pbkdf2 -in lettre.txt -out lettre.enc -pass pass:licorne-violette-exemple",
+          "id": "cit10",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": true,
+          "commande": "openssl enc -d -aes-256-cbc -pbkdf2 -in lettre.enc -pass pass:mauvaise-cle",
+          "id": "cit10",
+          "etape": 3
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "openssl enc -d -aes-256-cbc -pbkdf2 -in lettre.enc -pass pass:licorne-violette-exemple",
+          "id": "cit10",
+          "etape": 4
+        }
+      ],
+      "admis": [
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "cat lettre.txt",
+          "lieu": "citadelle",
+          "id": "cit10",
+          "etape": 1
+        }
+      ],
+      "anterieuresManquantes": []
+    },
+    {
+      "id": "cit11",
+      "chapitre": "citadelle",
+      "titre": "Le faux facteur",
+      "titres": {
+        "fr": {
+          "cle": "hist.cit11.titre",
+          "texte": "Le faux facteur"
+        },
+        "en": {
+          "cle": "hist.cit11.titre",
+          "texte": "The fake mail carrier"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": true,
+          "commande": "diff vraie_lettre.txt lettre_du_facteur.txt",
+          "lieu": "citadelle",
+          "id": "cit11",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "curl -s http://localhost:8042/courrier",
+          "id": "cit11",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "citadelle facteur",
+          "id": "cit11",
+          "etape": 3
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "citadelle facteur ? ? ?",
+          "id": "cit11",
+          "etape": 4
+        }
+      ],
+      "admis": [],
+      "anterieuresManquantes": [
+        "cit10"
+      ]
+    },
+    {
+      "id": "cit12",
+      "chapitre": "citadelle",
+      "titre": "La phrase de passe",
+      "titres": {
+        "fr": {
+          "cle": "hist.cit12.titre",
+          "texte": "La phrase de passe"
+        },
+        "en": {
+          "cle": "hist.cit12.titre",
+          "texte": "The passphrase"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "wc -l mots.txt",
+          "lieu": "citadelle",
+          "id": "cit12",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "shuf -n 4 mots.txt",
+          "id": "cit12",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "citadelle force",
+          "id": "cit12",
+          "etape": 3
+        }
+      ],
+      "admis": [],
+      "anterieuresManquantes": [
+        "cit10",
+        "cit11"
+      ]
+    },
+    {
+      "id": "cit13",
+      "chapitre": "citadelle",
+      "titre": "Boîte : la cave oubliée",
+      "titres": {
+        "fr": {
+          "cle": "hist.cit13.titre",
+          "texte": "Boîte : la cave oubliée"
+        },
+        "en": {
+          "cle": "hist.cit13.titre",
+          "texte": "Box: the forgotten cellar"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "citadelle boites",
+          "lieu": "citadelle",
+          "id": "cit13",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "grep -r \"TG{\" boites/enumeration",
+          "id": "cit13",
+          "etape": 3
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "citadelle drapeau ?",
+          "id": "cit13",
+          "etape": 4
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "chmod o-rwx boites/enumeration/.cave_oubliee",
+          "id": "cit13",
+          "etape": 5
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "citadelle inspecteur enumeration",
+          "id": "cit13",
+          "etape": 6
+        }
+      ],
+      "admis": [
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "ls -la boites/enumeration",
+          "id": "cit13",
+          "etape": 2
+        }
+      ],
+      "anterieuresManquantes": [
+        "cit10",
+        "cit11",
+        "cit12"
+      ]
+    },
+    {
+      "id": "cit14",
+      "chapitre": "citadelle",
+      "titre": "Boîte : les droits mal réglés",
+      "titres": {
+        "fr": {
+          "cle": "hist.cit14.titre",
+          "texte": "Boîte : les droits mal réglés"
+        },
+        "en": {
+          "cle": "hist.cit14.titre",
+          "texte": "Box: the badly set permissions"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "find boites/droits -perm -o+w",
+          "id": "cit14",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "grep -r \"TG{\" boites/droits",
+          "id": "cit14",
+          "etape": 3
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "citadelle drapeau ?",
+          "id": "cit14",
+          "etape": 4
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "chmod o-rwx boites/droits/*",
+          "id": "cit14",
+          "etape": 5
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "citadelle inspecteur droits",
+          "id": "cit14",
+          "etape": 6
+        }
+      ],
+      "admis": [
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "ls -l boites/droits",
+          "lieu": "citadelle",
+          "id": "cit14",
+          "etape": 1
+        }
+      ],
+      "anterieuresManquantes": [
+        "cit10",
+        "cit11",
+        "cit12",
+        "cit13"
+      ]
+    },
+    {
+      "id": "cit15",
+      "chapitre": "citadelle",
+      "titre": "Boîte : les secrets oubliés",
+      "titres": {
+        "fr": {
+          "cle": "hist.cit15.titre",
+          "texte": "Boîte : les secrets oubliés"
+        },
+        "en": {
+          "cle": "hist.cit15.titre",
+          "texte": "Box: the forgotten secrets"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "grep -r mot_de_passe boites/secrets",
+          "id": "cit15",
+          "etape": 2
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "citadelle drapeau ?",
+          "id": "cit15",
+          "etape": 3
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "rm boites/secrets/.historique_fictif",
+          "id": "cit15",
+          "etape": 4
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "citadelle rotation secrets",
+          "id": "cit15",
+          "etape": 5
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "citadelle inspecteur secrets",
+          "id": "cit15",
+          "etape": 6
+        }
+      ],
+      "admis": [
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "ls -la boites/secrets",
+          "lieu": "citadelle",
+          "id": "cit15",
+          "etape": 1
+        }
+      ],
+      "anterieuresManquantes": [
+        "cit10",
+        "cit11",
+        "cit12",
+        "cit13",
+        "cit14"
+      ]
+    },
+    {
+      "id": "cit16",
+      "chapitre": "citadelle",
+      "titre": "La grande vague",
+      "titres": {
+        "fr": {
+          "cle": "hist.cit16.titre",
+          "texte": "La grande vague"
+        },
+        "en": {
+          "cle": "hist.cit16.titre",
+          "texte": "The great wave"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "citadelle vague",
+          "id": "cit16",
+          "etape": 2
+        }
+      ],
+      "admis": [
+        {
+          "verificationFichier": false,
+          "classe": "locale",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "ss -tln",
+          "id": "cit16",
+          "etape": 1
+        },
+        {
+          "verificationFichier": true,
+          "classe": "locale",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "citadelle tableau",
+          "id": "cit16",
+          "etape": 3
+        }
+      ],
+      "anterieuresManquantes": [
+        "cit10",
+        "cit11",
+        "cit12",
+        "cit13",
+        "cit14",
+        "cit15"
+      ]
+    },
+    {
+      "id": "cr0",
+      "chapitre": "crypte",
+      "titre": "La porte du sphinx",
+      "titres": {
+        "fr": {
+          "cle": "hist.cr0.titre",
+          "texte": "La porte du sphinx"
+        },
+        "en": {
+          "cle": "hist.cr0.titre",
+          "texte": "The sphinx's door"
+        }
+      },
+      "refus": [],
+      "admis": [
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "destination": "crypte",
+          "echecAttendu": false,
+          "commande": "cd ~/terrain_terminagotchi/crypte",
+          "id": "cr0",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "ls",
+          "lieu": "crypte",
+          "id": "cr0",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "cat regle_du_sphinx.txt",
+          "id": "cr0",
+          "etape": 3
+        }
+      ],
+      "anterieuresManquantes": []
+    },
+    {
+      "id": "cr1",
+      "chapitre": "crypte",
+      "titre": "Cacher n'est pas chiffrer",
+      "titres": {
+        "fr": {
+          "cle": "hist.cr1.titre",
+          "texte": "Cacher n'est pas chiffrer"
+        },
+        "en": {
+          "cle": "hist.cr1.titre",
+          "texte": "Hiding is not encrypting"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "echo bonjour | base64",
+          "lieu": "crypte",
+          "id": "cr1",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "base64 -d messages/message_1.txt",
+          "id": "cr1",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "xxd -r -p messages/message_2.txt",
+          "id": "cr1",
+          "etape": 3
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "crypte demasque",
+          "id": "cr1",
+          "etape": 4
+        }
+      ],
+      "admis": [],
+      "anterieuresManquantes": [
+        "cr0"
+      ]
+    },
+    {
+      "id": "cr2",
+      "chapitre": "crypte",
+      "titre": "Les codes anciens",
+      "titres": {
+        "fr": {
+          "cle": "hist.cr2.titre",
+          "texte": "Les codes anciens"
+        },
+        "en": {
+          "cle": "hist.cr2.titre",
+          "texte": "The ancient codes"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "echo bonjour | tr 'a-z' 'd-za-c'",
+          "lieu": "crypte",
+          "id": "cr2",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "tr 'd-za-c' 'a-z' < grimoire/cesar.txt",
+          "id": "cr2",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "tr 'a-z' 'n-za-m' < grimoire/rot13.txt",
+          "id": "cr2",
+          "etape": 3
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "grep -o '[a-z]' grimoire/mystere.txt | sort | uniq -c | sort -rn | head -3",
+          "id": "cr2",
+          "etape": 4
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "crypte roue ?",
+          "id": "cr2",
+          "etape": 5
+        }
+      ],
+      "admis": [],
+      "anterieuresManquantes": [
+        "cr0",
+        "cr1"
+      ]
+    },
+    {
+      "id": "cr3",
+      "chapitre": "crypte",
+      "titre": "Les empreintes",
+      "titres": {
+        "fr": {
+          "cle": "hist.cr3.titre",
+          "texte": "Les empreintes"
+        },
+        "en": {
+          "cle": "hist.cr3.titre",
+          "texte": "Fingerprints"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "echo -n a | sha256sum",
+          "lieu": "crypte",
+          "id": "cr3",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "echo -n b | sha256sum",
+          "id": "cr3",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "crypte avalanche chat chas",
+          "id": "cr3",
+          "etape": 3
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": true,
+          "commande": "sha256sum -c sceaux.sha256",
+          "id": "cr3",
+          "etape": 4
+        }
+      ],
+      "admis": [],
+      "anterieuresManquantes": [
+        "cr0",
+        "cr1",
+        "cr2"
+      ]
+    },
+    {
+      "id": "cr4",
+      "chapitre": "crypte",
+      "titre": "Les mots de passe",
+      "titres": {
+        "fr": {
+          "cle": "hist.cr4.titre",
+          "texte": "Les mots de passe"
+        },
+        "en": {
+          "cle": "hist.cr4.titre",
+          "texte": "Passwords"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sh dictionnaire.sh",
+          "id": "cr4",
+          "etape": 3
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "openssl passwd -6 licorne",
+          "id": "cr4",
+          "etape": 4
+        }
+      ],
+      "admis": [
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "cat base_fictive.txt",
+          "lieu": "crypte",
+          "id": "cr4",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "cat dictionnaire.sh",
+          "id": "cr4",
+          "etape": 2
+        }
+      ],
+      "anterieuresManquantes": [
+        "cr0",
+        "cr1",
+        "cr2",
+        "cr3"
+      ]
+    },
+    {
+      "id": "cr5",
+      "chapitre": "crypte",
+      "titre": "Le coffre à une clé",
+      "titres": {
+        "fr": {
+          "cle": "hist.cr5.titre",
+          "texte": "Le coffre à une clé"
+        },
+        "en": {
+          "cle": "hist.cr5.titre",
+          "texte": "The one-key chest"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "openssl enc -aes-256-cbc -pbkdf2 -in parchemin.txt -out parchemin.enc -pass pass:sphinx-de-givre-exemple",
+          "id": "cr5",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "head -c 8 parchemin.enc",
+          "id": "cr5",
+          "etape": 3
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "crypte donne parchemin.enc",
+          "id": "cr5",
+          "etape": 4
+        }
+      ],
+      "admis": [
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "cat parchemin.txt",
+          "lieu": "crypte",
+          "id": "cr5",
+          "etape": 1
+        }
+      ],
+      "anterieuresManquantes": [
+        "cr0",
+        "cr1",
+        "cr2",
+        "cr3",
+        "cr4"
+      ]
+    },
+    {
+      "id": "cr6",
+      "chapitre": "crypte",
+      "titre": "Le cadenas ouvert",
+      "titres": {
+        "fr": {
+          "cle": "hist.cr6.titre",
+          "texte": "Le cadenas ouvert"
+        },
+        "en": {
+          "cle": "hist.cr6.titre",
+          "texte": "The open padlock"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "crypte peintures",
+          "lieu": "crypte",
+          "id": "cr6",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "echo $((5*5*5*5*5*5 % 23))",
+          "id": "cr6",
+          "etape": 2
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "gpg --homedir .trousseau --batch --passphrase \"\" --quick-gen-key explorateur@crypte.example",
+          "id": "cr6",
+          "etape": 3
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "gpg --homedir .trousseau -e -r creature@crypte.example -o secret.gpg secret.txt",
+          "id": "cr6",
+          "etape": 4
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "crypte donne secret.gpg",
+          "id": "cr6",
+          "etape": 5
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "gpg --homedir .trousseau --clearsign message.txt",
+          "id": "cr6",
+          "etape": 6
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "gpg --homedir .trousseau --verify message.txt.asc",
+          "id": "cr6",
+          "etape": 7
+        }
+      ],
+      "admis": [],
+      "anterieuresManquantes": [
+        "cr0",
+        "cr1",
+        "cr2",
+        "cr3",
+        "cr4",
+        "cr5"
+      ]
+    },
+    {
+      "id": "cr7",
+      "chapitre": "crypte",
+      "titre": "Le hasard",
+      "titres": {
+        "fr": {
+          "cle": "hist.cr7.titre",
+          "texte": "Le hasard"
+        },
+        "en": {
+          "cle": "hist.cr7.titre",
+          "texte": "Randomness"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "head -c 16 /dev/urandom | xxd",
+          "lieu": "crypte",
+          "id": "cr7",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "openssl rand -hex 16",
+          "id": "cr7",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "crypte de",
+          "id": "cr7",
+          "etape": 3
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "crypte de ?",
+          "id": "cr7",
+          "etape": 4
+        }
+      ],
+      "admis": [],
+      "anterieuresManquantes": [
+        "cr0",
+        "cr1",
+        "cr2",
+        "cr3",
+        "cr4",
+        "cr5",
+        "cr6"
+      ]
+    },
+    {
+      "id": "cr8",
+      "chapitre": "crypte",
+      "titre": "Demain",
+      "titres": {
+        "fr": {
+          "cle": "hist.cr8.titre",
+          "texte": "Demain"
+        },
+        "en": {
+          "cle": "hist.cr8.titre",
+          "texte": "Tomorrow"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "crypte quiz",
+          "lieu": "crypte",
+          "id": "cr8",
+          "etape": 1
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "crypte quiz ? ? ? ? ? ?",
+          "id": "cr8",
+          "etape": 2
+        }
+      ],
+      "admis": [],
+      "anterieuresManquantes": [
+        "cr0",
+        "cr1",
+        "cr2",
+        "cr3",
+        "cr4",
+        "cr5",
+        "cr6",
+        "cr7"
+      ]
+    },
+    {
+      "id": "cr9",
+      "chapitre": "crypte",
+      "titre": "Le grand registre",
+      "titres": {
+        "fr": {
+          "cle": "hist.cr9.titre",
+          "texte": "Le grand registre"
+        },
+        "en": {
+          "cle": "hist.cr9.titre",
+          "texte": "The great ledger"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "echo \"Lune donne 2 plumes a Pixel\" >> registre.txt",
+          "id": "cr9",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "crypte registre",
+          "id": "cr9",
+          "etape": 3
+        }
+      ],
+      "admis": [
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "cat registre.txt",
+          "lieu": "crypte",
+          "id": "cr9",
+          "etape": 1
+        }
+      ],
+      "anterieuresManquantes": [
+        "cr0",
+        "cr1",
+        "cr2",
+        "cr3",
+        "cr4",
+        "cr5",
+        "cr6",
+        "cr7",
+        "cr8"
+      ]
+    },
+    {
+      "id": "cr10",
+      "chapitre": "crypte",
+      "titre": "La chaîne d'empreintes",
+      "titres": {
+        "fr": {
+          "cle": "hist.cr10.titre",
+          "texte": "La chaîne d'empreintes"
+        },
+        "en": {
+          "cle": "hist.cr10.titre",
+          "texte": "The chain of fingerprints"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sha256sum chaine/bloc_0.txt",
+          "id": "cr10",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sh verifie_chaine.sh",
+          "id": "cr10",
+          "etape": 3
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "echo triche >> chaine/bloc_1.txt",
+          "id": "cr10",
+          "etape": 4
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": true,
+          "commande": "sh verifie_chaine.sh",
+          "id": "cr10",
+          "etape": 5
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "cp archives/bloc_1.txt chaine/",
+          "id": "cr10",
+          "etape": 6
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "crypte chaine",
+          "id": "cr10",
+          "etape": 7
+        }
+      ],
+      "admis": [
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "cat chaine/bloc_1.txt",
+          "lieu": "crypte",
+          "id": "cr10",
+          "etape": 1
+        }
+      ],
+      "anterieuresManquantes": [
+        "cr0",
+        "cr1",
+        "cr2",
+        "cr3",
+        "cr4",
+        "cr5",
+        "cr6",
+        "cr7",
+        "cr8",
+        "cr9"
+      ]
+    },
+    {
+      "id": "cr11",
+      "chapitre": "crypte",
+      "titre": "Les copies des 9 biomes",
+      "titres": {
+        "fr": {
+          "cle": "hist.cr11.titre",
+          "texte": "Les copies des 9 biomes"
+        },
+        "en": {
+          "cle": "hist.cr11.titre",
+          "texte": "The copies of the 9 biomes"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sha256sum copies/*/registre.txt",
+          "lieu": "crypte",
+          "id": "cr11",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sha256sum copies/*/registre.txt | cut -c1-64 | sort | uniq -c",
+          "id": "cr11",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": true,
+          "commande": "diff copies/feu/registre.txt copies/?/registre.txt",
+          "id": "cr11",
+          "etape": 3
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "crypte consensus ?",
+          "id": "cr11",
+          "etape": 4
+        }
+      ],
+      "admis": [],
+      "anterieuresManquantes": [
+        "cr0",
+        "cr1",
+        "cr2",
+        "cr3",
+        "cr4",
+        "cr5",
+        "cr6",
+        "cr7",
+        "cr8",
+        "cr9",
+        "cr10"
+      ]
+    },
+    {
+      "id": "cr12",
+      "chapitre": "crypte",
+      "titre": "La preuve de travail",
+      "titres": {
+        "fr": {
+          "cle": "hist.cr12.titre",
+          "texte": "La preuve de travail"
+        },
+        "en": {
+          "cle": "hist.cr12.titre",
+          "texte": "Proof of work"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sh mineur.sh 2",
+          "id": "cr12",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "crypte mine 3",
+          "id": "cr12",
+          "etape": 3
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "crypte mine",
+          "id": "cr12",
+          "etape": 4
+        }
+      ],
+      "admis": [
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "cat mineur.sh",
+          "lieu": "crypte",
+          "id": "cr12",
+          "etape": 1
+        }
+      ],
+      "anterieuresManquantes": [
+        "cr0",
+        "cr1",
+        "cr2",
+        "cr3",
+        "cr4",
+        "cr5",
+        "cr6",
+        "cr7",
+        "cr8",
+        "cr9",
+        "cr10",
+        "cr11"
+      ]
+    },
+    {
+      "id": "cr13",
+      "chapitre": "crypte",
+      "titre": "Les échanges signés",
+      "titres": {
+        "fr": {
+          "cle": "hist.cr13.titre",
+          "texte": "Les échanges signés"
+        },
+        "en": {
+          "cle": "hist.cr13.titre",
+          "texte": "Signed exchanges"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "echo \"Pixel donne 2 glands a Lune\" > echange.txt",
+          "lieu": "crypte",
+          "id": "cr13",
+          "etape": 1
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "gpg --homedir .trousseau --clearsign echange.txt",
+          "id": "cr13",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": true,
+          "commande": "gpg --homedir .trousseau --verify echanges/faux.txt.asc",
+          "id": "cr13",
+          "etape": 3
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "crypte signe echange.txt.asc",
+          "id": "cr13",
+          "etape": 4
+        }
+      ],
+      "admis": [],
+      "anterieuresManquantes": [
+        "cr0",
+        "cr1",
+        "cr2",
+        "cr3",
+        "cr4",
+        "cr5",
+        "cr6",
+        "cr7",
+        "cr8",
+        "cr9",
+        "cr10",
+        "cr11",
+        "cr12"
+      ]
+    },
+    {
+      "id": "cr14",
+      "chapitre": "crypte",
+      "titre": "La vitrine des inventions",
+      "titres": {
+        "fr": {
+          "cle": "hist.cr14.titre",
+          "texte": "La vitrine des inventions"
+        },
+        "en": {
+          "cle": "hist.cr14.titre",
+          "texte": "The showcase of inventions"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "crypte vitrine",
+          "lieu": "crypte",
+          "id": "cr14",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "grep -h donnees chaine/bloc_*.txt",
+          "id": "cr14",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sh verifie_chaine.sh carnet_de_bord",
+          "id": "cr14",
+          "etape": 3
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "crypte recensement",
+          "id": "cr14",
+          "etape": 4
+        }
+      ],
+      "admis": [],
+      "anterieuresManquantes": [
+        "cr0",
+        "cr1",
+        "cr2",
+        "cr3",
+        "cr4",
+        "cr5",
+        "cr6",
+        "cr7",
+        "cr8",
+        "cr9",
+        "cr10",
+        "cr11",
+        "cr12",
+        "cr13"
+      ]
+    },
+    {
+      "id": "sm7",
+      "chapitre": "machinerie",
+      "titre": "Ta propre machine virtuelle",
+      "titres": {
+        "fr": {
+          "cle": "hist.sm7.titre",
+          "texte": "Ta propre machine virtuelle"
+        },
+        "en": {
+          "cle": "hist.sm7.titre",
+          "texte": "Your own virtual machine"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "machines adulte",
+          "lieu": "machines",
+          "id": "sm7",
+          "etape": 1
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "machines conteneur",
+          "id": "sm7",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "machines vm",
+          "id": "sm7",
+          "etape": 3
+        }
+      ],
+      "admis": [],
+      "anterieuresManquantes": []
+    },
+    {
+      "id": "sm8",
+      "chapitre": "machinerie",
+      "titre": "Les fermes de serveurs",
+      "titres": {
+        "fr": {
+          "cle": "hist.sm8.titre",
+          "texte": "Les fermes de serveurs"
+        },
+        "en": {
+          "cle": "hist.sm8.titre",
+          "texte": "Server farms"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "du -sh .",
+          "id": "sm8",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "machines ferme",
+          "id": "sm8",
+          "etape": 3
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "machines energie",
+          "id": "sm8",
+          "etape": 4
+        }
+      ],
+      "admis": [
+        {
+          "verificationFichier": false,
+          "classe": "locale",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "df -h .",
+          "lieu": "machines",
+          "id": "sm8",
+          "etape": 1
+        }
+      ],
+      "anterieuresManquantes": [
+        "sm7"
+      ]
+    },
+    {
+      "id": "sm9",
+      "chapitre": "machinerie",
+      "titre": "La sauvegarde 3-2-1",
+      "titres": {
+        "fr": {
+          "cle": "hist.sm9.titre",
+          "texte": "La sauvegarde 3-2-1"
+        },
+        "en": {
+          "cle": "hist.sm9.titre",
+          "texte": "The 3-2-1 backup"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "tar czf sauvegarde.tar.gz collection.txt",
+          "id": "sm9",
+          "etape": 2
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sha256sum sauvegarde.tar.gz > sauvegarde.sha256",
+          "id": "sm9",
+          "etape": 3
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "cp sauvegarde.tar.gz sauvegarde.sha256 ferme/disque_2/",
+          "id": "sm9",
+          "etape": 4
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "cp sauvegarde.tar.gz sauvegarde.sha256 ferme/loin/",
+          "id": "sm9",
+          "etape": 5
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "machines panne",
+          "id": "sm9",
+          "etape": 6
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sha256sum -c sauvegarde.sha256",
+          "lieu": "machines/ferme/loin",
+          "id": "sm9",
+          "etape": 8
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "tar xzf sauvegarde.tar.gz -C ../..",
+          "id": "sm9",
+          "etape": 9
+        }
+      ],
+      "admis": [
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "ls ferme",
+          "lieu": "machines",
+          "id": "sm9",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "destination": "machines/ferme/loin",
+          "echecAttendu": false,
+          "commande": "cd ferme/loin",
+          "id": "sm9",
+          "etape": 7
+        }
+      ],
+      "anterieuresManquantes": [
+        "sm7",
+        "sm8"
+      ]
+    },
+    {
+      "id": "sm10",
+      "chapitre": "machinerie",
+      "titre": "Monte ta machine (épreuve)",
+      "titres": {
+        "fr": {
+          "cle": "hist.sm10.titre",
+          "texte": "Monte ta machine (épreuve)"
+        },
+        "en": {
+          "cle": "hist.sm10.titre",
+          "texte": "Build your machine (final test)"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "machines monte",
+          "lieu": "machines",
+          "id": "sm10",
+          "etape": 1
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "machines monte ? ? ? ? ? ?",
+          "id": "sm10",
+          "etape": 2
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "machines demarre",
+          "id": "sm10",
+          "etape": 3
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "machines drapeau ?",
+          "id": "sm10",
+          "etape": 4
+        }
+      ],
+      "admis": [],
+      "anterieuresManquantes": [
+        "sm7",
+        "sm8",
+        "sm9"
+      ]
+    },
+    {
+      "id": "gu0",
+      "chapitre": "guilde",
+      "titre": "La porte de la Guilde",
+      "titres": {
+        "fr": {
+          "cle": "hist.gu0.titre",
+          "texte": "La porte de la Guilde"
+        },
+        "en": {
+          "cle": "hist.gu0.titre",
+          "texte": "The Guild's door"
+        }
+      },
+      "refus": [],
+      "admis": [
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "destination": "guilde",
+          "echecAttendu": false,
+          "commande": "cd ~/terrain_terminagotchi/guilde",
+          "id": "gu0",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "ls",
+          "lieu": "guilde",
+          "id": "gu0",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "cat mur_des_plans.txt",
+          "lieu": "guilde",
+          "id": "gu0",
+          "etape": 3
+        }
+      ],
+      "anterieuresManquantes": []
+    },
+    {
+      "id": "gu1",
+      "chapitre": "guilde",
+      "titre": "Le libre",
+      "titres": {
+        "fr": {
+          "cle": "hist.gu1.titre",
+          "texte": "Le libre"
+        },
+        "en": {
+          "cle": "hist.gu1.titre",
+          "texte": "Free software"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "guilde libertes",
+          "lieu": "guilde",
+          "id": "gu1",
+          "etape": 1
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "guilde libertes ? ? ? ?",
+          "id": "gu1",
+          "etape": 2
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "guilde licence ?",
+          "id": "gu1",
+          "etape": 4
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "guilde gratuit",
+          "id": "gu1",
+          "etape": 5
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "guilde gratuit ? ? ? ?",
+          "id": "gu1",
+          "etape": 6
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "guilde licence terminagotchi",
+          "id": "gu1",
+          "etape": 7
+        }
+      ],
+      "admis": [
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "cat petit_projet/LICENSE",
+          "lieu": "guilde",
+          "id": "gu1",
+          "etape": 3
+        }
+      ],
+      "anterieuresManquantes": [
+        "gu0"
+      ]
+    },
+    {
+      "id": "gu2",
+      "chapitre": "guilde",
+      "titre": "Lire du vrai code",
+      "titres": {
+        "fr": {
+          "cle": "hist.gu2.titre",
+          "texte": "Lire du vrai code"
+        },
+        "en": {
+          "cle": "hist.gu2.titre",
+          "texte": "Reading real code"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "guilde depot",
+          "lieu": "guilde",
+          "id": "gu2",
+          "etape": 1
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "guilde copie",
+          "id": "gu2",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "ls -R code_du_jeu",
+          "lieu": "guilde",
+          "id": "gu2",
+          "etape": 3
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "grep -rl \"faim\" code_du_jeu/pc/tg",
+          "lieu": "guilde",
+          "id": "gu2",
+          "etape": 4
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "grep -rn \"def etat_de\" code_du_jeu/pc/tg",
+          "lieu": "guilde",
+          "id": "gu2",
+          "etape": 5
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "guilde faim ?",
+          "id": "gu2",
+          "etape": 6
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "head -40 code_du_jeu/pc/tg/satiete.py",
+          "lieu": "guilde",
+          "id": "gu2",
+          "etape": 7
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "head code_du_jeu/LICENSE",
+          "lieu": "guilde",
+          "id": "gu2",
+          "etape": 8
+        }
+      ],
+      "admis": [],
+      "anterieuresManquantes": [
+        "gu0",
+        "gu1"
+      ]
+    },
+    {
+      "id": "gu3",
+      "chapitre": "guilde",
+      "titre": "Compiler",
+      "titres": {
+        "fr": {
+          "cle": "hist.gu3.titre",
+          "texte": "Compiler"
+        },
+        "en": {
+          "cle": "hist.gu3.titre",
+          "texte": "Compiling"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "guilde compiler",
+          "lieu": "guilde/atelier",
+          "id": "gu3",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "guilde gcc",
+          "lieu": "guilde/atelier",
+          "id": "gu3",
+          "etape": 3
+        }
+      ],
+      "admis": [
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "cat bonjour.c",
+          "lieu": "guilde/atelier",
+          "id": "gu3",
+          "etape": 2
+        }
+      ],
+      "anterieuresManquantes": [
+        "gu0",
+        "gu1",
+        "gu2"
+      ]
+    },
+    {
+      "id": "gu4",
+      "chapitre": "guilde",
+      "titre": "Contribuer",
+      "titres": {
+        "fr": {
+          "cle": "hist.gu4.titre",
+          "texte": "Contribuer"
+        },
+        "en": {
+          "cle": "hist.gu4.titre",
+          "texte": "Contributing"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "guilde contribution",
+          "lieu": "guilde",
+          "id": "gu4",
+          "etape": 1
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sed -i 's/?/?/' langues/fr.txt",
+          "lieu": "guilde/contribution",
+          "id": "gu4",
+          "etape": 3
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "diff .origine/fr.txt langues/fr.txt",
+          "lieu": "guilde/contribution",
+          "id": "gu4",
+          "etape": 4
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "guilde fusion",
+          "id": "gu4",
+          "etape": 5
+        }
+      ],
+      "admis": [
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "cat langues/fr.txt",
+          "lieu": "guilde/contribution",
+          "id": "gu4",
+          "etape": 2
+        }
+      ],
+      "anterieuresManquantes": [
+        "gu0",
+        "gu1",
+        "gu2",
+        "gu3"
+      ]
+    },
+    {
+      "id": "gu5",
+      "chapitre": "guilde",
+      "titre": "Fabriquer des objets",
+      "titres": {
+        "fr": {
+          "cle": "hist.gu5.titre",
+          "texte": "Fabriquer des objets"
+        },
+        "en": {
+          "cle": "hist.gu5.titre",
+          "texte": "Making objects"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "guilde piece",
+          "lieu": "guilde/fabrique",
+          "id": "gu5",
+          "etape": 1
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "guilde trou ? ?",
+          "id": "gu5",
+          "etape": 3
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "guilde volume ?",
+          "id": "gu5",
+          "etape": 4
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "guilde stl",
+          "lieu": "guilde/fabrique",
+          "id": "gu5",
+          "etape": 5
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "head -3 porte_cle.stl",
+          "lieu": "guilde/fabrique",
+          "id": "gu5",
+          "etape": 6
+        }
+      ],
+      "admis": [
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "cat porte_cle.scad",
+          "lieu": "guilde/fabrique",
+          "id": "gu5",
+          "etape": 2
+        }
+      ],
+      "anterieuresManquantes": [
+        "gu0",
+        "gu1",
+        "gu2",
+        "gu3",
+        "gu4"
+      ]
+    },
+    {
+      "id": "gu6",
+      "chapitre": "guilde",
+      "titre": "Redonner vie à un vieux PC",
+      "titres": {
+        "fr": {
+          "cle": "hist.gu6.titre",
+          "texte": "Redonner vie à un vieux PC"
+        },
+        "en": {
+          "cle": "hist.gu6.titre",
+          "texte": "Bringing an old PC back to life"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "guilde sauver",
+          "lieu": "guilde/vieux_pc",
+          "id": "gu6",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "guilde cle",
+          "lieu": "guilde/vieux_pc",
+          "id": "gu6",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sha256sum image_linux_exemple.iso",
+          "lieu": "guilde/vieux_pc",
+          "id": "gu6",
+          "etape": 3
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sha256sum -c image_linux_exemple.iso.sha256",
+          "lieu": "guilde/vieux_pc",
+          "id": "gu6",
+          "etape": 4
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "guilde disques",
+          "lieu": "guilde/vieux_pc",
+          "id": "gu6",
+          "etape": 5
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "guilde disque ?",
+          "id": "gu6",
+          "etape": 6
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "dd if=image_linux_exemple.iso of=cle_usb.img bs=64k",
+          "lieu": "guilde/vieux_pc",
+          "id": "gu6",
+          "etape": 7
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sha256sum image_linux_exemple.iso cle_usb.img",
+          "lieu": "guilde/vieux_pc",
+          "id": "gu6",
+          "etape": 8
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "guilde certificat",
+          "id": "gu6",
+          "etape": 9
+        }
+      ],
+      "admis": [],
+      "anterieuresManquantes": [
+        "gu0",
+        "gu1",
+        "gu2",
+        "gu3",
+        "gu4",
+        "gu5"
+      ]
+    },
+    {
+      "id": "ob0",
+      "chapitre": "observatoire",
+      "titre": "La porte de l'Observatoire",
+      "titres": {
+        "fr": {
+          "cle": "hist.ob0.titre",
+          "texte": "La porte de l'Observatoire"
+        },
+        "en": {
+          "cle": "hist.ob0.titre",
+          "texte": "The Observatory's door"
+        }
+      },
+      "refus": [],
+      "admis": [
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "destination": "observatoire",
+          "echecAttendu": false,
+          "commande": "cd ~/terrain_terminagotchi/observatoire",
+          "id": "ob0",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "ls",
+          "lieu": "observatoire",
+          "id": "ob0",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "cat coupole.txt",
+          "lieu": "observatoire",
+          "id": "ob0",
+          "etape": 3
+        }
+      ],
+      "anterieuresManquantes": []
+    },
+    {
+      "id": "ob1",
+      "chapitre": "observatoire",
+      "titre": "Donner une mission",
+      "titres": {
+        "fr": {
+          "cle": "hist.ob1.titre",
+          "texte": "Donner une mission"
+        },
+        "en": {
+          "cle": "hist.ob1.titre",
+          "texte": "Giving a mission"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "observatoire mission",
+          "lieu": "observatoire",
+          "id": "ob1",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "assistant mission_floue.txt",
+          "lieu": "observatoire/missions",
+          "id": "ob1",
+          "etape": 3
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "echo \"?\" > mission.txt",
+          "lieu": "observatoire/missions",
+          "id": "ob1",
+          "etape": 4
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "assistant mission.txt > rapport.txt",
+          "lieu": "observatoire/missions",
+          "id": "ob1",
+          "etape": 5
+        }
+      ],
+      "admis": [
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "cat mission_floue.txt",
+          "lieu": "observatoire/missions",
+          "id": "ob1",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "cat rapport.txt",
+          "lieu": "observatoire/missions",
+          "id": "ob1",
+          "etape": 6
+        }
+      ],
+      "anterieuresManquantes": [
+        "ob0"
+      ]
+    },
+    {
+      "id": "ob2",
+      "chapitre": "observatoire",
+      "titre": "Vérifier le travail",
+      "titres": {
+        "fr": {
+          "cle": "hist.ob2.titre",
+          "texte": "Vérifier le travail"
+        },
+        "en": {
+          "cle": "hist.ob2.titre",
+          "texte": "Checking the work"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "observatoire verifier",
+          "lieu": "observatoire/missions",
+          "id": "ob2",
+          "etape": 1
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "assistant mission_tri.txt > tri.txt",
+          "lieu": "observatoire/missions",
+          "id": "ob2",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "wc -l creatures.txt tri.txt",
+          "lieu": "observatoire/missions",
+          "id": "ob2",
+          "etape": 3
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": true,
+          "commande": "sort creatures.txt | diff - tri.txt",
+          "lieu": "observatoire/missions",
+          "id": "ob2",
+          "etape": 4
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": true,
+          "commande": "sh test.sh",
+          "lieu": "observatoire/missions",
+          "id": "ob2",
+          "etape": 5
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "observatoire oubli ?",
+          "id": "ob2",
+          "etape": 6
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sort creatures.txt > tri.txt && sh test.sh",
+          "lieu": "observatoire/missions",
+          "id": "ob2",
+          "etape": 7
+        }
+      ],
+      "admis": [],
+      "anterieuresManquantes": [
+        "ob0",
+        "ob1"
+      ]
+    },
+    {
+      "id": "ob3",
+      "chapitre": "observatoire",
+      "titre": "Secrets et clés",
+      "titres": {
+        "fr": {
+          "cle": "hist.ob3.titre",
+          "texte": "Secrets et clés"
+        },
+        "en": {
+          "cle": "hist.ob3.titre",
+          "texte": "Secrets and keys"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "observatoire secrets",
+          "lieu": "observatoire",
+          "id": "ob3",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "grep -n CLE config_partagee.txt",
+          "lieu": "observatoire/secrets",
+          "id": "ob3",
+          "etape": 2
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sed -i '/CLE_API/d' config_partagee.txt",
+          "lieu": "observatoire/secrets",
+          "id": "ob3",
+          "etape": 3
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "echo \"CLE_API=exemple-pas-une-vraie-cle\" > .env",
+          "lieu": "observatoire/secrets",
+          "id": "ob3",
+          "etape": 4
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "chmod 600 .env",
+          "lieu": "observatoire/secrets",
+          "id": "ob3",
+          "etape": 5
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "echo .env >> .gitignore",
+          "lieu": "observatoire/secrets",
+          "id": "ob3",
+          "etape": 6
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "export CLE_API=exemple-pas-une-vraie-cle && echo ${#CLE_API}",
+          "id": "ob3",
+          "etape": 7
+        }
+      ],
+      "admis": [],
+      "anterieuresManquantes": [
+        "ob0",
+        "ob1",
+        "ob2"
+      ]
+    },
+    {
+      "id": "ob4",
+      "chapitre": "observatoire",
+      "titre": "Superviser un agent",
+      "titres": {
+        "fr": {
+          "cle": "hist.ob4.titre",
+          "texte": "Superviser un agent"
+        },
+        "en": {
+          "cle": "hist.ob4.titre",
+          "texte": "Supervising an agent"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "observatoire agent",
+          "lieu": "observatoire",
+          "id": "ob4",
+          "etape": 1
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "agent lance",
+          "lieu": "observatoire/chantier",
+          "id": "ob4",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": true,
+          "commande": "diff .avant/a_nourrir.txt a_nourrir.txt",
+          "lieu": "observatoire/chantier",
+          "id": "ob4",
+          "etape": 4
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "agent refuse ?",
+          "id": "ob4",
+          "etape": 5
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "agent valide",
+          "id": "ob4",
+          "etape": 6
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "agent boucle",
+          "id": "ob4",
+          "etape": 7
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "agent stop",
+          "id": "ob4",
+          "etape": 8
+        }
+      ],
+      "admis": [
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "cat journal_agent.txt",
+          "lieu": "observatoire/chantier",
+          "id": "ob4",
+          "etape": 3
+        }
+      ],
+      "anterieuresManquantes": [
+        "ob0",
+        "ob1",
+        "ob2",
+        "ob3"
+      ]
+    },
+    {
+      "id": "ob5",
+      "chapitre": "observatoire",
+      "titre": "Apprendre avec des exemples",
+      "titres": {
+        "fr": {
+          "cle": "hist.ob5.titre",
+          "texte": "Apprendre avec des exemples"
+        },
+        "en": {
+          "cle": "hist.ob5.titre",
+          "texte": "Learning from examples"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "observatoire apprendre",
+          "lieu": "observatoire",
+          "id": "ob5",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "head -5 exemples.txt",
+          "lieu": "observatoire/devineur",
+          "id": "ob5",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "cut -d ' ' -f 4 exemples.txt | sort | uniq -c",
+          "lieu": "observatoire/devineur",
+          "id": "ob5",
+          "etape": 3
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "devine-type apprends exemples.txt",
+          "lieu": "observatoire/devineur",
+          "id": "ob5",
+          "etape": 4
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "devine-type teste nouvelle.txt",
+          "lieu": "observatoire/devineur",
+          "id": "ob5",
+          "etape": 6
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "observatoire piege ?",
+          "id": "ob5",
+          "etape": 7
+        }
+      ],
+      "admis": [
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "cat cerveau.txt",
+          "lieu": "observatoire/devineur",
+          "id": "ob5",
+          "etape": 5
+        }
+      ],
+      "anterieuresManquantes": [
+        "ob0",
+        "ob1",
+        "ob2",
+        "ob3",
+        "ob4"
+      ]
+    },
+    {
+      "id": "ob6",
+      "chapitre": "observatoire",
+      "titre": "Les données font l'IA",
+      "titres": {
+        "fr": {
+          "cle": "hist.ob6.titre",
+          "texte": "Les données font l'IA"
+        },
+        "en": {
+          "cle": "hist.ob6.titre",
+          "texte": "Data makes the AI"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "observatoire biais",
+          "lieu": "observatoire",
+          "id": "ob6",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "cut -d ' ' -f 3 volcan.txt | sort | uniq -c",
+          "lieu": "observatoire/devineur",
+          "id": "ob6",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "cut -d ' ' -f 4 volcan.txt | sort | uniq -c",
+          "lieu": "observatoire/devineur",
+          "id": "ob6",
+          "etape": 3
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "devine-type apprends volcan.txt",
+          "lieu": "observatoire/devineur",
+          "id": "ob6",
+          "etape": 4
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "devine-type teste autres.txt",
+          "lieu": "observatoire/devineur",
+          "id": "ob6",
+          "etape": 5
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "observatoire biais ?",
+          "id": "ob6",
+          "etape": 6
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "devine-type apprends exemples.txt",
+          "lieu": "observatoire/devineur",
+          "id": "ob6",
+          "etape": 7
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "devine-type teste autres.txt",
+          "lieu": "observatoire/devineur",
+          "id": "ob6",
+          "etape": 8
+        }
+      ],
+      "admis": [],
+      "anterieuresManquantes": [
+        "ob0",
+        "ob1",
+        "ob2",
+        "ob3",
+        "ob4",
+        "ob5"
+      ]
+    },
+    {
+      "id": "ob7",
+      "chapitre": "observatoire",
+      "titre": "Le devineur de mots",
+      "titres": {
+        "fr": {
+          "cle": "hist.ob7.titre",
+          "texte": "Le devineur de mots"
+        },
+        "en": {
+          "cle": "hist.ob7.titre",
+          "texte": "The word guesser"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "observatoire mots",
+          "lieu": "observatoire",
+          "id": "ob7",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "tr ' ' '\\n' < histoire.txt | sort | uniq -c | sort -rn | head -5",
+          "lieu": "observatoire/mots",
+          "id": "ob7",
+          "etape": 2
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "tr ' ' '\\n' < histoire.txt > mots.txt",
+          "lieu": "observatoire/mots",
+          "id": "ob7",
+          "etape": 3
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "tail -n +2 mots.txt | paste -d ' ' mots.txt - | sort | uniq -c | sort -rn | head -5",
+          "lieu": "observatoire/mots",
+          "id": "ob7",
+          "etape": 4
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "devine-mot suite ?",
+          "id": "ob7",
+          "etape": 5
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "devine-mot phrase ?",
+          "id": "ob7",
+          "etape": 6
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "observatoire perroquet ? ? ?",
+          "id": "ob7",
+          "etape": 7
+        }
+      ],
+      "admis": [],
+      "anterieuresManquantes": [
+        "ob0",
+        "ob1",
+        "ob2",
+        "ob3",
+        "ob4",
+        "ob5",
+        "ob6"
+      ]
+    },
+    {
+      "id": "ob8",
+      "chapitre": "observatoire",
+      "titre": "L'esprit critique",
+      "titres": {
+        "fr": {
+          "cle": "hist.ob8.titre",
+          "texte": "L'esprit critique"
+        },
+        "en": {
+          "cle": "hist.ob8.titre",
+          "texte": "Critical thinking"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "observatoire esprit",
+          "lieu": "observatoire",
+          "id": "ob8",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "assistant questions",
+          "lieu": "observatoire",
+          "id": "ob8",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "wc -l exemples.txt",
+          "lieu": "observatoire/devineur",
+          "id": "ob8",
+          "etape": 3
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "echo $((17 % 5))",
+          "id": "ob8",
+          "etape": 4
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "explique rm",
+          "id": "ob8",
+          "etape": 5
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "assistant fausses ? ?",
+          "id": "ob8",
+          "etape": 6
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "observatoire confier",
+          "id": "ob8",
+          "etape": 7
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "observatoire confier ? ? ? ? ? ?",
+          "id": "ob8",
+          "etape": 8
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "observatoire nuances",
+          "id": "ob8",
+          "etape": 9
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "observatoire nuances ? ? ? ? ?",
+          "id": "ob8",
+          "etape": 10
+        }
+      ],
+      "admis": [],
+      "anterieuresManquantes": [
+        "ob0",
+        "ob1",
+        "ob2",
+        "ob3",
+        "ob4",
+        "ob5",
+        "ob6",
+        "ob7"
+      ]
+    },
+    {
+      "id": "ob9",
+      "chapitre": "observatoire",
+      "titre": "Le chef d'équipe d'agents",
+      "titres": {
+        "fr": {
+          "cle": "hist.ob9.titre",
+          "texte": "Le chef d'équipe d'agents"
+        },
+        "en": {
+          "cle": "hist.ob9.titre",
+          "texte": "The agent team leader"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "observatoire equipe",
+          "lieu": "observatoire",
+          "id": "ob9",
+          "etape": 1
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "observatoire decoupe ? ? ?",
+          "id": "ob9",
+          "etape": 2
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "observatoire consigne ?",
+          "id": "ob9",
+          "etape": 3
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "agent equipe",
+          "lieu": "observatoire/equipe",
+          "id": "ob9",
+          "etape": 4
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "agent stop",
+          "lieu": "observatoire/equipe",
+          "id": "ob9",
+          "etape": 5
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "ls copies | wc -l",
+          "lieu": "observatoire/equipe",
+          "id": "ob9",
+          "etape": 6
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "agent refuse ?",
+          "id": "ob9",
+          "etape": 8
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": true,
+          "commande": "diff invites.txt liste.txt",
+          "lieu": "observatoire/equipe",
+          "id": "ob9",
+          "etape": 9
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": true,
+          "commande": "sh tests.sh",
+          "lieu": "observatoire/equipe",
+          "id": "ob9",
+          "etape": 10
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "wc -l < liste.txt > compte.txt",
+          "lieu": "observatoire/equipe",
+          "id": "ob9",
+          "etape": 11
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sh tests.sh",
+          "lieu": "observatoire/equipe",
+          "id": "ob9",
+          "etape": 12
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "agent bilan",
+          "id": "ob9",
+          "etape": 13
+        }
+      ],
+      "admis": [
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "cat journal_equipe.txt",
+          "lieu": "observatoire/equipe",
+          "id": "ob9",
+          "etape": 7
+        }
+      ],
+      "anterieuresManquantes": [
+        "ob0",
+        "ob1",
+        "ob2",
+        "ob3",
+        "ob4",
+        "ob5",
+        "ob6",
+        "ob7",
+        "ob8"
+      ]
+    },
+    {
+      "id": "tp0",
+      "chapitre": "temps",
+      "titre": "La porte de la Bibliothèque",
+      "titres": {
+        "fr": {
+          "cle": "hist.tp0.titre",
+          "texte": "La porte de la Bibliothèque"
+        },
+        "en": {
+          "cle": "hist.tp0.titre",
+          "texte": "The Library's door"
+        }
+      },
+      "refus": [],
+      "admis": [
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "destination": "temps",
+          "echecAttendu": false,
+          "commande": "cd ~/terrain_terminagotchi/temps",
+          "id": "tp0",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "ls",
+          "lieu": "temps",
+          "id": "tp0",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "cat registre_du_temps.txt",
+          "lieu": "temps",
+          "id": "tp0",
+          "etape": 3
+        }
+      ],
+      "anterieuresManquantes": []
+    },
+    {
+      "id": "tp1",
+      "chapitre": "temps",
+      "titre": "L'album",
+      "titres": {
+        "fr": {
+          "cle": "hist.tp1.titre",
+          "texte": "L'album"
+        },
+        "en": {
+          "cle": "hist.tp1.titre",
+          "texte": "The album"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "temps album",
+          "lieu": "temps",
+          "id": "tp1",
+          "etape": 1
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "git init -b main album",
+          "lieu": "temps",
+          "id": "tp1",
+          "etape": 2
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "git config user.name \"Apprenti du Temps\"",
+          "lieu": "temps/album",
+          "id": "tp1",
+          "etape": 4
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "git config user.email \"apprenti@temps.invalid\"",
+          "lieu": "temps/album",
+          "id": "tp1",
+          "etape": 5
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "echo \"Jour 1\" > chronique.txt",
+          "lieu": "temps/album",
+          "id": "tp1",
+          "etape": 6
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "git status",
+          "lieu": "temps/album",
+          "id": "tp1",
+          "etape": 7
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "git add chronique.txt",
+          "lieu": "temps/album",
+          "id": "tp1",
+          "etape": 8
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "git commit -m \"Jour 1\"",
+          "lieu": "temps/album",
+          "id": "tp1",
+          "etape": 9
+        }
+      ],
+      "admis": [
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "destination": "temps/album",
+          "echecAttendu": false,
+          "commande": "cd album",
+          "id": "tp1",
+          "etape": 3
+        }
+      ],
+      "anterieuresManquantes": [
+        "tp0"
+      ]
+    },
+    {
+      "id": "tp2",
+      "chapitre": "temps",
+      "titre": "Remonter le temps",
+      "titres": {
+        "fr": {
+          "cle": "hist.tp2.titre",
+          "texte": "Remonter le temps"
+        },
+        "en": {
+          "cle": "hist.tp2.titre",
+          "texte": "Back in time"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "temps grimoire",
+          "lieu": "temps",
+          "id": "tp2",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "git log --oneline",
+          "lieu": "temps/grimoire",
+          "id": "tp2",
+          "etape": 3
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "echo \"gribouillis\" >> grimoire.txt",
+          "lieu": "temps/grimoire",
+          "id": "tp2",
+          "etape": 4
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "git diff",
+          "lieu": "temps/grimoire",
+          "id": "tp2",
+          "etape": 5
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "git restore grimoire.txt",
+          "lieu": "temps/grimoire",
+          "id": "tp2",
+          "etape": 6
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "git log --oneline -S secret",
+          "lieu": "temps/grimoire",
+          "id": "tp2",
+          "etape": 7
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "git show ?",
+          "lieu": "temps/grimoire",
+          "id": "tp2",
+          "etape": 8
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "temps perdu ?",
+          "id": "tp2",
+          "etape": 9
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "git checkout ?~1 -- grimoire.txt",
+          "lieu": "temps/grimoire",
+          "id": "tp2",
+          "etape": 10
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "git commit -am \"Retrouve la formule secrete\"",
+          "lieu": "temps/grimoire",
+          "id": "tp2",
+          "etape": 11
+        }
+      ],
+      "admis": [
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "destination": "temps/grimoire",
+          "echecAttendu": false,
+          "commande": "cd ~/terrain_terminagotchi/temps/grimoire",
+          "id": "tp2",
+          "etape": 2
+        }
+      ],
+      "anterieuresManquantes": [
+        "tp0",
+        "tp1"
+      ]
+    },
+    {
+      "id": "tp3",
+      "chapitre": "temps",
+      "titre": "Les mondes parallèles",
+      "titres": {
+        "fr": {
+          "cle": "hist.tp3.titre",
+          "texte": "Les mondes parallèles"
+        },
+        "en": {
+          "cle": "hist.tp3.titre",
+          "texte": "Parallel worlds"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "temps branches",
+          "id": "tp3",
+          "etape": 1
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "git switch -c reve",
+          "lieu": "temps/album",
+          "id": "tp3",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "echo \"Jour 2 : un reve\" >> chronique.txt",
+          "lieu": "temps/album",
+          "id": "tp3",
+          "etape": 3
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "git commit -am \"Le reve\"",
+          "lieu": "temps/album",
+          "id": "tp3",
+          "etape": 4
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "git switch main",
+          "lieu": "temps/album",
+          "id": "tp3",
+          "etape": 5
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "echo \"Jour 2 : une balade\" >> chronique.txt",
+          "lieu": "temps/album",
+          "id": "tp3",
+          "etape": 6
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "git commit -am \"La balade\"",
+          "lieu": "temps/album",
+          "id": "tp3",
+          "etape": 7
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "git merge reve",
+          "lieu": "temps/album",
+          "id": "tp3",
+          "etape": 8
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sed -i '/^[<=>]\\{7\\}/d' chronique.txt",
+          "lieu": "temps/album",
+          "id": "tp3",
+          "etape": 10
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "git commit -am \"Reunit les deux histoires\"",
+          "lieu": "temps/album",
+          "id": "tp3",
+          "etape": 11
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "git log --oneline --graph",
+          "lieu": "temps/album",
+          "id": "tp3",
+          "etape": 12
+        }
+      ],
+      "admis": [
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "cat chronique.txt",
+          "lieu": "temps/album",
+          "id": "tp3",
+          "etape": 9
+        }
+      ],
+      "anterieuresManquantes": [
+        "tp0",
+        "tp1",
+        "tp2"
+      ]
+    },
+    {
+      "id": "tp4",
+      "chapitre": "temps",
+      "titre": "Partager",
+      "titres": {
+        "fr": {
+          "cle": "hist.tp4.titre",
+          "texte": "Partager"
+        },
+        "en": {
+          "cle": "hist.tp4.titre",
+          "texte": "Sharing"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "temps partage",
+          "id": "tp4",
+          "etape": 1
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "git clone . ../copie_de_mon_ami",
+          "lieu": "temps/album",
+          "id": "tp4",
+          "etape": 2
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "temps ami",
+          "id": "tp4",
+          "etape": 3
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "git log --oneline",
+          "lieu": "temps/album",
+          "id": "tp4",
+          "etape": 4
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "git pull ../copie_de_mon_ami",
+          "lieu": "temps/album",
+          "id": "tp4",
+          "etape": 5
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "echo \"*.tmp\" > .gitignore",
+          "lieu": "temps/album",
+          "id": "tp4",
+          "etape": 6
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "git status",
+          "lieu": "temps/album",
+          "id": "tp4",
+          "etape": 8
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "destination": "temps/copie_de_mon_ami",
+          "echecAttendu": false,
+          "commande": "cd ../copie_de_mon_ami",
+          "id": "tp4",
+          "etape": 9
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "git remote -v",
+          "lieu": "temps/copie_de_mon_ami",
+          "id": "tp4",
+          "etape": 10
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "temps bateau",
+          "id": "tp4",
+          "etape": 11
+        }
+      ],
+      "admis": [
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "touch brouillon.tmp",
+          "lieu": "temps/album",
+          "id": "tp4",
+          "etape": 7
+        }
+      ],
+      "anterieuresManquantes": [
+        "tp0",
+        "tp1",
+        "tp2",
+        "tp3"
+      ]
+    },
+    {
+      "id": "tp5",
+      "chapitre": "temps",
+      "titre": "Les empreintes du temps",
+      "titres": {
+        "fr": {
+          "cle": "hist.tp5.titre",
+          "texte": "Les empreintes du temps"
+        },
+        "en": {
+          "cle": "hist.tp5.titre",
+          "texte": "The fingerprints of time"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "temps empreintes",
+          "lieu": "temps",
+          "id": "tp5",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "git hash-object mot.txt",
+          "lieu": "temps/empreintes",
+          "id": "tp5",
+          "etape": 3
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "printf 'blob 6\\0temps\\n' | sha1sum",
+          "lieu": "temps/empreintes",
+          "id": "tp5",
+          "etape": 4
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "echo \"Temps\" > mot.txt",
+          "lieu": "temps/empreintes",
+          "id": "tp5",
+          "etape": 5
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "git hash-object mot.txt",
+          "lieu": "temps/empreintes",
+          "id": "tp5",
+          "etape": 6
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "destination": "temps/album",
+          "echecAttendu": false,
+          "commande": "cd ../album",
+          "id": "tp5",
+          "etape": 7
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "git cat-file -p HEAD",
+          "lieu": "temps/album",
+          "id": "tp5",
+          "etape": 8
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "destination": "temps/empreintes",
+          "echecAttendu": false,
+          "commande": "cd ../empreintes",
+          "id": "tp5",
+          "etape": 9
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "find . -type f -newer repere.txt",
+          "lieu": "temps/empreintes",
+          "id": "tp5",
+          "etape": 10
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "temps bilan",
+          "id": "tp5",
+          "etape": 11
+        }
+      ],
+      "admis": [
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "destination": "temps/empreintes",
+          "echecAttendu": false,
+          "commande": "cd ~/terrain_terminagotchi/temps/empreintes",
+          "id": "tp5",
+          "etape": 2
+        }
+      ],
+      "anterieuresManquantes": [
+        "tp0",
+        "tp1",
+        "tp2",
+        "tp3",
+        "tp4"
+      ]
+    },
+    {
+      "id": "ct5",
+      "chapitre": "controle",
+      "titre": "Les réveils",
+      "titres": {
+        "fr": {
+          "cle": "hist.ct5.titre",
+          "texte": "Les réveils"
+        },
+        "en": {
+          "cle": "hist.ct5.titre",
+          "texte": "The alarm clocks"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "controle reveils",
+          "lieu": "controle",
+          "id": "ct5",
+          "etape": 1
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "controle cron \"? ? ? ? ?\"",
+          "id": "ct5",
+          "etape": 3
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "echo \"*/15 * * * * echo RONDE >> ronde.log\" >> reveils.crontab",
+          "lieu": "controle",
+          "id": "ct5",
+          "etape": 4
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "controle reveils",
+          "id": "ct5",
+          "etape": 5
+        }
+      ],
+      "admis": [
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "cat reveils.crontab",
+          "lieu": "controle",
+          "id": "ct5",
+          "etape": 2
+        }
+      ],
+      "anterieuresManquantes": []
+    },
+    {
+      "id": "ct6",
+      "chapitre": "controle",
+      "titre": "Linux de A à Z",
+      "titres": {
+        "fr": {
+          "cle": "hist.ct6.titre",
+          "texte": "Linux de A à Z"
+        },
+        "en": {
+          "cle": "hist.ct6.titre",
+          "texte": "Linux from A to Z"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "controle distribution ?",
+          "id": "ct6",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "controle familles",
+          "id": "ct6",
+          "etape": 3
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "controle familles ? ? ? ? ?",
+          "id": "ct6",
+          "etape": 4
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "controle installer",
+          "id": "ct6",
+          "etape": 5
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "controle magasin",
+          "id": "ct6",
+          "etape": 6
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "controle services",
+          "id": "ct6",
+          "etape": 7
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "controle useradd ?",
+          "id": "ct6",
+          "etape": 8
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "tail -2 equipage.txt",
+          "lieu": "controle",
+          "id": "ct6",
+          "etape": 9
+        }
+      ],
+      "admis": [
+        {
+          "verificationFichier": false,
+          "classe": "locale",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "getprop ro.build.version.release",
+          "lieu": "controle",
+          "id": "ct6",
+          "etape": 1
+        }
+      ],
+      "anterieuresManquantes": [
+        "ct5"
+      ]
+    },
+    {
+      "id": "ct8",
+      "chapitre": "controle",
+      "titre": "Le magasin et ses dépôts",
+      "titres": {
+        "fr": {
+          "cle": "hist.ct8.titre",
+          "texte": "Le magasin et ses dépôts"
+        },
+        "en": {
+          "cle": "hist.ct8.titre",
+          "texte": "The store and its repositories"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "controle colis",
+          "lieu": "controle",
+          "id": "ct8",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "controle dependances",
+          "id": "ct8",
+          "etape": 2
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "controle construire ? ? ? ?",
+          "id": "ct8",
+          "etape": 3
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "controle depots",
+          "id": "ct8",
+          "etape": 4
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "controle formats",
+          "id": "ct8",
+          "etape": 5
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "controle conteneurs",
+          "id": "ct8",
+          "etape": 6
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "controle rayons ? ? ? ? ?",
+          "id": "ct8",
+          "etape": 8
+        }
+      ],
+      "admis": [
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "cat Containerfile",
+          "lieu": "controle",
+          "id": "ct8",
+          "etape": 7
+        }
+      ],
+      "anterieuresManquantes": [
+        "ct5",
+        "ct6"
+      ]
+    },
+    {
+      "id": "ct7",
+      "chapitre": "controle",
+      "titre": "L'alerte",
+      "titres": {
+        "fr": {
+          "cle": "hist.ct7.titre",
+          "texte": "L'alerte"
+        },
+        "en": {
+          "cle": "hist.ct7.titre",
+          "texte": "The alert"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "controle alerte",
+          "lieu": "controle",
+          "id": "ct7",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "controle ps",
+          "id": "ct7",
+          "etape": 2
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "controle tableau",
+          "id": "ct7",
+          "etape": 4
+        }
+      ],
+      "admis": [
+        {
+          "verificationFichier": true,
+          "classe": "locale",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "kill ?",
+          "id": "ct7",
+          "etape": 3
+        }
+      ],
+      "anterieuresManquantes": [
+        "ct5",
+        "ct6",
+        "ct8"
+      ]
+    },
+    {
+      "id": "som0",
+      "chapitre": "sommet",
+      "titre": "Le refuge du Sommet",
+      "titres": {
+        "fr": {
+          "cle": "hist.som0.titre",
+          "texte": "Le refuge du Sommet"
+        },
+        "en": {
+          "cle": "hist.som0.titre",
+          "texte": "The Summit hut"
+        }
+      },
+      "refus": [],
+      "admis": [
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "destination": "sommet",
+          "echecAttendu": false,
+          "commande": "cd ~/terrain_terminagotchi/sommet",
+          "id": "som0",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "ls",
+          "lieu": "sommet",
+          "id": "som0",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "cat refuge.txt",
+          "lieu": "sommet",
+          "id": "som0",
+          "etape": 3
+        }
+      ],
+      "anterieuresManquantes": []
+    },
+    {
+      "id": "som1",
+      "chapitre": "sommet",
+      "titre": "La corde de rappel : des scripts robustes",
+      "titres": {
+        "fr": {
+          "cle": "hist.som1.titre",
+          "texte": "La corde de rappel : des scripts robustes"
+        },
+        "en": {
+          "cle": "hist.som1.titre",
+          "texte": "The abseil rope: robust scripts"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sommet fragile",
+          "lieu": "sommet",
+          "id": "som1",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sh fragile.sh \"carnet de bord.txt\"",
+          "lieu": "sommet",
+          "id": "som1",
+          "etape": 3
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "echo $?",
+          "lieu": "sommet",
+          "id": "som1",
+          "etape": 4
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sed -i '2i set -euo pipefail' fragile.sh",
+          "lieu": "sommet",
+          "id": "som1",
+          "etape": 5
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sh fragile.sh \"carnet de bord.txt\"; echo $?",
+          "lieu": "sommet",
+          "id": "som1",
+          "etape": 6
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sed -i 's/cp $carnet/cp \"$carnet\"/' fragile.sh",
+          "lieu": "sommet",
+          "id": "som1",
+          "etape": 7
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sh fragile.sh",
+          "lieu": "sommet",
+          "id": "som1",
+          "etape": 8
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sh fragile.sh \"carnet de bord.txt\"",
+          "lieu": "sommet",
+          "id": "som1",
+          "etape": 9
+        }
+      ],
+      "admis": [
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "cat fragile.sh",
+          "lieu": "sommet",
+          "id": "som1",
+          "etape": 2
+        }
+      ],
+      "anterieuresManquantes": [
+        "som0"
+      ]
+    },
+    {
+      "id": "som2",
+      "chapitre": "sommet",
+      "titre": "Le bivouac propre : trap, mktemp, getopts",
+      "titres": {
+        "fr": {
+          "cle": "hist.som2.titre",
+          "texte": "Le bivouac propre : trap, mktemp, getopts"
+        },
+        "en": {
+          "cle": "hist.som2.titre",
+          "texte": "The clean bivouac: trap, mktemp, getopts"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sommet bivouac",
+          "lieu": "sommet",
+          "id": "som2",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sh sale.sh",
+          "lieu": "sommet",
+          "id": "som2",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "ls brouillon.*",
+          "lieu": "sommet",
+          "id": "som2",
+          "etape": 3
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sh bivouac.sh -n 3",
+          "lieu": "sommet",
+          "id": "som2",
+          "etape": 5
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "ls brouillon.* | wc -l",
+          "lieu": "sommet",
+          "id": "som2",
+          "etape": 6
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sh bivouac.sh -x",
+          "lieu": "sommet",
+          "id": "som2",
+          "etape": 7
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "rm brouillon.*",
+          "lieu": "sommet",
+          "id": "som2",
+          "etape": 8
+        }
+      ],
+      "admis": [
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "cat bivouac.sh",
+          "lieu": "sommet",
+          "id": "som2",
+          "etape": 4
+        }
+      ],
+      "anterieuresManquantes": [
+        "som0",
+        "som1"
+      ]
+    },
+    {
+      "id": "som3",
+      "chapitre": "sommet",
+      "titre": "Les inscriptions : les expressions régulières",
+      "titres": {
+        "fr": {
+          "cle": "hist.som3.titre",
+          "texte": "Les inscriptions : les expressions régulières"
+        },
+        "en": {
+          "cle": "hist.som3.titre",
+          "texte": "The carvings: regular expressions"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sommet journal",
+          "lieu": "sommet",
+          "id": "som3",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "head -5 journal.log",
+          "lieu": "sommet",
+          "id": "som3",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "grep -E '^[0-9]{4}-[0-9]{2}-[0-9]{2}' journal.log | wc -l",
+          "lieu": "sommet",
+          "id": "som3",
+          "etape": 3
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "grep -oE '[0-9]{4}-[0-9]{2}-[0-9]{2}' journal.log | sort -u | wc -l",
+          "lieu": "sommet",
+          "id": "som3",
+          "etape": 4
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sommet dates ?",
+          "id": "som3",
+          "etape": 5
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "grep -cE 'ALERTE|ERREUR' journal.log",
+          "lieu": "sommet",
+          "id": "som3",
+          "etape": 6
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "grep -E '^[0-9-]{10} \\[(ALERTE|ERREUR)\\]' journal.log > alertes.txt",
+          "lieu": "sommet",
+          "id": "som3",
+          "etape": 7
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sommet alertes ?",
+          "id": "som3",
+          "etape": 8
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sed -E 's/^([0-9]{4})-([0-9]{2})-([0-9]{2})/\\3\\/\\2\\/\\1/' alertes.txt",
+          "lieu": "sommet",
+          "id": "som3",
+          "etape": 9
+        }
+      ],
+      "admis": [],
+      "anterieuresManquantes": [
+        "som0",
+        "som1",
+        "som2"
+      ]
+    },
+    {
+      "id": "som4",
+      "chapitre": "sommet",
+      "titre": "L'éboulis : les commandes en une ligne",
+      "titres": {
+        "fr": {
+          "cle": "hist.som4.titre",
+          "texte": "L'éboulis : les commandes en une ligne"
+        },
+        "en": {
+          "cle": "hist.som4.titre",
+          "texte": "The rockfall: one-line commands"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sommet eboulis",
+          "lieu": "sommet",
+          "id": "som4",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "find eboulis -type f",
+          "lieu": "sommet",
+          "id": "som4",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "find eboulis -type f | xargs wc -c",
+          "lieu": "sommet",
+          "id": "som4",
+          "etape": 3
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "find eboulis -type f -print0 | xargs -0 wc -c | sort -nr | head -6",
+          "lieu": "sommet",
+          "id": "som4",
+          "etape": 4
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sommet lourd ?",
+          "id": "som4",
+          "etape": 5
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "echo \"pierres : $(find eboulis -type f | wc -l)\"",
+          "lieu": "sommet",
+          "id": "som4",
+          "etape": 6
+        }
+      ],
+      "admis": [],
+      "anterieuresManquantes": [
+        "som0",
+        "som1",
+        "som2",
+        "som3"
+      ]
+    },
+    {
+      "id": "som5",
+      "chapitre": "sommet",
+      "titre": "Le guide qui débogue",
+      "titres": {
+        "fr": {
+          "cle": "hist.som5.titre",
+          "texte": "Le guide qui débogue"
+        },
+        "en": {
+          "cle": "hist.som5.titre",
+          "texte": "The guide who debugs"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sommet casse",
+          "lieu": "sommet",
+          "id": "som5",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sh -n casse.sh",
+          "lieu": "sommet",
+          "id": "som5",
+          "etape": 2
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sommet ligne ?",
+          "id": "som5",
+          "etape": 3
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sed -i '6s/$/; then/' casse.sh",
+          "lieu": "sommet",
+          "id": "som5",
+          "etape": 4
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sh -n casse.sh && sh casse.sh",
+          "lieu": "sommet",
+          "id": "som5",
+          "etape": 5
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sh boucle.sh",
+          "lieu": "sommet",
+          "id": "som5",
+          "etape": 6
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sh -x boucle.sh",
+          "lieu": "sommet",
+          "id": "som5",
+          "etape": 7
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sommet bug ?",
+          "id": "som5",
+          "etape": 8
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sed -i 's/totl=/total=/' boucle.sh && sh boucle.sh",
+          "lieu": "sommet",
+          "id": "som5",
+          "etape": 9
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sommet strace",
+          "id": "som5",
+          "etape": 10
+        }
+      ],
+      "admis": [],
+      "anterieuresManquantes": [
+        "som0",
+        "som1",
+        "som2",
+        "som3",
+        "som4"
+      ]
+    },
+    {
+      "id": "som6",
+      "chapitre": "sommet",
+      "titre": "La carte et la boussole : se documenter",
+      "titres": {
+        "fr": {
+          "cle": "hist.som6.titre",
+          "texte": "La carte et la boussole : se documenter"
+        },
+        "en": {
+          "cle": "hist.som6.titre",
+          "texte": "Map and compass: reading the docs"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sommet boussole",
+          "lieu": "sommet",
+          "id": "som6",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sh boussole.sh --help",
+          "lieu": "sommet",
+          "id": "som6",
+          "etape": 2
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sh boussole.sh -c ? -p ?",
+          "lieu": "sommet",
+          "id": "som6",
+          "etape": 3
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sommet arrivee ?",
+          "id": "som6",
+          "etape": 4
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "grep --help | grep -- '-o'",
+          "id": "som6",
+          "etape": 5
+        }
+      ],
+      "admis": [],
+      "anterieuresManquantes": [
+        "som0",
+        "som1",
+        "som2",
+        "som3",
+        "som4",
+        "som5"
+      ]
+    },
+    {
+      "id": "som7",
+      "chapitre": "sommet",
+      "titre": "Le sommet : les défis",
+      "titres": {
+        "fr": {
+          "cle": "hist.som7.titre",
+          "texte": "Le sommet : les défis"
+        },
+        "en": {
+          "cle": "hist.som7.titre",
+          "texte": "The summit: the challenges"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sommet ctf",
+          "lieu": "sommet",
+          "id": "som7",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "grep -oE 'fragment1=[a-z]+' ctf/registre.log",
+          "lieu": "sommet",
+          "id": "som7",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "find ctf -name '*.frag' -print0 | xargs -0 cat",
+          "lieu": "sommet",
+          "id": "som7",
+          "etape": 3
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sh ctf/porte.sh --help",
+          "lieu": "sommet",
+          "id": "som7",
+          "etape": 4
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sh ctf/porte.sh -k ?",
+          "lieu": "sommet",
+          "id": "som7",
+          "etape": 5
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sommet drapeau ?",
+          "id": "som7",
+          "etape": 6
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sommet defi",
+          "id": "som7",
+          "etape": 7
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "badges grades",
+          "id": "som7",
+          "etape": 8
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sommet records",
+          "id": "som7",
+          "etape": 9
+        }
+      ],
+      "admis": [],
+      "anterieuresManquantes": [
+        "som0",
+        "som1",
+        "som2",
+        "som3",
+        "som4",
+        "som5",
+        "som6"
+      ]
+    }
+  ],
+  "sha256": {
+    "avant": "157e9c4b4804cddbcb41967ee5943e291fbeb7ab0fc2325fc9b943fd187ae33f",
+    "apres": "f91be49bfb559b437d283b1df3e5c83226d5c573a82a550e73abebe47b3dc272",
+    "couverture": "8e748c4fe92f1094cbd2c167e7c8ecd9de9db059d8dbe6fe37ec75d1f68f8dde",
+    "parcours": "7b0e4b7bc39e62007a54dbdca91d048a5eaddd82e080e002d813a5251816d562",
+    "bilanP13": "c7ccab09d798407b2c7a4190081631766c2171bd7a57dabd9516f311902902c5",
+    "bilanP14": "3c691d60f3f0f67f79c77e2f2ad3a32d8cc0d9bd6a28b48cc64fe2666487c057",
+    "bilanP15": "5d781696188693473dfb5ca48d1a7d39f788499e85bc8ae31389c917f7d59fff",
+    "bilanP16": "87f4ab1aba12cda5bc97355300bd9915f58676bd3ddffbba5572c525c51664d1",
+    "bilanP17": "b57cacd26c722b8b93faee901f1e91c5e07f91d1111a34df3afdabcd0da49156",
+    "bilanP18": "cd48026ed7021b84c330464915f2878b45a9b6a882b1bd56c6ff7266c8a42f39",
+    "bilanP19": "f15b379604a00dfad15de345c888c1bdbbbcdd2359adf1310fbb1d88085c3e5f"
+  }
+}

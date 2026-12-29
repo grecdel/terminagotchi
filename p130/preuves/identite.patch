@@ -1,0 +1,109 @@
+--- a/play/build.gradle
++++ b/play/build.gradle
+@@ -35,7 +35,8 @@
+         }
+         essai {
+             initWith release
+-            applicationIdSuffix '.essai'
++            applicationIdSuffix '.essai.p130'
++            versionNameSuffix '-p130'
+             debuggable false
+             signingConfig null
+         }
+@@ -54,7 +55,7 @@
+ }
+ tasks.matching { it.name == 'bundleRelease' }.configureEach { dependsOn 'lintRelease' }
+ 
+-tasks.matching { it.name == 'assembleEssai' }.configureEach { dependsOn 'lintEssai' }
++tasks.matching { it.name in ['assembleEssai','bundleEssai'] }.configureEach { dependsOn 'lintEssai' }
+ 
+ tasks.register('verifyPlayInputs') {
+     doLast {
+--- a/play/sign_test.py
++++ b/play/sign_test.py
+@@ -14,11 +14,12 @@
+ output = project / "build/validation/Termina-test.aab"
+ tools = Path(os.environ["ANDROID_HOME"]) / "build-tools/35.0.0"
+ apk_output = output.with_name("Termina-Essai.apk")
+-subprocess.run(["gradle", "--offline", "-p", str(project), "bundleRelease", "assembleEssai"], check=True)
++if output.exists() or apk_output.exists(): raise RuntimeError("Candidat déjà scellé")
++subprocess.run(["gradle", "--offline", "-p", str(project), "bundleEssai", "assembleEssai"], check=True)
+ apks = list((project / "build/outputs/apk/essai").glob("*.apk"))
+ if len(apks) != 1:
+     raise RuntimeError("Un seul APK essai attendu")
+-bundles = list((project / "build/outputs/bundle/release").glob("*.aab"))
++bundles = list((project / "build/outputs/bundle/essai").glob("*.aab"))
+ if len(bundles) != 1:
+     raise RuntimeError("Un seul bundle attendu")
+ with TemporaryDirectory(dir=project / "build") as tmp:
+@@ -27,7 +28,7 @@
+     ks = str(Path(tmp) / "test.p12")
+     signed = Path(tmp) / "signed.aab"
+     subprocess.run(["keytool", "-genkeypair", "-alias", "essai", "-keyalg", "RSA",
+-                    "-keysize", "3072", "-validity", "30", "-dname", "CN=Termina Test",
++                    "-keysize", "3072", "-validity", "30", "-dname", "CN=Termina P130 Test",
+                     "-storetype", "PKCS12", "-keystore", ks, "-storepass:env", "TEST_PASS"],
+                    check=True, env=env)
+     subprocess.run(["jarsigner", "-keystore", ks, "-storepass:env", "TEST_PASS",
+--- a/play/src/essai/res/values/strings.xml
++++ b/play/src/essai/res/values/strings.xml
+@@ -1,3 +1,3 @@
+ <resources>
+-    <string name="app_name" translatable="false">Termina Essai</string>
++    <string name="app_name" translatable="false">Termina Essai P130</string>
+ </resources>
+--- a/play/test_play.py
++++ b/play/test_play.py
+@@ -5,7 +5,7 @@
+ 
+ class PlayManifest(unittest.TestCase):
+     def setUp(self):
+-        self.root = ET.Element("manifest", package="fr.terminagotchi")
++        self.root = ET.Element("manifest", package="fr.terminagotchi.essai.p130")
+         self.sdk = ET.SubElement(self.root, "uses-sdk", {
+             ANDROID + "targetSdkVersion": "36", ANDROID + "minSdkVersion": "26"})
+         self.app = ET.SubElement(self.root, "application", {ANDROID + "allowBackup": "false"})
+@@ -74,10 +74,10 @@
+ 
+ 
+ class ApkEssai(unittest.TestCase):
+-    info = """package: name='fr.terminagotchi.essai' versionCode='91'
++    info = """package: name='fr.terminagotchi.essai.p130' versionCode='91'
+ minSdkVersion:'26'
+ targetSdkVersion:'36'
+-application-label:'Termina Essai'
++application-label:'Termina Essai P130'
+ launchable-activity: name='fr.terminagotchi.TerminalActivity'
+ """
+     tree = "E: application\n  A: android:allowBackup(0x01010280)=false\n"
+@@ -86,7 +86,7 @@
+         check_apk_manifest(self.info, self.tree)
+ 
+     def test_refus(self):
+-        for key, value in ((".essai", ""), ("Termina Essai", "Termina"),
++        for key, value in ((".essai", ""), ("Termina Essai P130", "Termina"),
+                            ("36", "34"), ("TerminalActivity", "Other")):
+             with self.subTest(key=key), self.assertRaises(ValueError):
+                 check_apk_manifest(self.info.replace(key, value), self.tree)
+--- a/play/verify_bundle.py
++++ b/play/verify_bundle.py
+@@ -12,7 +12,7 @@
+ 
+ def check_manifest(root):
+     sdk = root.find("uses-sdk")
+-    if (root.get("package") != "fr.terminagotchi" or sdk is None or
++    if (root.get("package") != "fr.terminagotchi.essai.p130" or sdk is None or
+             sdk.get(ANDROID + "targetSdkVersion") != "36" or
+             sdk.get(ANDROID + "minSdkVersion") != "26"):
+         raise ValueError("Identité ou SDK inattendu")
+@@ -66,8 +66,8 @@
+ 
+ 
+ def check_apk_manifest(info, tree):
+-    if not (re.search(r"^package: name='fr[.]terminagotchi[.]essai'", info, re.M)
+-            and re.search(r"^application-label:'Termina Essai'$", info, re.M)
++    if not (re.search(r"^package: name='fr[.]terminagotchi[.]essai[.]p130'", info, re.M)
++            and re.search(r"^application-label:'Termina Essai P130'$", info, re.M)
+             and re.search(r"^launchable-activity: name='fr[.]terminagotchi[.]TerminalActivity'", info, re.M)
+             and re.search(r"^(?:minSdkVersion|sdkVersion):'26'$", info, re.M)
+             and re.search(r"^targetSdkVersion:'36'$", info, re.M)):

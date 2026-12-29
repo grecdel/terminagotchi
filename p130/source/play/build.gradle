@@ -1,0 +1,69 @@
+// Projet autonome. Ne charge ni les scripts de publication ni la signature historique.
+plugins {
+    id 'com.android.application' version '8.10.1'
+    id 'org.jetbrains.kotlin.android' version '2.2.21'
+}
+// Le même ensemble de sources est soumis au compilateur et à lint.
+def sourcesPlay = layout.buildDirectory.dir("sources-play")
+tasks.register("preparePlaySources", Sync) {
+    from("../app/src/main/java") {
+        exclude "fr/terminagotchi/BulleService.kt", "fr/terminagotchi/NotifVie.kt", "fr/terminagotchi/Rappels.kt"
+    }
+    into(sourcesPlay)
+}
+android {
+    namespace 'fr.terminagotchi'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'fr.terminagotchi'
+        minSdk 26
+        targetSdk 36
+        versionCode 91 // validation locale uniquement
+        versionName '0.1.91-play-test'
+    }
+    sourceSets {
+        main {
+            java.setSrcDirs([sourcesPlay, 'src/main/java', '../app/src/sansmaj/java'])
+            assets.setSrcDirs(['../app/src/main/assets'])
+            res.setSrcDirs(['../app/src/main/res'])
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig null
+        }
+        essai {
+            initWith release
+            applicationIdSuffix '.essai.p130'
+            versionNameSuffix '-p130'
+            debuggable false
+            signingConfig null
+        }
+    }
+    dependenciesInfo {
+        includeInApk = false
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    lint {
+        checkReleaseBuilds true
+        abortOnError true
+    }
+}
+tasks.matching { it.name == 'bundleRelease' }.configureEach { dependsOn 'lintRelease' }
+
+tasks.matching { it.name in ['assembleEssai','bundleEssai'] }.configureEach { dependsOn 'lintEssai' }
+
+tasks.register('verifyPlayInputs') {
+    doLast {
+        def main = file('../app/src/main')
+        if (!new File(main, 'assets/portraits').isDirectory() ||
+            !new File(main, 'res/drawable-mdpi/ic_launcher.png').isFile()) {
+            throw new GradleException('Ressources Android absentes. Matérialiser app/src/main avant compilation.')
+        }
+    }
+}
+tasks.matching { it.name == 'preBuild' }.configureEach { dependsOn 'verifyPlayInputs', 'preparePlaySources' }

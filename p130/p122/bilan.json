@@ -1,0 +1,2239 @@
+{
+  "baseCode": "cda1e8264385e545e2f52c410f3f53805338154c",
+  "avant": "6750b15438a509565a941a7432b54cddf205c037",
+  "apres": "47b95202488ab84090e997eb3946630148c6aba9",
+  "profils": [
+    "fr",
+    "en"
+  ],
+  "acquis": [
+    "t0",
+    "reveil1",
+    "racine",
+    "nid0",
+    "debarras",
+    "nid1",
+    "secrets",
+    "biblio0",
+    "biblio1",
+    "tuyaux0",
+    "tuyaux1",
+    "port0",
+    "port1",
+    "port2",
+    "port3",
+    "port4",
+    "port5",
+    "grenier0",
+    "t4",
+    "cave0",
+    "t3",
+    "gardien",
+    "port6",
+    "port7",
+    "port8",
+    "port9",
+    "port10",
+    "port11",
+    "machines0",
+    "systeme1",
+    "systeme2",
+    "dortoir0",
+    "dortoir1",
+    "sm0",
+    "sm1",
+    "sm2",
+    "sm3",
+    "sm4",
+    "sm5",
+    "sm6",
+    "ct0",
+    "ct1",
+    "ct2",
+    "ct3",
+    "ct4",
+    "coeur0",
+    "coeur1",
+    "coeur2",
+    "cit0",
+    "cit1",
+    "cit2",
+    "cit3",
+    "cit4",
+    "cit5",
+    "dn0",
+    "dn1",
+    "dn2",
+    "atelier0",
+    "scripts0",
+    "scripts1",
+    "scripts2",
+    "createur0",
+    "createur1",
+    "createur2",
+    "dn3",
+    "dn4",
+    "dn5",
+    "dn6",
+    "cit6",
+    "cit7",
+    "cit8",
+    "cit9",
+    "fo0",
+    "fo1",
+    "fo2",
+    "fo3",
+    "fo4",
+    "fo5",
+    "fo6",
+    "fo7",
+    "at0",
+    "at1",
+    "at2",
+    "at3",
+    "at4",
+    "at5",
+    "at6",
+    "at7",
+    "on0",
+    "on1",
+    "on2",
+    "on3",
+    "on4",
+    "on5",
+    "on6",
+    "on7",
+    "on8",
+    "on9",
+    "on10",
+    "ob0",
+    "ob1",
+    "ob2",
+    "ob3",
+    "ob4",
+    "ob5",
+    "ob6",
+    "ob7",
+    "ob8",
+    "ob9",
+    "tp0",
+    "tp1",
+    "tp2",
+    "tp3",
+    "tp4",
+    "tp5",
+    "gu0",
+    "gu1",
+    "gu2",
+    "gu3",
+    "gu4",
+    "gu5",
+    "gu6",
+    "ct5",
+    "ct6",
+    "ct8",
+    "ct7",
+    "sm7",
+    "sm8",
+    "sm9",
+    "sm10",
+    "som0",
+    "som1",
+    "som2",
+    "som3",
+    "som4",
+    "som5",
+    "som6",
+    "som7",
+    "tour0",
+    "tour1",
+    "telephone0",
+    "telephone1",
+    "telephone2",
+    "cr0",
+    "cr1",
+    "cit10",
+    "cit11"
+  ],
+  "nouveaux": [
+    "cit10",
+    "cit11"
+  ],
+  "joues": {
+    "lecons": 2,
+    "etapes": 7,
+    "commandes": 4,
+    "modeles": 7
+  },
+  "tracesP13": {
+    "lecons": 15,
+    "etapes": 66,
+    "commandes": 25,
+    "modeles": 56
+  },
+  "tracesP14": {
+    "lecons": 10,
+    "etapes": 34,
+    "commandes": 17,
+    "modeles": 34
+  },
+  "tracesP15": {
+    "lecons": 6,
+    "etapes": 11,
+    "commandes": 7,
+    "modeles": 9
+  },
+  "tracesP16": {
+    "lecons": 4,
+    "etapes": 31,
+    "commandes": 9,
+    "modeles": 31
+  },
+  "tracesP17": {
+    "lecons": 7,
+    "etapes": 34,
+    "commandes": 15,
+    "modeles": 34
+  },
+  "tracesP18": {
+    "lecons": 4,
+    "etapes": 24,
+    "commandes": 6,
+    "modeles": 24
+  },
+  "tracesP19": {
+    "lecons": 7,
+    "etapes": 36,
+    "commandes": 8,
+    "modeles": 35
+  },
+  "tracesP110": {
+    "lecons": 10,
+    "etapes": 40,
+    "commandes": 6,
+    "modeles": 39
+  },
+  "tracesP111": {
+    "lecons": 9,
+    "etapes": 68,
+    "commandes": 20,
+    "modeles": 63
+  },
+  "tracesP112": {
+    "lecons": 5,
+    "etapes": 49,
+    "commandes": 7,
+    "modeles": 46
+  },
+  "tracesP113": {
+    "lecons": 6,
+    "etapes": 34,
+    "commandes": 8,
+    "modeles": 34
+  },
+  "tracesP114": {
+    "lecons": 4,
+    "etapes": 22,
+    "commandes": 3,
+    "modeles": 21
+  },
+  "tracesP115": {
+    "lecons": 4,
+    "etapes": 17,
+    "commandes": 5,
+    "modeles": 17
+  },
+  "tracesP116": {
+    "lecons": 2,
+    "etapes": 15,
+    "commandes": 6,
+    "modeles": 14
+  },
+  "tracesP117": {
+    "lecons": 2,
+    "etapes": 15,
+    "commandes": 6,
+    "modeles": 15
+  },
+  "tracesP118": {
+    "lecons": 2,
+    "etapes": 15,
+    "commandes": 4,
+    "modeles": 15
+  },
+  "tracesP119": {
+    "lecons": 1,
+    "etapes": 9,
+    "commandes": 5,
+    "modeles": 9
+  },
+  "tracesP120": {
+    "lecons": 5,
+    "etapes": 13,
+    "commandes": 11,
+    "modeles": 13
+  },
+  "tracesP121": {
+    "lecons": 1,
+    "etapes": 4,
+    "commandes": 4,
+    "modeles": 4
+  },
+  "horsParcours": [],
+  "gardeFo4": {
+    "index": 3,
+    "commande": "doom",
+    "remplacement": "forge apercu",
+    "resultatAttendu": "refus partout",
+    "executionVerifiee": true
+  },
+  "refusAcquis": [
+    {
+      "verificationFichier": true,
+      "classe": "refusée",
+      "expert": true,
+      "reseauFacultatif": false,
+      "echecAttendu": false,
+      "commande": "cp -r grenier/fouillis grenier/fouillis_secours",
+      "id": "t4",
+      "etape": 4
+    }
+  ],
+  "refusRestantsAvant": {
+    "lecons": 20,
+    "etapes": 76,
+    "commandes": 18,
+    "modeles": 73
+  },
+  "refusRestants": {
+    "lecons": 18,
+    "etapes": 69,
+    "commandes": 17,
+    "modeles": 66
+  },
+  "retablis": {
+    "lecons": 2,
+    "etapes": 7,
+    "commandes": 4,
+    "modeles": 7
+  },
+  "reclassements": [],
+  "parFiltre": {
+    "Shell.exercice": {
+      "lecons": 0,
+      "etapes": 0,
+      "commandes": 0,
+      "modeles": 0,
+      "detail": []
+    },
+    "Commandes.locale": {
+      "lecons": 2,
+      "etapes": 7,
+      "commandes": 4,
+      "modeles": 7,
+      "detail": [
+        {
+          "commande": "openssl",
+          "lecons": [
+            "cit10"
+          ],
+          "etapes": 3,
+          "modeles": [
+            "openssl enc -aes-256-cbc -pbkdf2 -in lettre.txt -out lettre.enc -pass pass:licorne-violette-exemple",
+            "openssl enc -d -aes-256-cbc -pbkdf2 -in lettre.enc -pass pass:licorne-violette-exemple",
+            "openssl enc -d -aes-256-cbc -pbkdf2 -in lettre.enc -pass pass:mauvaise-cle"
+          ]
+        },
+        {
+          "commande": "citadelle",
+          "lecons": [
+            "cit11"
+          ],
+          "etapes": 2,
+          "modeles": [
+            "citadelle facteur",
+            "citadelle facteur ? ? ?"
+          ]
+        },
+        {
+          "commande": "curl",
+          "lecons": [
+            "cit11"
+          ],
+          "etapes": 1,
+          "modeles": [
+            "curl -s http://localhost:8042/courrier"
+          ]
+        },
+        {
+          "commande": "diff",
+          "lecons": [
+            "cit11"
+          ],
+          "etapes": 1,
+          "modeles": [
+            "diff vraie_lettre.txt lettre_du_facteur.txt"
+          ]
+        }
+      ]
+    }
+  },
+  "etapesRetablies": [
+    {
+      "verificationFichier": true,
+      "classe": "locale",
+      "expert": false,
+      "reseauFacultatif": false,
+      "echecAttendu": false,
+      "commande": "openssl enc -aes-256-cbc -pbkdf2 -in lettre.txt -out lettre.enc -pass pass:licorne-violette-exemple",
+      "lieu": "citadelle",
+      "id": "cit10",
+      "etape": 2
+    },
+    {
+      "verificationFichier": false,
+      "classe": "locale",
+      "expert": false,
+      "reseauFacultatif": false,
+      "echecAttendu": true,
+      "commande": "openssl enc -d -aes-256-cbc -pbkdf2 -in lettre.enc -pass pass:mauvaise-cle",
+      "id": "cit10",
+      "etape": 3
+    },
+    {
+      "verificationFichier": false,
+      "classe": "locale",
+      "expert": false,
+      "reseauFacultatif": false,
+      "echecAttendu": false,
+      "commande": "openssl enc -d -aes-256-cbc -pbkdf2 -in lettre.enc -pass pass:licorne-violette-exemple",
+      "id": "cit10",
+      "etape": 4
+    },
+    {
+      "verificationFichier": false,
+      "classe": "locale",
+      "expert": false,
+      "reseauFacultatif": false,
+      "echecAttendu": true,
+      "commande": "diff vraie_lettre.txt lettre_du_facteur.txt",
+      "lieu": "citadelle",
+      "id": "cit11",
+      "etape": 1
+    },
+    {
+      "verificationFichier": false,
+      "classe": "locale",
+      "expert": false,
+      "reseauFacultatif": false,
+      "echecAttendu": false,
+      "commande": "curl -s http://localhost:8042/courrier",
+      "id": "cit11",
+      "etape": 2
+    },
+    {
+      "verificationFichier": false,
+      "classe": "locale",
+      "expert": false,
+      "reseauFacultatif": false,
+      "echecAttendu": false,
+      "commande": "citadelle facteur",
+      "id": "cit11",
+      "etape": 3
+    },
+    {
+      "verificationFichier": true,
+      "classe": "locale",
+      "expert": false,
+      "reseauFacultatif": false,
+      "echecAttendu": false,
+      "commande": "citadelle facteur ? ? ?",
+      "id": "cit11",
+      "etape": 4
+    }
+  ],
+  "reculs": [],
+  "modelesModifies": [],
+  "priorites": [
+    {
+      "commande": "crypte",
+      "lecons": [
+        "cr10",
+        "cr11",
+        "cr12",
+        "cr13",
+        "cr14",
+        "cr2",
+        "cr3",
+        "cr5",
+        "cr6",
+        "cr7",
+        "cr8",
+        "cr9"
+      ],
+      "etapes": 17,
+      "modeles": [
+        "crypte avalanche chat chas",
+        "crypte chaine",
+        "crypte consensus ?",
+        "crypte de",
+        "crypte de ?",
+        "crypte donne parchemin.enc",
+        "crypte donne secret.gpg",
+        "crypte mine",
+        "crypte mine 3",
+        "crypte peintures",
+        "crypte quiz",
+        "crypte quiz ? ? ? ? ? ?",
+        "crypte recensement",
+        "crypte registre",
+        "crypte roue ?",
+        "crypte signe echange.txt.asc",
+        "crypte vitrine"
+      ]
+    },
+    {
+      "commande": "echo",
+      "lecons": [
+        "cr10",
+        "cr13",
+        "cr2",
+        "cr3",
+        "cr6",
+        "cr9"
+      ],
+      "etapes": 7,
+      "modeles": [
+        "echo \"Lune donne 2 plumes a Pixel\" >> registre.txt",
+        "echo \"Pixel donne 2 glands a Lune\" > echange.txt",
+        "echo $((5*5*5*5*5*5 % 23))",
+        "echo -n a | sha256sum",
+        "echo -n b | sha256sum",
+        "echo bonjour | tr 'a-z' 'd-za-c'",
+        "echo triche >> chaine/bloc_1.txt"
+      ]
+    },
+    {
+      "commande": "citadelle",
+      "lecons": [
+        "cit12",
+        "cit13",
+        "cit14",
+        "cit15",
+        "cit16"
+      ],
+      "etapes": 10,
+      "modeles": [
+        "citadelle boites",
+        "citadelle drapeau ?",
+        "citadelle force",
+        "citadelle inspecteur droits",
+        "citadelle inspecteur enumeration",
+        "citadelle inspecteur secrets",
+        "citadelle rotation secrets",
+        "citadelle vague"
+      ]
+    },
+    {
+      "commande": "grep",
+      "lecons": [
+        "cit13",
+        "cit14",
+        "cit15",
+        "cr14",
+        "cr2"
+      ],
+      "etapes": 5,
+      "modeles": [
+        "grep -h donnees chaine/bloc_*.txt",
+        "grep -o '[a-z]' grimoire/mystere.txt | sort | uniq -c | sort -rn | head -3",
+        "grep -r \"TG{\" boites/droits",
+        "grep -r \"TG{\" boites/enumeration",
+        "grep -r mot_de_passe boites/secrets"
+      ]
+    },
+    {
+      "commande": "sh",
+      "lecons": [
+        "cr10",
+        "cr12",
+        "cr14",
+        "cr4"
+      ],
+      "etapes": 5,
+      "modeles": [
+        "sh dictionnaire.sh",
+        "sh mineur.sh 2",
+        "sh verifie_chaine.sh",
+        "sh verifie_chaine.sh carnet_de_bord"
+      ]
+    },
+    {
+      "commande": "sha256sum",
+      "lecons": [
+        "cr10",
+        "cr11",
+        "cr3"
+      ],
+      "etapes": 4,
+      "modeles": [
+        "sha256sum -c sceaux.sha256",
+        "sha256sum chaine/bloc_0.txt",
+        "sha256sum copies/*/registre.txt",
+        "sha256sum copies/*/registre.txt | cut -c1-64 | sort | uniq -c"
+      ]
+    },
+    {
+      "commande": "openssl",
+      "lecons": [
+        "cr4",
+        "cr5",
+        "cr7"
+      ],
+      "etapes": 3,
+      "modeles": [
+        "openssl enc -aes-256-cbc -pbkdf2 -in parchemin.txt -out parchemin.enc -pass pass:sphinx-de-givre-exemple",
+        "openssl passwd -6 licorne",
+        "openssl rand -hex 16"
+      ]
+    },
+    {
+      "commande": "gpg",
+      "lecons": [
+        "cr13",
+        "cr6"
+      ],
+      "etapes": 6,
+      "modeles": [
+        "gpg --homedir .trousseau --batch --passphrase \"\" --quick-gen-key explorateur@crypte.example",
+        "gpg --homedir .trousseau --clearsign echange.txt",
+        "gpg --homedir .trousseau --clearsign message.txt",
+        "gpg --homedir .trousseau --verify echanges/faux.txt.asc",
+        "gpg --homedir .trousseau --verify message.txt.asc",
+        "gpg --homedir .trousseau -e -r creature@crypte.example -o secret.gpg secret.txt"
+      ]
+    },
+    {
+      "commande": "chmod",
+      "lecons": [
+        "cit13",
+        "cit14"
+      ],
+      "etapes": 2,
+      "modeles": [
+        "chmod o-rwx boites/droits/*",
+        "chmod o-rwx boites/enumeration/.cave_oubliee"
+      ]
+    },
+    {
+      "commande": "head",
+      "lecons": [
+        "cr5",
+        "cr7"
+      ],
+      "etapes": 2,
+      "modeles": [
+        "head -c 16 /dev/urandom | xxd",
+        "head -c 8 parchemin.enc"
+      ]
+    },
+    {
+      "commande": "tr",
+      "lecons": [
+        "cr2"
+      ],
+      "etapes": 2,
+      "modeles": [
+        "tr 'a-z' 'n-za-m' < grimoire/rot13.txt",
+        "tr 'd-za-c' 'a-z' < grimoire/cesar.txt"
+      ]
+    },
+    {
+      "commande": "cp",
+      "lecons": [
+        "cr10"
+      ],
+      "etapes": 1,
+      "modeles": [
+        "cp archives/bloc_1.txt chaine/"
+      ]
+    },
+    {
+      "commande": "diff",
+      "lecons": [
+        "cr11"
+      ],
+      "etapes": 1,
+      "modeles": [
+        "diff copies/feu/registre.txt copies/?/registre.txt"
+      ]
+    },
+    {
+      "commande": "find",
+      "lecons": [
+        "cit14"
+      ],
+      "etapes": 1,
+      "modeles": [
+        "find boites/droits -perm -o+w"
+      ]
+    },
+    {
+      "commande": "rm",
+      "lecons": [
+        "cit15"
+      ],
+      "etapes": 1,
+      "modeles": [
+        "rm boites/secrets/.historique_fictif"
+      ]
+    },
+    {
+      "commande": "shuf",
+      "lecons": [
+        "cit12"
+      ],
+      "etapes": 1,
+      "modeles": [
+        "shuf -n 4 mots.txt"
+      ]
+    },
+    {
+      "commande": "wc",
+      "lecons": [
+        "cit12"
+      ],
+      "etapes": 1,
+      "modeles": [
+        "wc -l mots.txt"
+      ]
+    }
+  ],
+  "portesReference": {
+    "cave": {
+      "lecons": [],
+      "ouvertProfilP1": true,
+      "chapitres": [
+        "nid"
+      ]
+    },
+    "sommet": {
+      "lecons": [],
+      "minimumMondes": 3,
+      "ouvertProfilP1": false,
+      "paliersPossibles": [
+        "at3",
+        "cit3",
+        "cr3",
+        "ct3",
+        "dn3",
+        "fo3",
+        "gu3",
+        "ob3",
+        "on3",
+        "port3",
+        "sm3",
+        "tp3"
+      ],
+      "mondesPossibles": [
+        "robots",
+        "citadelle",
+        "crypte",
+        "controle",
+        "donnees",
+        "forge",
+        "guilde",
+        "observatoire",
+        "ondes",
+        "port",
+        "machinerie",
+        "temps"
+      ],
+      "chapitres": []
+    },
+    "nid": {
+      "lecons": [],
+      "ouvertProfilP1": true,
+      "chapitres": [
+        "reveil"
+      ]
+    },
+    "telephone": {
+      "lecons": [],
+      "ouvertProfilP1": true,
+      "chapitres": [
+        "nid"
+      ]
+    },
+    "citadelle": {
+      "lecons": [],
+      "ouvertProfilP1": true,
+      "chapitres": [
+        "nid",
+        "cave",
+        "bibliotheque"
+      ]
+    },
+    "reveil": {
+      "lecons": [],
+      "ouvertProfilP1": true,
+      "chapitres": []
+    },
+    "atelier": {
+      "lecons": [],
+      "ouvertProfilP1": true,
+      "chapitres": [
+        "nid"
+      ]
+    },
+    "temps": {
+      "lecons": [],
+      "ouvertProfilP1": true,
+      "chapitres": [
+        "nid",
+        "bibliotheque"
+      ]
+    },
+    "tour": {
+      "lecons": [],
+      "ouvertProfilP1": true,
+      "chapitres": [
+        "nid"
+      ]
+    },
+    "grenier": {
+      "lecons": [],
+      "ouvertProfilP1": true,
+      "chapitres": [
+        "nid"
+      ]
+    },
+    "coeur": {
+      "lecons": [],
+      "ailesPossibles": [
+        "grenier",
+        "cave",
+        "bibliotheque",
+        "machines",
+        "dortoir",
+        "atelier",
+        "tour"
+      ],
+      "ouvertProfilP1": false,
+      "chapitres": [],
+      "minimumAiles": 5
+    },
+    "bibliotheque": {
+      "lecons": [],
+      "ouvertProfilP1": true,
+      "chapitres": [
+        "nid"
+      ]
+    },
+    "donnees": {
+      "lecons": [],
+      "ouvertProfilP1": true,
+      "chapitres": [
+        "nid",
+        "bibliotheque"
+      ]
+    },
+    "port": {
+      "lecons": [],
+      "ouvertProfilP1": true,
+      "chapitres": [
+        "nid",
+        "bibliotheque"
+      ]
+    },
+    "forge": {
+      "lecons": [],
+      "ouvertProfilP1": true,
+      "chapitres": [
+        "nid",
+        "bibliotheque"
+      ]
+    },
+    "guilde": {
+      "lecons": [],
+      "ouvertProfilP1": true,
+      "chapitres": [
+        "nid",
+        "bibliotheque"
+      ]
+    },
+    "crypte": {
+      "lecons": [
+        "cit0"
+      ],
+      "ouvertProfilP1": false,
+      "chapitres": [
+        "nid",
+        "cave",
+        "bibliotheque"
+      ]
+    },
+    "machines": {
+      "lecons": [],
+      "ouvertProfilP1": true,
+      "chapitres": [
+        "nid"
+      ]
+    },
+    "observatoire": {
+      "lecons": [],
+      "ouvertProfilP1": true,
+      "chapitres": [
+        "nid",
+        "cave",
+        "bibliotheque"
+      ]
+    },
+    "robots": {
+      "lecons": [],
+      "ouvertProfilP1": true,
+      "chapitres": [
+        "nid",
+        "bibliotheque"
+      ]
+    },
+    "ondes": {
+      "lecons": [
+        "port7",
+        "sm3"
+      ],
+      "ouvertProfilP1": false,
+      "chapitres": [
+        "nid",
+        "bibliotheque"
+      ]
+    },
+    "machinerie": {
+      "lecons": [],
+      "ouvertProfilP1": true,
+      "chapitres": [
+        "reveil",
+        "nid",
+        "bibliotheque"
+      ]
+    },
+    "controle": {
+      "lecons": [],
+      "ouvertProfilP1": true,
+      "chapitres": [
+        "reveil",
+        "nid",
+        "cave",
+        "bibliotheque"
+      ]
+    },
+    "dortoir": {
+      "lecons": [],
+      "ouvertProfilP1": true,
+      "chapitres": [
+        "nid"
+      ]
+    }
+  },
+  "referencePortes": "9c5d019",
+  "sansRefus": [],
+  "restants": [
+    {
+      "id": "cit12",
+      "chapitre": "citadelle",
+      "titre": "La phrase de passe",
+      "titres": {
+        "fr": {
+          "cle": "hist.cit12.titre",
+          "texte": "La phrase de passe"
+        },
+        "en": {
+          "cle": "hist.cit12.titre",
+          "texte": "The passphrase"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "wc -l mots.txt",
+          "lieu": "citadelle",
+          "id": "cit12",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "shuf -n 4 mots.txt",
+          "id": "cit12",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "citadelle force",
+          "id": "cit12",
+          "etape": 3
+        }
+      ],
+      "admis": [],
+      "anterieuresManquantes": []
+    },
+    {
+      "id": "cit13",
+      "chapitre": "citadelle",
+      "titre": "Boîte : la cave oubliée",
+      "titres": {
+        "fr": {
+          "cle": "hist.cit13.titre",
+          "texte": "Boîte : la cave oubliée"
+        },
+        "en": {
+          "cle": "hist.cit13.titre",
+          "texte": "Box: the forgotten cellar"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "citadelle boites",
+          "lieu": "citadelle",
+          "id": "cit13",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "grep -r \"TG{\" boites/enumeration",
+          "id": "cit13",
+          "etape": 3
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "citadelle drapeau ?",
+          "id": "cit13",
+          "etape": 4
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "chmod o-rwx boites/enumeration/.cave_oubliee",
+          "id": "cit13",
+          "etape": 5
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "citadelle inspecteur enumeration",
+          "id": "cit13",
+          "etape": 6
+        }
+      ],
+      "admis": [
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "ls -la boites/enumeration",
+          "id": "cit13",
+          "etape": 2
+        }
+      ],
+      "anterieuresManquantes": [
+        "cit12"
+      ]
+    },
+    {
+      "id": "cit14",
+      "chapitre": "citadelle",
+      "titre": "Boîte : les droits mal réglés",
+      "titres": {
+        "fr": {
+          "cle": "hist.cit14.titre",
+          "texte": "Boîte : les droits mal réglés"
+        },
+        "en": {
+          "cle": "hist.cit14.titre",
+          "texte": "Box: the badly set permissions"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "find boites/droits -perm -o+w",
+          "id": "cit14",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "grep -r \"TG{\" boites/droits",
+          "id": "cit14",
+          "etape": 3
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "citadelle drapeau ?",
+          "id": "cit14",
+          "etape": 4
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "chmod o-rwx boites/droits/*",
+          "id": "cit14",
+          "etape": 5
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "citadelle inspecteur droits",
+          "id": "cit14",
+          "etape": 6
+        }
+      ],
+      "admis": [
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "ls -l boites/droits",
+          "lieu": "citadelle",
+          "id": "cit14",
+          "etape": 1
+        }
+      ],
+      "anterieuresManquantes": [
+        "cit12",
+        "cit13"
+      ]
+    },
+    {
+      "id": "cit15",
+      "chapitre": "citadelle",
+      "titre": "Boîte : les secrets oubliés",
+      "titres": {
+        "fr": {
+          "cle": "hist.cit15.titre",
+          "texte": "Boîte : les secrets oubliés"
+        },
+        "en": {
+          "cle": "hist.cit15.titre",
+          "texte": "Box: the forgotten secrets"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "grep -r mot_de_passe boites/secrets",
+          "id": "cit15",
+          "etape": 2
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "citadelle drapeau ?",
+          "id": "cit15",
+          "etape": 3
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "rm boites/secrets/.historique_fictif",
+          "id": "cit15",
+          "etape": 4
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "citadelle rotation secrets",
+          "id": "cit15",
+          "etape": 5
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "citadelle inspecteur secrets",
+          "id": "cit15",
+          "etape": 6
+        }
+      ],
+      "admis": [
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "ls -la boites/secrets",
+          "lieu": "citadelle",
+          "id": "cit15",
+          "etape": 1
+        }
+      ],
+      "anterieuresManquantes": [
+        "cit12",
+        "cit13",
+        "cit14"
+      ]
+    },
+    {
+      "id": "cit16",
+      "chapitre": "citadelle",
+      "titre": "La grande vague",
+      "titres": {
+        "fr": {
+          "cle": "hist.cit16.titre",
+          "texte": "La grande vague"
+        },
+        "en": {
+          "cle": "hist.cit16.titre",
+          "texte": "The great wave"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "citadelle vague",
+          "id": "cit16",
+          "etape": 2
+        }
+      ],
+      "admis": [
+        {
+          "verificationFichier": false,
+          "classe": "locale",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "ss -tln",
+          "id": "cit16",
+          "etape": 1
+        },
+        {
+          "verificationFichier": true,
+          "classe": "locale",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "citadelle tableau",
+          "id": "cit16",
+          "etape": 3
+        }
+      ],
+      "anterieuresManquantes": [
+        "cit12",
+        "cit13",
+        "cit14",
+        "cit15"
+      ]
+    },
+    {
+      "id": "cr2",
+      "chapitre": "crypte",
+      "titre": "Les codes anciens",
+      "titres": {
+        "fr": {
+          "cle": "hist.cr2.titre",
+          "texte": "Les codes anciens"
+        },
+        "en": {
+          "cle": "hist.cr2.titre",
+          "texte": "The ancient codes"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "echo bonjour | tr 'a-z' 'd-za-c'",
+          "lieu": "crypte",
+          "id": "cr2",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "tr 'd-za-c' 'a-z' < grimoire/cesar.txt",
+          "id": "cr2",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "tr 'a-z' 'n-za-m' < grimoire/rot13.txt",
+          "id": "cr2",
+          "etape": 3
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "grep -o '[a-z]' grimoire/mystere.txt | sort | uniq -c | sort -rn | head -3",
+          "id": "cr2",
+          "etape": 4
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "crypte roue ?",
+          "id": "cr2",
+          "etape": 5
+        }
+      ],
+      "admis": [],
+      "anterieuresManquantes": []
+    },
+    {
+      "id": "cr3",
+      "chapitre": "crypte",
+      "titre": "Les empreintes",
+      "titres": {
+        "fr": {
+          "cle": "hist.cr3.titre",
+          "texte": "Les empreintes"
+        },
+        "en": {
+          "cle": "hist.cr3.titre",
+          "texte": "Fingerprints"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "echo -n a | sha256sum",
+          "lieu": "crypte",
+          "id": "cr3",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "echo -n b | sha256sum",
+          "id": "cr3",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "crypte avalanche chat chas",
+          "id": "cr3",
+          "etape": 3
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": true,
+          "commande": "sha256sum -c sceaux.sha256",
+          "id": "cr3",
+          "etape": 4
+        }
+      ],
+      "admis": [],
+      "anterieuresManquantes": [
+        "cr2"
+      ]
+    },
+    {
+      "id": "cr4",
+      "chapitre": "crypte",
+      "titre": "Les mots de passe",
+      "titres": {
+        "fr": {
+          "cle": "hist.cr4.titre",
+          "texte": "Les mots de passe"
+        },
+        "en": {
+          "cle": "hist.cr4.titre",
+          "texte": "Passwords"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sh dictionnaire.sh",
+          "id": "cr4",
+          "etape": 3
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "openssl passwd -6 licorne",
+          "id": "cr4",
+          "etape": 4
+        }
+      ],
+      "admis": [
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "cat base_fictive.txt",
+          "lieu": "crypte",
+          "id": "cr4",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "cat dictionnaire.sh",
+          "id": "cr4",
+          "etape": 2
+        }
+      ],
+      "anterieuresManquantes": [
+        "cr2",
+        "cr3"
+      ]
+    },
+    {
+      "id": "cr5",
+      "chapitre": "crypte",
+      "titre": "Le coffre à une clé",
+      "titres": {
+        "fr": {
+          "cle": "hist.cr5.titre",
+          "texte": "Le coffre à une clé"
+        },
+        "en": {
+          "cle": "hist.cr5.titre",
+          "texte": "The one-key chest"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "openssl enc -aes-256-cbc -pbkdf2 -in parchemin.txt -out parchemin.enc -pass pass:sphinx-de-givre-exemple",
+          "id": "cr5",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "head -c 8 parchemin.enc",
+          "id": "cr5",
+          "etape": 3
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "crypte donne parchemin.enc",
+          "id": "cr5",
+          "etape": 4
+        }
+      ],
+      "admis": [
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "cat parchemin.txt",
+          "lieu": "crypte",
+          "id": "cr5",
+          "etape": 1
+        }
+      ],
+      "anterieuresManquantes": [
+        "cr2",
+        "cr3",
+        "cr4"
+      ]
+    },
+    {
+      "id": "cr6",
+      "chapitre": "crypte",
+      "titre": "Le cadenas ouvert",
+      "titres": {
+        "fr": {
+          "cle": "hist.cr6.titre",
+          "texte": "Le cadenas ouvert"
+        },
+        "en": {
+          "cle": "hist.cr6.titre",
+          "texte": "The open padlock"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "crypte peintures",
+          "lieu": "crypte",
+          "id": "cr6",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "echo $((5*5*5*5*5*5 % 23))",
+          "id": "cr6",
+          "etape": 2
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "gpg --homedir .trousseau --batch --passphrase \"\" --quick-gen-key explorateur@crypte.example",
+          "id": "cr6",
+          "etape": 3
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "gpg --homedir .trousseau -e -r creature@crypte.example -o secret.gpg secret.txt",
+          "id": "cr6",
+          "etape": 4
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "crypte donne secret.gpg",
+          "id": "cr6",
+          "etape": 5
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "gpg --homedir .trousseau --clearsign message.txt",
+          "id": "cr6",
+          "etape": 6
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "gpg --homedir .trousseau --verify message.txt.asc",
+          "id": "cr6",
+          "etape": 7
+        }
+      ],
+      "admis": [],
+      "anterieuresManquantes": [
+        "cr2",
+        "cr3",
+        "cr4",
+        "cr5"
+      ]
+    },
+    {
+      "id": "cr7",
+      "chapitre": "crypte",
+      "titre": "Le hasard",
+      "titres": {
+        "fr": {
+          "cle": "hist.cr7.titre",
+          "texte": "Le hasard"
+        },
+        "en": {
+          "cle": "hist.cr7.titre",
+          "texte": "Randomness"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "head -c 16 /dev/urandom | xxd",
+          "lieu": "crypte",
+          "id": "cr7",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "openssl rand -hex 16",
+          "id": "cr7",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "crypte de",
+          "id": "cr7",
+          "etape": 3
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "crypte de ?",
+          "id": "cr7",
+          "etape": 4
+        }
+      ],
+      "admis": [],
+      "anterieuresManquantes": [
+        "cr2",
+        "cr3",
+        "cr4",
+        "cr5",
+        "cr6"
+      ]
+    },
+    {
+      "id": "cr8",
+      "chapitre": "crypte",
+      "titre": "Demain",
+      "titres": {
+        "fr": {
+          "cle": "hist.cr8.titre",
+          "texte": "Demain"
+        },
+        "en": {
+          "cle": "hist.cr8.titre",
+          "texte": "Tomorrow"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "crypte quiz",
+          "lieu": "crypte",
+          "id": "cr8",
+          "etape": 1
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "crypte quiz ? ? ? ? ? ?",
+          "id": "cr8",
+          "etape": 2
+        }
+      ],
+      "admis": [],
+      "anterieuresManquantes": [
+        "cr2",
+        "cr3",
+        "cr4",
+        "cr5",
+        "cr6",
+        "cr7"
+      ]
+    },
+    {
+      "id": "cr9",
+      "chapitre": "crypte",
+      "titre": "Le grand registre",
+      "titres": {
+        "fr": {
+          "cle": "hist.cr9.titre",
+          "texte": "Le grand registre"
+        },
+        "en": {
+          "cle": "hist.cr9.titre",
+          "texte": "The great ledger"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "echo \"Lune donne 2 plumes a Pixel\" >> registre.txt",
+          "id": "cr9",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "crypte registre",
+          "id": "cr9",
+          "etape": 3
+        }
+      ],
+      "admis": [
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "cat registre.txt",
+          "lieu": "crypte",
+          "id": "cr9",
+          "etape": 1
+        }
+      ],
+      "anterieuresManquantes": [
+        "cr2",
+        "cr3",
+        "cr4",
+        "cr5",
+        "cr6",
+        "cr7",
+        "cr8"
+      ]
+    },
+    {
+      "id": "cr10",
+      "chapitre": "crypte",
+      "titre": "La chaîne d'empreintes",
+      "titres": {
+        "fr": {
+          "cle": "hist.cr10.titre",
+          "texte": "La chaîne d'empreintes"
+        },
+        "en": {
+          "cle": "hist.cr10.titre",
+          "texte": "The chain of fingerprints"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sha256sum chaine/bloc_0.txt",
+          "id": "cr10",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sh verifie_chaine.sh",
+          "id": "cr10",
+          "etape": 3
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "echo triche >> chaine/bloc_1.txt",
+          "id": "cr10",
+          "etape": 4
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": true,
+          "commande": "sh verifie_chaine.sh",
+          "id": "cr10",
+          "etape": 5
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "cp archives/bloc_1.txt chaine/",
+          "id": "cr10",
+          "etape": 6
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "crypte chaine",
+          "id": "cr10",
+          "etape": 7
+        }
+      ],
+      "admis": [
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "cat chaine/bloc_1.txt",
+          "lieu": "crypte",
+          "id": "cr10",
+          "etape": 1
+        }
+      ],
+      "anterieuresManquantes": [
+        "cr2",
+        "cr3",
+        "cr4",
+        "cr5",
+        "cr6",
+        "cr7",
+        "cr8",
+        "cr9"
+      ]
+    },
+    {
+      "id": "cr11",
+      "chapitre": "crypte",
+      "titre": "Les copies des 9 biomes",
+      "titres": {
+        "fr": {
+          "cle": "hist.cr11.titre",
+          "texte": "Les copies des 9 biomes"
+        },
+        "en": {
+          "cle": "hist.cr11.titre",
+          "texte": "The copies of the 9 biomes"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sha256sum copies/*/registre.txt",
+          "lieu": "crypte",
+          "id": "cr11",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sha256sum copies/*/registre.txt | cut -c1-64 | sort | uniq -c",
+          "id": "cr11",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": true,
+          "commande": "diff copies/feu/registre.txt copies/?/registre.txt",
+          "id": "cr11",
+          "etape": 3
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "crypte consensus ?",
+          "id": "cr11",
+          "etape": 4
+        }
+      ],
+      "admis": [],
+      "anterieuresManquantes": [
+        "cr2",
+        "cr3",
+        "cr4",
+        "cr5",
+        "cr6",
+        "cr7",
+        "cr8",
+        "cr9",
+        "cr10"
+      ]
+    },
+    {
+      "id": "cr12",
+      "chapitre": "crypte",
+      "titre": "La preuve de travail",
+      "titres": {
+        "fr": {
+          "cle": "hist.cr12.titre",
+          "texte": "La preuve de travail"
+        },
+        "en": {
+          "cle": "hist.cr12.titre",
+          "texte": "Proof of work"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sh mineur.sh 2",
+          "id": "cr12",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "crypte mine 3",
+          "id": "cr12",
+          "etape": 3
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "crypte mine",
+          "id": "cr12",
+          "etape": 4
+        }
+      ],
+      "admis": [
+        {
+          "verificationFichier": false,
+          "classe": "exercice",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "cat mineur.sh",
+          "lieu": "crypte",
+          "id": "cr12",
+          "etape": 1
+        }
+      ],
+      "anterieuresManquantes": [
+        "cr2",
+        "cr3",
+        "cr4",
+        "cr5",
+        "cr6",
+        "cr7",
+        "cr8",
+        "cr9",
+        "cr10",
+        "cr11"
+      ]
+    },
+    {
+      "id": "cr13",
+      "chapitre": "crypte",
+      "titre": "Les échanges signés",
+      "titres": {
+        "fr": {
+          "cle": "hist.cr13.titre",
+          "texte": "Les échanges signés"
+        },
+        "en": {
+          "cle": "hist.cr13.titre",
+          "texte": "Signed exchanges"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "echo \"Pixel donne 2 glands a Lune\" > echange.txt",
+          "lieu": "crypte",
+          "id": "cr13",
+          "etape": 1
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "gpg --homedir .trousseau --clearsign echange.txt",
+          "id": "cr13",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": true,
+          "commande": "gpg --homedir .trousseau --verify echanges/faux.txt.asc",
+          "id": "cr13",
+          "etape": 3
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "crypte signe echange.txt.asc",
+          "id": "cr13",
+          "etape": 4
+        }
+      ],
+      "admis": [],
+      "anterieuresManquantes": [
+        "cr2",
+        "cr3",
+        "cr4",
+        "cr5",
+        "cr6",
+        "cr7",
+        "cr8",
+        "cr9",
+        "cr10",
+        "cr11",
+        "cr12"
+      ]
+    },
+    {
+      "id": "cr14",
+      "chapitre": "crypte",
+      "titre": "La vitrine des inventions",
+      "titres": {
+        "fr": {
+          "cle": "hist.cr14.titre",
+          "texte": "La vitrine des inventions"
+        },
+        "en": {
+          "cle": "hist.cr14.titre",
+          "texte": "The showcase of inventions"
+        }
+      },
+      "refus": [
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "crypte vitrine",
+          "lieu": "crypte",
+          "id": "cr14",
+          "etape": 1
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "grep -h donnees chaine/bloc_*.txt",
+          "id": "cr14",
+          "etape": 2
+        },
+        {
+          "verificationFichier": false,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "sh verifie_chaine.sh carnet_de_bord",
+          "id": "cr14",
+          "etape": 3
+        },
+        {
+          "verificationFichier": true,
+          "classe": "refusée",
+          "expert": false,
+          "reseauFacultatif": false,
+          "echecAttendu": false,
+          "commande": "crypte recensement",
+          "id": "cr14",
+          "etape": 4
+        }
+      ],
+      "admis": [],
+      "anterieuresManquantes": [
+        "cr2",
+        "cr3",
+        "cr4",
+        "cr5",
+        "cr6",
+        "cr7",
+        "cr8",
+        "cr9",
+        "cr10",
+        "cr11",
+        "cr12",
+        "cr13"
+      ]
+    }
+  ],
+  "sha256": {
+    "avant": "9c7f03266fca6a17a2a2606457ae00fad21d92e899010dfeb381a75500ae06d6",
+    "apres": "44218df1eb03281b54e7d1809a52153e73283350eca009d701086066a3842c56",
+    "couverture": "8e748c4fe92f1094cbd2c167e7c8ecd9de9db059d8dbe6fe37ec75d1f68f8dde",
+    "parcours": "797e1b9f34d377041e8d074275e497a966d9fe097f2de5138a56dc207c16ceb9",
+    "bilanP13": "c7ccab09d798407b2c7a4190081631766c2171bd7a57dabd9516f311902902c5",
+    "bilanP14": "3c691d60f3f0f67f79c77e2f2ad3a32d8cc0d9bd6a28b48cc64fe2666487c057",
+    "bilanP15": "5d781696188693473dfb5ca48d1a7d39f788499e85bc8ae31389c917f7d59fff",
+    "bilanP16": "87f4ab1aba12cda5bc97355300bd9915f58676bd3ddffbba5572c525c51664d1",
+    "bilanP17": "b57cacd26c722b8b93faee901f1e91c5e07f91d1111a34df3afdabcd0da49156",
+    "bilanP18": "cd48026ed7021b84c330464915f2878b45a9b6a882b1bd56c6ff7266c8a42f39",
+    "bilanP19": "f15b379604a00dfad15de345c888c1bdbbbcdd2359adf1310fbb1d88085c3e5f",
+    "bilanP110": "cc420cabf48ba06b3ee1c04f077592c61f1cc58b3663798e1ad49a5a8381106c",
+    "bilanP111": "79bba8ddeb689d2ed57bb2603e45947642494156a7b284fc9061a6b62423b7c9",
+    "bilanP112": "2482bf8740704ba9006d62f4cac2e2f478663ec1192b6b120814c69f2b0e2151",
+    "bilanP113": "9649b0864dfd7837c90709d255eaadf283b58fcae6969805064ff34d88649baf",
+    "bilanP114": "3071d7b862e14bdbf22b1d4f20e196e675f65446398eacbc313560c5ca9b0512",
+    "bilanP115": "b4f5afc5b32f47adb95787bd720b5f8708d22157e9637a7167b24499289d42c0",
+    "bilanP116": "b98ccc091883bcc3a172842595e5b1ea75da34eb86cc193356be9e19593c9371",
+    "bilanP117": "9d9836d4cb2ff2f6b13b032ceddc7ebdbe57c0ecafd2ca2dfaf587bd9896cbb3",
+    "bilanP118": "13bc9f66619ffe87bb44a3023f9d11e51d4933a9143558f59047db1beaab5ed3",
+    "bilanP119": "4349c3420ab81d2e2ea6489c149ae588b7f7e756f072058b1357c2d02af2d30b",
+    "bilanP120": "b13e17d3ed5a99478c830028d8a7cf0d4007663e2b0e24a947ced792da4f598c",
+    "bilanP121": "48f13af80fee276f51f53ed5b1531dcb0b59e567ed9f04e0fb9f92e11b1ddf9c"
+  }
+}

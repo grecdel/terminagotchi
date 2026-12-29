@@ -1,0 +1,1274 @@
+Profil de test fr
+OK modèle fr machines0.1 free -h
+OK modèle fr machines0.2 du -sh *
+OK modèle fr machines0.3 rm vieux_carton.bin
+OK modèle fr systeme1.0 df -h
+OK modèle fr systeme1.1 du -sh ~/terrain_terminagotchi
+OK modèle fr systeme1.2 uptime
+OK modèle fr systeme2.0 uname -a
+OK modèle fr systeme2.1 getprop ro.product.model
+OK modèle fr dortoir0.1 ps
+OK modèle fr dortoir1.0 ps -A | wc -l
+OK modèle fr dortoir1.1 date
+OK modèle fr sm1.0 nproc
+OK modèle fr sm1.1 machines coeurs ?
+OK modèle fr sm1.2 free -h
+OK modèle fr sm1.3 machines memoire ?
+OK modèle fr sm1.4 df -h
+OK modèle fr sm1.5 machines ouvre
+OK modèle fr sm2.0 head -5 /proc/cpuinfo
+OK modèle fr sm2.1 grep -c ^processor /proc/cpuinfo
+OK modèle fr sm2.2 getprop ro.product.model
+OK modèle fr sm2.3 machines monte 1 ? ? ? ? ? ?
+OK modèle fr sm3.0 printf '%x\n' 65
+OK modèle fr sm3.1 echo -n A | xxd -b
+OK modèle fr sm3.2 machines interrupteurs ?
+OK modèle fr sm3.3 machines allume ?
+OK modèle fr sm3.4 wc -c photo.bin
+OK modèle fr sm3.5 machines unites
+OK modèle fr sm4.0 uname -r
+OK modèle fr sm4.1 uptime
+OK modèle fr sm4.2 machines reveil
+OK modèle fr sm4.3 machines reveil ? ? ? ? ?
+OK modèle fr sm5.0 uname -srm
+OK modèle fr sm5.1 getprop ro.build.version.release
+OK modèle fr sm5.2 ps
+OK modèle fr sm5.3 which ls
+OK modèle fr sm5.4 machines orchestre
+OK modèle fr sm5.5 machines orchestre ? ? ? ? ?
+OK modèle fr sm5.6 machines licences
+OK modèle fr sm6.0 machines boite
+OK modèle fr sm6.1 machines range
+OK modèle fr sm6.2 machines range ? ? ? ?
+OK modèle fr ct1.0 ps
+OK modèle fr ct1.1 echo $$
+OK modèle fr ct1.2 ls /proc/$$
+OK modèle fr ct1.3 head -3 /proc/$$/status
+OK modèle fr ct1.4 controle habitants
+OK modèle fr ct1.5 sleep 5
+OK modèle fr ct1.6 top -n 1 | head -5
+OK modèle fr ct2.0 free -h
+OK modèle fr ct2.1 df -h .
+OK modèle fr ct2.2 du -sh entrepot/*
+OK modèle fr ct2.3 controle entrepot ?
+OK modèle fr ct2.4 uptime
+OK modèle fr ct2.5 nproc
+OK modèle fr ct2.6 controle jauges
+OK modèle fr ct3.0 echo $HOME
+OK modèle fr ct3.1 echo $PATH | tr ':' '\n'
+OK modèle fr ct3.2 controle path ?
+OK modèle fr ct3.3 which ls
+OK modèle fr ct3.4 export COULEUR=bleu; sh -c 'echo $COULEUR'
+OK modèle fr ct3.6 . ./sac_a_dos.sh; echo $POSTE
+OK modèle fr ct4.0 controle journal
+OK modèle fr ct4.1 tail -n 5 carnet_de_bord.log
+OK modèle fr ct4.2 grep -c ALERTE carnet_de_bord.log
+OK modèle fr ct4.3 controle alertes ?
+OK modèle fr ct4.4 logcat -d -t 5
+OK P1.3 fr : 56 modèles distincts, 423 refus, annulation, reprise et récompenses uniques
+OK P14 fr coeur0.1 rev message_brouille.txt
+OK P14 fr coeur1.0 find ~/terrain_terminagotchi -name "fragment*"
+OK P14 fr coeur1.1 cat coeur/.porte_secrete/fragment_1.txt grenier/fragment_2.txt tour/fragment_3.txt > coeur/coeur_repare.txt
+OK P14 fr coeur1.2 chmod 444 coeur/coeur_repare.txt
+OK P14 fr coeur2.1 grep -rl ABYSSOR ~/terrain_terminagotchi | wc -l
+OK P14 fr coeur2.2 echo ? > coeur/reponse.txt
+OK P14 fr cit1.1 chmod 600 coffre.txt
+OK P14 fr cit1.2 chmod u+x ronde.sh
+OK P14 fr cit2.1 grep veilleurs groupes.txt
+OK P14 fr cit2.2 citadelle chown sentinelle:veilleurs tour_de_guet.txt
+OK P14 fr cit3.0 umask
+OK P14 fr cit3.1 (umask 077; touch carnet_secret.txt)
+OK P14 fr cit3.2 citadelle masque 077
+OK P14 fr cit4.0 tail -n 5 journaux/acces.log
+OK P14 fr cit4.1 grep -c ECHEC journaux/acces.log
+OK P14 fr cit4.2 grep ECHEC journaux/acces.log | cut -d " " -f 4 | sort | uniq -c | sort -n
+OK P14 fr cit4.3 echo ? > intrus.txt
+OK P14 fr cit5.0 find . -name "*.glitch"
+OK P14 fr cit5.1 find . -newer repere.txt
+OK P14 fr cit5.2 find . -name "*.glitch" -delete
+OK P14 fr dn1.0 collection --csv > collection.csv
+OK P14 fr dn1.1 head -3 collection.csv
+OK P14 fr dn1.2 wc -l collection.csv
+OK P14 fr dn1.3 donnees combien ?
+OK P14 fr dn1.4 donnees trier
+OK P14 fr dn1.5 sort especes.txt | uniq -c | sort -rn | head -3
+OK P14 fr dn1.6 sort -nr forces.txt | head -3 > top3.txt
+OK P14 fr dn2.0 donnees colonnes
+OK P14 fr dn2.1 head -1 collection.csv | tr ',' '\n'
+OK P14 fr dn2.2 cut -d, -f2 collection.csv | tail -n +2 | sort | uniq -c
+OK P14 fr dn2.3 cut -d, -f10 collection.csv | grep -c 1
+OK P14 fr dn2.4 donnees shiny ?
+OK P14 fr dn2.5 cut -d, -f1 collection.csv > noms.txt && cut -d, -f2 collection.csv > types.txt
+OK P14 fr dn2.6 paste -d: noms.txt types.txt | head -5
+OK P1.4 fr : 222 refus, 3 annulations, reprise, récompense unique et témoins intacts
+OK P15 fr scripts0.0 echo 'echo "Miam !"' > miam.sh
+OK P15 fr scripts0.2 sh miam.sh
+OK P15 fr scripts1.0 echo 'miam() { echo "Miam !"; }' >> ~/.tgrc
+OK P15 fr scripts1.1 miam
+OK P15 fr scripts2.0 for i in 1 2 3; do echo "Miam $i"; done
+OK P15 fr scripts2.1 if [ -f miam.sh ]; then echo oui; else echo non; fi
+OK P15 fr createur0.0 apercu
+OK P15 fr createur1.0 edite carte.txt
+OK P15 fr createur1.1 apercu
+OK P15 fr createur2.0 edite reglages.txt
+OK P15 fr createur2.1 apercu
+OK P1.5 fr : 87 refus, 4 annulations, 4 retours, 16 reprises, édition et récompense unique
+OK P16 fr dn3.0 donnees copiste
+OK P16 fr dn3.2 sed 's/?/?/' carnet_du_soigneur.txt
+OK P16 fr dn3.3 sed 's/?/?/g' carnet_du_soigneur.txt > carnet_corrige.txt
+OK P16 fr dn3.4 diff carnet_du_soigneur.txt carnet_corrige.txt
+OK P16 fr dn3.5 sed -n '2,4p' carnet_corrige.txt
+OK P16 fr dn3.6 sed -i 's/?/?/g' carnet_du_soigneur.txt
+OK P16 fr dn4.0 donnees calcul
+OK P16 fr dn4.1 awk -F, 'NR<=5 {print $1, $4}' collection.csv
+OK P16 fr dn4.2 awk -F, 'NR>1 {s+=$4} END {print s}' collection.csv
+OK P16 fr dn4.3 awk -F, 'NR>1 {s+=$4; n++} END {print s/n}' collection.csv
+OK P16 fr dn4.4 donnees moyenne ?
+OK P16 fr dn4.5 cut -d, -f4 collection.csv | tail -n +2 | sort -n > attaques.txt
+OK P16 fr dn4.6 donnees mediane ?
+OK P16 fr dn4.7 sed -n '1p;$p' attaques.txt
+OK P16 fr dn4.8 donnees etendue ?
+OK P16 fr dn5.0 donnees chaine
+OK P16 fr dn5.1 grep -E 'eau|glace' collection.csv
+OK P16 fr dn5.2 cut -d, -f1 collection.csv | tail -n +2 | sort -u | xargs echo
+OK P16 fr dn5.3 mkdir -p enclos && cut -d, -f1 collection.csv | tail -n +2 | sort -u | sed 's|.*|enclos/&.txt|' | xargs touch
+OK P16 fr dn5.4 sort -t, -k4 -nr collection.csv | head -3 | tee rapport.txt
+OK P16 fr dn5.5 awk -F, 'NR>1 {s+=$4; n++} END {print "moyenne", s/n}' collection.csv >> rapport.txt
+OK P16 fr dn5.6 donnees bilan
+OK P16 fr dn6.0 donnees base
+OK P16 fr dn6.1 sqlite3 collection.db .tables
+OK P16 fr dn6.2 sqlite3 collection.db ".schema creatures"
+OK P16 fr dn6.3 sqlite3 collection.db "SELECT nom, attaque FROM creatures ORDER BY attaque DESC LIMIT 3;"
+OK P16 fr dn6.4 sqlite3 collection.db "SELECT nom, variante FROM creatures WHERE type = 'eau';"
+OK P16 fr dn6.5 sqlite3 collection.db "SELECT type, COUNT(*) FROM creatures GROUP BY type ORDER BY COUNT(*) DESC, type;"
+OK P16 fr dn6.6 donnees sql ?
+OK P16 fr dn6.7 sqlite3 collection.db "SELECT c.nom, e.habitat FROM creatures c JOIN especes e ON c.nom = e.nom LIMIT 5;"
+OK P16 fr dn6.8 sqlite3 collection.db "SELECT AVG(attaque) FROM creatures;"
+OK P1.6 fr : 204 refus, 6 annulations, 2 retours, 32 reprises, récompense unique
+OK P17 fr cit6.1 grep rm cadeau.sh
+OK P17 fr cit6.2 chmod -x cadeau.sh
+OK P17 fr cit7.0 citadelle ps
+OK P17 fr cit7.1 kill ?
+OK P17 fr cit7.2 citadelle tableau
+OK P17 fr cit8.0 sha256sum tresor/carte.txt
+OK P17 fr cit8.1 sha256sum -c empreintes_tresor.sha256
+OK P17 fr cit8.2 echo ? > altere.txt
+OK P17 fr cit9.0 tar cf coffre_de_secours.tar parchemins
+OK P17 fr cit9.1 tar xf coffre_de_secours.tar
+OK P17 fr cit9.2 rm -f parchemins/*.verrou
+OK P17 fr cit9.3 sha256sum -c parchemins.sha256
+OK P17 fr fo1.0 forge recette
+OK P17 fr fo1.1 echo '#!/bin/sh' > cabane.sh
+OK P17 fr fo1.2 echo 'mkdir -p cabane' >> cabane.sh
+OK P17 fr fo1.3 echo 'touch cabane/porte.txt cabane/toit.txt' >> cabane.sh
+OK P17 fr fo1.5 sh cabane.sh
+OK P17 fr fo2.0 forge boites
+OK P17 fr fo2.1 nom=Pixel; echo "Bonjour $nom"
+OK P17 fr fo2.2 echo 'echo "Bonjour $1 !"' > salut.sh
+OK P17 fr fo2.3 sh salut.sh Léa
+OK P17 fr fo2.4 echo 'echo "Tu as donné $# prénoms."' >> salut.sh
+OK P17 fr fo2.5 sh salut.sh Léa Tom Sam
+OK P17 fr fo2.6 echo 'read prenom' > question.sh && echo 'echo "Salut $prenom !"' >> question.sh
+OK P17 fr fo2.7 echo Léa | sh question.sh
+OK P17 fr fo3.0 forge aiguillage
+OK P17 fr fo3.1 ls fantome; echo $?
+OK P17 fr fo3.2 forge code ?
+OK P17 fr fo3.3 if [ -f cabane/porte.txt ]; then echo "La porte est là !"; fi
+OK P17 fr fo3.4 for i in 1 2 3; do echo "Tour $i"; done
+OK P17 fr fo3.5 for i in $(seq 1 10); do mkdir -p village/cabane_$i; done
+OK P17 fr fo3.6 ls village | wc -l
+OK P17 fr fo3.7 n=3; while [ $n -gt 0 ]; do echo $n; n=$((n - 1)); done
+OK P17 fr fo3.8 forge tours ?
+OK P1.7 fr : 228 refus, 9 annulations, 3 retours, 39 reprises, récompenses uniques
+OK refus fo4 fr doom
+OK P18 fr fo4.0 forge serpent
+OK P18 fr fo4.2 forge erreur ?
+OK P18 fr fo4.3 forge apercu
+OK P18 fr fo5.0 forge jeu
+OK P18 fr fo5.2 seq 1 10 | sh mon_jeu/devinette.sh
+OK P18 fr fo5.3 echo 'for s in 1 2 3; do mkdir -p mon_jeu/donjon/salle_$s; done' > donjon.sh
+OK P18 fr fo5.4 sh donjon.sh
+OK P18 fr fo5.5 echo "Le trésor est ici !" > mon_jeu/donjon/salle_3/tresor.txt
+OK P18 fr fo5.6 forge carte "La grotte de Pixel"
+OK P18 fr fo5.7 find mon_jeu
+OK P18 fr fo6.0 forge site
+OK P18 fr fo6.1 echo '<h1>Bienvenue chez Pixel</h1>' > site/index.html
+OK P18 fr fo6.2 echo '<p>Ici vit ma créature. Elle adore les cabanes.</p>' >> site/index.html
+OK P18 fr fo6.3 echo 'h1 { color: orange; }' > site/style.css
+OK P18 fr fo6.4 echo '<link rel="stylesheet" href="style.css">' >> site/index.html
+OK P18 fr fo6.6 forge serveur
+OK P18 fr fo6.7 curl localhost:8642
+OK P18 fr fo6.8 forge serveur stop
+OK P18 fr fo6.9 forge publier
+OK P18 fr fo7.0 forge multimedia
+OK P18 fr fo7.2 forge exif multimedia/photo_exemple.jpg
+OK P18 fr fo7.3 forge appareil ?
+OK P18 fr fo7.4 forge nettoie multimedia/photo_exemple.jpg
+OK P18 fr fo7.5 forge bilan
+OK P1.8 fr : 162 refus, 24 annulations, 28 reprises, récompense unique
+OK P19 fr at1.2 echo 1 > robot/led
+OK P19 fr at1.3 atelier robot
+OK P19 fr at1.4 echo 0 > robot/led
+OK P19 fr at2.0 atelier grille
+OK P19 fr at2.1 echo avance > robot/moteur
+OK P19 fr at2.2 atelier pas
+OK P19 fr at2.3 atelier ou ?
+OK P19 fr at2.4 echo droite > robot/moteur
+OK P19 fr at2.5 atelier pas
+OK P19 fr at2.6 atelier cases ?
+OK P19 fr at3.0 atelier logique
+OK P19 fr at3.1 [ 5 -lt 10 ] && echo vrai || echo faux
+OK P19 fr at3.2 d=$(cat robot/capteur_distance); if [ "$d" -lt 10 ]; then echo obstacle; else echo libre; fi
+OK P19 fr at3.3 atelier verite
+OK P19 fr at3.4 atelier verite ? ? ? ?
+OK P19 fr at3.5 atelier choix
+OK P19 fr at3.6 atelier choix ? ? ?
+OK P19 fr at4.0 for i in 1 2 3; do cat robot/capteur_distance; sleep 1; done
+OK P19 fr at4.2 cp cerveau_exemple.sh cerveau.sh
+OK P19 fr at4.3 atelier essai
+OK P19 fr at4.4 for i in $(seq 10); do sh cerveau.sh; atelier pas; done
+OK P19 fr at4.5 edite cerveau.sh
+OK P19 fr at5.0 atelier defi
+OK P19 fr at5.1 for i in $(seq 20); do sh cerveau.sh; atelier pas; done
+OK P19 fr at6.0 atelier pi
+OK P19 fr at6.1 atelier gpio
+OK P19 fr at6.2 atelier autonome
+OK P19 fr at6.3 tail -5 robot/journal.txt
+OK P19 fr at7.0 atelier embarque
+OK P19 fr at7.1 atelier reflexe
+OK P19 fr at7.2 atelier reflexe ?
+OK P19 fr at7.3 atelier arduino
+OK P19 fr at7.4 atelier lampe
+OK P19 fr at7.5 atelier vibration
+OK P19 fr at7.6 atelier batterie
+OK P19 fr at7.7 atelier telephone
+OK P1.9 fr : 240 refus, 36 annulations, 43 reprises, récompense unique
+OK P110 fr on1.0 ondes onde
+OK P110 fr on1.1 ondes onde lora
+OK P110 fr on1.2 echo $((300000000 / 2400000))
+OK P110 fr on1.3 ondes longueur ?
+OK P110 fr on1.4 ondes mur
+OK P110 fr on1.5 ondes traverse ?
+OK P110 fr on2.0 ondes canaux
+OK P110 fr on2.1 ondes voisins
+OK P110 fr on3.0 ondes radios
+OK P110 fr on4.0 ondes spectre
+OK P110 fr on4.1 ondes regle
+OK P110 fr on4.2 ondes regle ? ? ? ? ? ?
+OK P110 fr on4.3 ondes libre
+OK P110 fr on4.4 ondes libre ? ? ? ? ? ?
+OK P110 fr on5.0 ondes lora
+OK P110 fr on5.1 echo $((4096 * 1000000 / 125000))
+OK P110 fr on5.2 ondes temps
+OK P110 fr on5.3 ondes vallee
+OK P110 fr on5.4 ondes vallee ?
+OK P110 fr on5.5 echo $((3600 * 1 / 100))
+OK P110 fr on5.6 ondes messages ?
+OK P110 fr on6.0 ondes passerelle
+OK P110 fr on6.1 ondes maillage
+OK P110 fr on6.2 ondes choix
+OK P110 fr on6.3 ondes choix ? ? ? ?
+OK P110 fr on7.0 mesh-route
+OK P110 fr on7.1 mesh-envoie feu "bonjour"
+OK P110 fr on7.2 mesh-coupe roche
+OK P110 fr on7.3 mesh-envoie feu "bonjour"
+OK P110 fr on7.4 mesh-route feu
+OK P110 fr on7.5 mesh-coupe -r
+OK P110 fr on8.0 ondes defi
+OK P110 fr on8.1 mesh-coupe ?
+OK P110 fr on8.2 mesh-envoie ? "SOS"
+OK P110 fr on9.0 ondes adulte
+OK P110 fr on9.1 ondes noeud
+OK P110 fr on10.0 ondes ecoute
+OK P110 fr on10.1 ondes avions
+OK P110 fr on10.3 grep -o '"temperature_C": [-0-9.]*' capteurs_exemple.json
+OK P110 fr on10.4 ondes anonyme
+OK P1.10 fr : 268 refus, 42 annulations, 46 reprises, récompense unique
+OK P111 fr ob1.0 observatoire mission
+OK P111 fr ob1.2 assistant mission_floue.txt
+OK P111 fr ob1.3 echo "?" > mission.txt
+OK P111 fr ob1.4 assistant mission.txt > rapport.txt
+OK P111 fr ob2.0 observatoire verifier
+OK P111 fr ob2.1 assistant mission_tri.txt > tri.txt
+OK P111 fr ob2.2 wc -l creatures.txt tri.txt
+OK P111 fr ob2.3 sort creatures.txt | diff - tri.txt
+OK P111 fr ob2.4 sh test.sh
+OK P111 fr ob2.5 observatoire oubli ?
+OK P111 fr ob2.6 sort creatures.txt > tri.txt && sh test.sh
+OK P111 fr ob3.0 observatoire secrets
+OK P111 fr ob3.1 grep -n CLE config_partagee.txt
+OK P111 fr ob3.2 sed -i '/CLE_API/d' config_partagee.txt
+OK P111 fr ob3.3 echo "CLE_API=exemple-pas-une-vraie-cle" > .env
+OK P111 fr ob3.4 chmod 600 .env
+OK P111 fr ob3.5 echo .env >> .gitignore
+OK P111 fr ob3.6 export CLE_API=exemple-pas-une-vraie-cle && echo ${#CLE_API}
+OK P111 fr ob4.0 observatoire agent
+OK P111 fr ob4.1 agent lance
+OK P111 fr ob4.3 diff .avant/a_nourrir.txt a_nourrir.txt
+OK P111 fr ob4.4 agent refuse ?
+OK P111 fr ob4.5 agent valide
+OK P111 fr ob4.6 agent boucle
+OK P111 fr ob4.7 agent stop
+OK P111 fr ob5.0 observatoire apprendre
+OK P111 fr ob5.1 head -5 exemples.txt
+OK P111 fr ob5.2 cut -d ' ' -f 4 exemples.txt | sort | uniq -c
+OK P111 fr ob5.3 devine-type apprends exemples.txt
+OK P111 fr ob5.5 devine-type teste nouvelle.txt
+OK P111 fr ob5.6 observatoire piege ?
+OK P111 fr ob6.0 observatoire biais
+OK P111 fr ob6.1 cut -d ' ' -f 3 volcan.txt | sort | uniq -c
+OK P111 fr ob6.2 cut -d ' ' -f 4 volcan.txt | sort | uniq -c
+OK P111 fr ob6.3 devine-type apprends volcan.txt
+OK P111 fr ob6.4 devine-type teste autres.txt
+OK P111 fr ob6.5 observatoire biais ?
+OK P111 fr ob6.6 devine-type apprends exemples.txt
+OK P111 fr ob6.7 devine-type teste autres.txt
+OK P111 fr ob7.0 observatoire mots
+OK P111 fr ob7.1 tr ' ' '\n' < histoire.txt | sort | uniq -c | sort -rn | head -5
+OK P111 fr ob7.2 tr ' ' '\n' < histoire.txt > mots.txt
+OK P111 fr ob7.3 tail -n +2 mots.txt | paste -d ' ' mots.txt - | sort | uniq -c | sort -rn | head -5
+OK P111 fr ob7.4 devine-mot suite ?
+OK P111 fr ob7.5 devine-mot phrase ?
+OK P111 fr ob7.6 observatoire perroquet ? ? ?
+OK P111 fr ob8.0 observatoire esprit
+OK P111 fr ob8.1 assistant questions
+OK P111 fr ob8.2 wc -l exemples.txt
+OK P111 fr ob8.3 echo $((17 % 5))
+OK P111 fr ob8.4 explique rm
+OK P111 fr ob8.5 assistant fausses ? ?
+OK P111 fr ob8.6 observatoire confier
+OK P111 fr ob8.7 observatoire confier ? ? ? ? ? ?
+OK P111 fr ob8.8 observatoire nuances
+OK P111 fr ob8.9 observatoire nuances ? ? ? ? ?
+OK P111 fr ob9.0 observatoire equipe
+OK P111 fr ob9.1 observatoire decoupe ? ? ?
+OK P111 fr ob9.2 observatoire consigne ?
+OK P111 fr ob9.3 agent equipe
+OK P111 fr ob9.4 agent stop
+OK P111 fr ob9.5 ls copies | wc -l
+OK P111 fr ob9.7 agent refuse ?
+OK P111 fr ob9.8 diff invites.txt liste.txt
+OK P111 fr ob9.9 sh tests.sh
+OK P111 fr ob9.10 wc -l < liste.txt > compte.txt
+OK P111 fr ob9.11 sh tests.sh
+OK P111 fr ob9.12 agent bilan
+OK P1.11 fr : 426 refus, 68 annulations, 76 reprises, 15 trajets, 5 échecs attendus, récompense unique
+OK P112 fr tp1.0 temps album
+OK P112 fr tp1.1 git init -b main album
+OK P112 fr tp1.3 git config user.name "Apprenti du Temps"
+OK P112 fr tp1.4 git config user.email "apprenti@temps.invalid"
+OK P112 fr tp1.5 echo "Jour 1" > chronique.txt
+OK P112 fr tp1.6 git status
+OK P112 fr tp1.7 git add chronique.txt
+OK P112 fr tp1.8 git commit -m "Jour 1"
+OK P112 fr tp2.0 temps grimoire
+OK P112 fr tp2.2 git log --oneline
+OK P112 fr tp2.3 echo "gribouillis" >> grimoire.txt
+OK P112 fr tp2.4 git diff
+OK P112 fr tp2.5 git restore grimoire.txt
+OK P112 fr tp2.6 git log --oneline -S secret
+OK P112 fr tp2.7 git show ?
+OK P112 fr tp2.8 temps perdu ?
+OK P112 fr tp2.9 git checkout ?~1 -- grimoire.txt
+OK P112 fr tp2.10 git commit -am "Retrouve la formule secrete"
+OK P112 fr tp3.0 temps branches
+OK P112 fr tp3.1 git switch -c reve
+OK P112 fr tp3.2 echo "Jour 2 : un reve" >> chronique.txt
+OK P112 fr tp3.3 git commit -am "Le reve"
+OK P112 fr tp3.4 git switch main
+OK P112 fr tp3.5 echo "Jour 2 : une balade" >> chronique.txt
+OK P112 fr tp3.6 git commit -am "La balade"
+OK P112 fr tp3.7 git merge reve
+OK P112 fr tp3.9 sed -i '/^[<=>]\{7\}/d' chronique.txt
+OK P112 fr tp3.10 git commit -am "Reunit les deux histoires"
+OK P112 fr tp3.11 git log --oneline --graph
+OK P112 fr tp4.0 temps partage
+OK P112 fr tp4.1 git clone . ../copie_de_mon_ami
+OK P112 fr tp4.2 temps ami
+OK P112 fr tp4.3 git log --oneline
+OK P112 fr tp4.4 git pull ../copie_de_mon_ami
+OK P112 fr tp4.5 echo "*.tmp" > .gitignore
+OK P112 fr tp4.7 git status
+OK P112 fr tp4.8 cd ../copie_de_mon_ami
+OK P112 fr tp4.9 git remote -v
+OK P112 fr tp4.10 temps bateau
+OK P112 fr tp5.0 temps empreintes
+OK P112 fr tp5.2 git hash-object mot.txt
+OK P112 fr tp5.3 printf 'blob 6\0temps\n' | sha1sum
+OK P112 fr tp5.4 echo "Temps" > mot.txt
+OK P112 fr tp5.5 git hash-object mot.txt
+OK P112 fr tp5.6 cd ../album
+OK P112 fr tp5.7 git cat-file -p HEAD
+OK P112 fr tp5.8 cd ../empreintes
+OK P112 fr tp5.9 find . -type f -newer repere.txt
+OK P112 fr tp5.10 temps bilan
+OK P1.12 fr : 306 refus, 47 annulations, 57 reprises, 3 trajets, récompense unique
+OK P113 fr gu1.0 guilde libertes
+OK P113 fr gu1.1 guilde libertes ? ? ? ?
+OK P113 fr gu1.3 guilde licence ?
+OK P113 fr gu1.4 guilde gratuit
+OK P113 fr gu1.5 guilde gratuit ? ? ? ?
+OK P113 fr gu1.6 guilde licence terminagotchi
+OK P113 fr gu2.0 guilde depot
+OK P113 fr gu2.1 guilde copie
+OK P113 fr gu2.2 ls -R code_du_jeu
+OK P113 fr gu2.3 grep -rl "faim" code_du_jeu/pc/tg
+OK P113 fr gu2.4 grep -rn "def etat_de" code_du_jeu/pc/tg
+OK P113 fr gu2.5 guilde faim ?
+OK P113 fr gu2.6 head -40 code_du_jeu/pc/tg/satiete.py
+OK P113 fr gu2.7 head code_du_jeu/LICENSE
+OK P113 fr gu3.0 guilde compiler
+OK P113 fr gu3.2 guilde gcc
+OK P113 fr gu4.0 guilde contribution
+OK P113 fr gu4.2 sed -i 's/?/?/' langues/fr.txt
+OK P113 fr gu4.3 diff .origine/fr.txt langues/fr.txt
+OK P113 fr gu4.4 guilde fusion
+OK P113 fr gu5.0 guilde piece
+OK P113 fr gu5.2 guilde trou ? ?
+OK P113 fr gu5.3 guilde volume ?
+OK P113 fr gu5.4 guilde stl
+OK P113 fr gu5.5 head -3 porte_cle.stl
+OK P113 fr gu6.0 guilde sauver
+OK P113 fr gu6.1 guilde cle
+OK P113 fr gu6.2 sha256sum image_linux_exemple.iso
+OK P113 fr gu6.3 sha256sum -c image_linux_exemple.iso.sha256
+OK P113 fr gu6.4 guilde disques
+OK P113 fr gu6.5 guilde disque ?
+OK P113 fr gu6.6 dd if=image_linux_exemple.iso of=cle_usb.img bs=64k
+OK P113 fr gu6.7 sha256sum image_linux_exemple.iso cle_usb.img
+OK P113 fr gu6.8 guilde certificat
+OK P1.13 fr : 245 refus, 38 annulations, 45 reprises, 5 trajets, récompense unique
+OK P114 fr ct5.0 controle reveils
+OK P114 fr ct5.2 controle cron "? ? ? ? ?"
+OK P114 fr ct5.3 echo "*/15 * * * * echo RONDE >> ronde.log" >> reveils.crontab
+OK P114 fr ct5.4 controle reveils
+OK P114 fr ct6.1 controle distribution ?
+OK P114 fr ct6.2 controle familles
+OK P114 fr ct6.3 controle familles ? ? ? ? ?
+OK P114 fr ct6.4 controle installer
+OK P114 fr ct6.5 controle magasin
+OK P114 fr ct6.6 controle services
+OK P114 fr ct6.7 controle useradd ?
+OK P114 fr ct6.8 tail -2 equipage.txt
+OK P114 fr ct8.0 controle colis
+OK P114 fr ct8.1 controle dependances
+OK P114 fr ct8.2 controle construire ? ? ? ?
+OK P114 fr ct8.3 controle depots
+OK P114 fr ct8.4 controle formats
+OK P114 fr ct8.5 controle conteneurs
+OK P114 fr ct8.7 controle rayons ? ? ? ? ?
+OK P114 fr ct7.0 controle alerte
+OK P114 fr ct7.1 controle ps
+OK P114 fr ct7.3 controle tableau
+OK P1.14 fr : 174 refus, 26 annulations, 28 reprises, récompense unique
+OK P115 fr sm7.0 machines adulte
+OK P115 fr sm7.1 machines conteneur
+OK P115 fr sm7.2 machines vm
+OK P115 fr sm8.1 du -sh .
+OK P115 fr sm8.2 machines ferme
+OK P115 fr sm8.3 machines energie
+OK P115 fr sm9.1 tar czf sauvegarde.tar.gz collection.txt
+OK P115 fr sm9.2 sha256sum sauvegarde.tar.gz > sauvegarde.sha256
+OK P115 fr sm9.3 cp sauvegarde.tar.gz sauvegarde.sha256 ferme/disque_2/
+OK P115 fr sm9.4 cp sauvegarde.tar.gz sauvegarde.sha256 ferme/loin/
+OK P115 fr sm9.5 machines panne
+OK P115 fr sm9.7 sha256sum -c sauvegarde.sha256
+OK P115 fr sm9.8 tar xzf sauvegarde.tar.gz -C ../..
+OK P115 fr sm10.0 machines monte
+OK P115 fr sm10.1 machines monte ? ? ? ? ? ?
+OK P115 fr sm10.2 machines demarre
+OK P115 fr sm10.3 machines drapeau ?
+OK P1.15 fr : 120 refus, 18 annulations, 20 reprises, restauration fidèle, récompense unique
+OK P116 fr som1.0 sommet fragile
+OK P116 fr som1.2 sh fragile.sh "carnet de bord.txt"
+OK P116 fr som1.3 echo $?
+OK P116 fr som1.4 sed -i '2i set -euo pipefail' fragile.sh
+OK P116 fr som1.5 sh fragile.sh "carnet de bord.txt"; echo $?
+OK P116 fr som1.6 sed -i 's/cp $carnet/cp "$carnet"/' fragile.sh
+OK P116 fr som1.7 sh fragile.sh
+OK P116 fr som1.8 sh fragile.sh "carnet de bord.txt"
+OK P116 fr som2.0 sommet bivouac
+OK P116 fr som2.1 sh sale.sh
+OK P116 fr som2.2 ls brouillon.*
+OK P116 fr som2.4 sh bivouac.sh -n 3
+OK P116 fr som2.5 ls brouillon.* | wc -l
+OK P116 fr som2.6 sh bivouac.sh -x
+OK P116 fr som2.7 rm brouillon.*
+OK P1.16 fr : 103 refus, 15 annulations, 20 reprises, coffre et sac conservés, sans piolet
+OK P117 fr som3.0 sommet journal
+OK P117 fr som3.1 head -5 journal.log
+OK P117 fr som3.2 grep -E '^[0-9]{4}-[0-9]{2}-[0-9]{2}' journal.log | wc -l
+OK P117 fr som3.3 grep -oE '[0-9]{4}-[0-9]{2}-[0-9]{2}' journal.log | sort -u | wc -l
+OK P117 fr som3.4 sommet dates ?
+OK P117 fr som3.5 grep -cE 'ALERTE|ERREUR' journal.log
+OK P117 fr som3.6 grep -E '^[0-9-]{10} \[(ALERTE|ERREUR)\]' journal.log > alertes.txt
+OK P117 fr som3.7 sommet alertes ?
+OK P117 fr som3.8 sed -E 's/^([0-9]{4})-([0-9]{2})-([0-9]{2})/\3\/\2\/\1/' alertes.txt
+OK P117 fr som4.0 sommet eboulis
+OK P117 fr som4.1 find eboulis -type f
+OK P117 fr som4.2 find eboulis -type f | xargs wc -c
+OK P117 fr som4.3 find eboulis -type f -print0 | xargs -0 wc -c | sort -nr | head -6
+OK P117 fr som4.4 sommet lourd ?
+OK P117 fr som4.5 echo "pierres : $(find eboulis -type f | wc -l)"
+OK P1.17 fr : 100 refus, 15 annulations, 15 reprises, journal intact, classement en octets, sans piolet
+OK P118 fr som5.0 sommet casse
+OK P118 fr som5.1 sh -n casse.sh
+OK P118 fr som5.2 sommet ligne ?
+OK P118 fr som5.3 sed -i '6s/$/; then/' casse.sh
+OK P118 fr som5.4 sh -n casse.sh && sh casse.sh
+OK P118 fr som5.5 sh boucle.sh
+OK P118 fr som5.6 sh -x boucle.sh
+OK P118 fr som5.7 sommet bug ?
+OK P118 fr som5.8 sed -i 's/totl=/total=/' boucle.sh && sh boucle.sh
+OK P118 fr som5.9 sommet strace
+OK P118 fr som6.0 sommet boussole
+OK P118 fr som6.1 sh boussole.sh --help
+OK P118 fr som6.2 sh boussole.sh -c ? -p ?
+OK P118 fr som6.3 sommet arrivee ?
+OK P118 fr som6.4 grep --help | grep -- '-o'
+OK P1.18 fr : 101 refus, 15 annulations, 15 reprises, deux corrections et arrivée conservées, sans piolet
+OK P119 fr som7.0 sommet ctf
+OK P119 fr som7.1 grep -oE 'fragment1=[a-z]+' ctf/registre.log
+OK P119 fr som7.2 find ctf -name '*.frag' -print0 | xargs -0 cat
+OK P119 fr som7.3 sh ctf/porte.sh --help
+OK P119 fr som7.4 sh ctf/porte.sh -k ?
+OK P119 fr som7.5 sommet drapeau ?
+OK P119 fr som7.6 sommet defi
+OK P119 fr som7.7 badges grades
+OK P119 fr som7.8 sommet records
+OK P1.19 fr : 63 refus, 9 annulations, 9 reprises, 6 actions, 3 défis locaux, piolet unique
+OK P120 fr tour0.1 ping -c 3 example.com
+OK P120 fr tour1.1 web example.com
+OK P120 fr telephone0.0 lampe on
+OK P120 fr telephone0.1 lampe off
+OK P120 fr telephone0.2 vibre 300
+OK P120 fr telephone0.3 batterie
+OK P120 fr telephone1.0 applis
+OK P120 fr telephone1.1 ouvre parametres
+OK P120 fr telephone1.2 web wikipedia.org
+OK P120 fr telephone1.3 carte tour eiffel
+OK P120 fr telephone2.0 dis bonjour
+OK P120 fr telephone2.1 partage coucou
+OK P120 fr telephone2.2 sms Pixou coucou
+OK P1.20 fr : 100 refus, 13 annulations, 16 reprises, télescope et antenne uniques
+OK P121 fr cr1.0 echo bonjour | base64
+OK P121 fr cr1.1 base64 -d messages/message_1.txt
+OK P121 fr cr1.2 xxd -r -p messages/message_2.txt
+OK P121 fr cr1.3 crypte demasque
+OK P1.21 fr : 38 refus, 4 annulations, 7 reprises, cinq cartes intactes, arrêt avant cr2
+OK P122 fr cit10.1 openssl enc -aes-256-cbc -pbkdf2 -in lettre.txt -out lettre.enc -pass pass:licorne-violette-exemple
+OK P122 fr cit10.2 openssl enc -d -aes-256-cbc -pbkdf2 -in lettre.enc -pass pass:mauvaise-cle
+OK P122 fr cit10.3 openssl enc -d -aes-256-cbc -pbkdf2 -in lettre.enc -pass pass:licorne-violette-exemple
+OK P122 fr cit11.0 diff vraie_lettre.txt lettre_du_facteur.txt
+OK P122 fr cit11.1 curl -s http://localhost:8042/courrier
+OK P122 fr cit11.2 citadelle facteur
+OK P122 fr cit11.3 citadelle facteur ? ? ?
+OK P1.22 fr : 53 refus, 7 annulations, 8 reprises, courrier fictif, arrêt avant cit12
+OK P123 fr cit12.0 wc -l mots.txt
+OK P123 fr cit12.1 shuf -n 4 mots.txt
+OK P123 fr cit12.2 citadelle force
+OK P1.23 fr : 26 refus, 3 annulations, 3 reprises, 128 mots, tirage stable, arrêt avant cit13
+OK P124 fr cit13.0 citadelle boites
+OK P124 fr cit13.2 grep -r "TG{" boites/enumeration
+OK P124 fr cit13.3 citadelle drapeau ?
+OK P124 fr cit13.4 chmod o-rwx boites/enumeration/.cave_oubliee
+OK P124 fr cit13.5 citadelle inspecteur enumeration
+OK P124 fr cit14.1 find boites/droits -perm -o+w
+OK P124 fr cit14.2 grep -r "TG{" boites/droits
+OK P124 fr cit14.3 citadelle drapeau ?
+OK P124 fr cit14.4 chmod o-rwx boites/droits/*
+OK P124 fr cit14.5 citadelle inspecteur droits
+OK P124 fr cit15.1 grep -r mot_de_passe boites/secrets
+OK P124 fr cit15.2 citadelle drapeau ?
+OK P124 fr cit15.3 rm boites/secrets/.historique_fictif
+OK P124 fr cit15.4 citadelle rotation secrets
+OK P124 fr cit15.5 citadelle inspecteur secrets
+OK P1.24 fr : 120 refus, 18 annulations, 21 reprises, trois boîtes, arrêt avant cit16
+OK P125 fr cit16.1 citadelle vague
+OK P1.25 fr : 59 refus, 8 annulations, 8 reprises, tableau vert et récompense unique
+OK P126 fr cr2.0 crypte avance
+OK P126 fr cr2.1 crypte recule
+OK P126 fr cr2.2 crypte demi
+OK P126 fr cr2.3 crypte fresque
+OK P126 fr cr2.4 crypte etoiles ?
+OK P126 fr cr3.0 crypte empreinte 1
+OK P126 fr cr3.1 crypte empreinte 2
+OK P126 fr cr3.2 crypte compare
+OK P126 fr cr3.3 crypte sceau ?
+OK P1.26 fr : 62 refus, 9 annulations, 9 reprises, cinq cartes intactes, arrêt avant cr4
+OK P127 fr cr4.0 crypte secret ?
+OK P127 fr cr4.1 crypte pression ?
+OK P127 fr cr4.2 crypte aide ?
+OK P127 fr cr4.3 crypte alerte ?
+OK P127 fr cr5.0 crypte coffre ?
+OK P127 fr cr5.1 crypte partage ?
+OK P127 fr cr5.2 crypte attente ?
+OK P127 fr cr5.3 crypte refus ?
+OK P127 fr cr6.0 crypte dessin ?
+OK P127 fr cr6.1 crypte accord ?
+OK P127 fr cr6.2 crypte public ?
+OK P127 fr cr6.3 crypte retrait ?
+OK P127 fr cr6.4 crypte copie ?
+OK P127 fr cr6.5 crypte erreur ?
+OK P127 fr cr6.6 crypte soutien ?
+OK P1.27 fr : 195 refus, 15 annulations, 15 reprises, 12 relectures, arrêt avant cr7
+OK P128 fr cr7.0 crypte sac ?
+OK P128 fr cr7.1 crypte possible ?
+OK P128 fr cr7.2 crypte suite ?
+OK P128 fr cr7.3 crypte certain ?
+OK P128 fr cr8.0 crypte promesse ?
+OK P128 fr cr8.1 crypte preuve ?
+OK P128 fr cr9.0 crypte date ?
+OK P128 fr cr9.1 crypte source ?
+OK P128 fr cr9.2 crypte compte ?
+OK P128 fr cr10.0 crypte origine ?
+OK P128 fr cr10.1 crypte citation ?
+OK P128 fr cr10.2 crypte contexte ?
+OK P128 fr cr10.3 crypte omission ?
+OK P128 fr cr10.4 crypte rumeur ?
+OK P128 fr cr10.5 crypte correction ?
+OK P128 fr cr10.6 crypte nuance ?
+OK P128 fr cr11.0 crypte temoins ?
+OK P128 fr cr11.1 crypte doublon ?
+OK P128 fr cr11.2 crypte ecart ?
+OK P128 fr cr11.3 crypte bilan ?
+OK P1.28 fr : 260 refus, 20 annulations, 20 reprises, 15 relectures, arrêt avant cr12
+OK parcours : t0, reveil1, racine, nid0, debarras, nid1, secrets, biblio0, biblio1, tuyaux0, tuyaux1, port0, port1, port2, port3, port4, port5, grenier0, t4, cave0, t3, gardien, port6, port7, port8, port9, port10, port11, machines0, systeme1, systeme2, dortoir0, dortoir1, sm0, sm1, sm2, sm3, sm4, sm5, sm6, ct0, ct1, ct2, ct3, ct4, coeur0, coeur1, coeur2, cit0, cit1, cit2, cit3, cit4, cit5, dn0, dn1, dn2, atelier0, scripts0, scripts1, scripts2, createur0, createur1, createur2, dn3, dn4, dn5, dn6, cit6, cit7, cit8, cit9, fo0, fo1, fo2, fo3, fo4, fo5, fo6, fo7, at0, at1, at2, at3, at4, at5, at6, at7, on0, on1, on2, on3, on4, on5, on6, on7, on8, on9, on10, ob0, ob1, ob2, ob3, ob4, ob5, ob6, ob7, ob8, ob9, tp0, tp1, tp2, tp3, tp4, tp5, gu0, gu1, gu2, gu3, gu4, gu5, gu6, ct5, ct6, ct8, ct7, sm7, sm8, sm9, sm10, som0, som1, som2, som3, som4, som5, som6, som7, tour0, tour1, telephone0, telephone1, telephone2, cr0, cr1, cit10, cit11, cit12, cit13, cit14, cit15, cit16, cr2, cr3, cr4, cr5, cr6, cr7, cr8, cr9, cr10, cr11
+Profil de test en
+OK modèle en machines0.1 free -h
+OK modèle en machines0.2 du -sh *
+OK modèle en machines0.3 rm vieux_carton.bin
+OK modèle en systeme1.0 df -h
+OK modèle en systeme1.1 du -sh ~/terrain_terminagotchi
+OK modèle en systeme1.2 uptime
+OK modèle en systeme2.0 uname -a
+OK modèle en systeme2.1 getprop ro.product.model
+OK modèle en dortoir0.1 ps
+OK modèle en dortoir1.0 ps -A | wc -l
+OK modèle en dortoir1.1 date
+OK modèle en sm1.0 nproc
+OK modèle en sm1.1 machines coeurs ?
+OK modèle en sm1.2 free -h
+OK modèle en sm1.3 machines memoire ?
+OK modèle en sm1.4 df -h
+OK modèle en sm1.5 machines ouvre
+OK modèle en sm2.0 head -5 /proc/cpuinfo
+OK modèle en sm2.1 grep -c ^processor /proc/cpuinfo
+OK modèle en sm2.2 getprop ro.product.model
+OK modèle en sm2.3 machines monte 1 ? ? ? ? ? ?
+OK modèle en sm3.0 printf '%x\n' 65
+OK modèle en sm3.1 echo -n A | xxd -b
+OK modèle en sm3.2 machines interrupteurs ?
+OK modèle en sm3.3 machines allume ?
+OK modèle en sm3.4 wc -c photo.bin
+OK modèle en sm3.5 machines unites
+OK modèle en sm4.0 uname -r
+OK modèle en sm4.1 uptime
+OK modèle en sm4.2 machines reveil
+OK modèle en sm4.3 machines reveil ? ? ? ? ?
+OK modèle en sm5.0 uname -srm
+OK modèle en sm5.1 getprop ro.build.version.release
+OK modèle en sm5.2 ps
+OK modèle en sm5.3 which ls
+OK modèle en sm5.4 machines orchestre
+OK modèle en sm5.5 machines orchestre ? ? ? ? ?
+OK modèle en sm5.6 machines licences
+OK modèle en sm6.0 machines boite
+OK modèle en sm6.1 machines range
+OK modèle en sm6.2 machines range ? ? ? ?
+OK modèle en ct1.0 ps
+OK modèle en ct1.1 echo $$
+OK modèle en ct1.2 ls /proc/$$
+OK modèle en ct1.3 head -3 /proc/$$/status
+OK modèle en ct1.4 controle habitants
+OK modèle en ct1.5 sleep 5
+OK modèle en ct1.6 top -n 1 | head -5
+OK modèle en ct2.0 free -h
+OK modèle en ct2.1 df -h .
+OK modèle en ct2.2 du -sh entrepot/*
+OK modèle en ct2.3 controle entrepot ?
+OK modèle en ct2.4 uptime
+OK modèle en ct2.5 nproc
+OK modèle en ct2.6 controle jauges
+OK modèle en ct3.0 echo $HOME
+OK modèle en ct3.1 echo $PATH | tr ':' '\n'
+OK modèle en ct3.2 controle path ?
+OK modèle en ct3.3 which ls
+OK modèle en ct3.4 export COULEUR=bleu; sh -c 'echo $COULEUR'
+OK modèle en ct3.6 . ./sac_a_dos.sh; echo $POSTE
+OK modèle en ct4.0 controle journal
+OK modèle en ct4.1 tail -n 5 carnet_de_bord.log
+OK modèle en ct4.2 grep -c ALERTE carnet_de_bord.log
+OK modèle en ct4.3 controle alertes ?
+OK modèle en ct4.4 logcat -d -t 5
+OK P1.3 en : 56 modèles distincts, 423 refus, annulation, reprise et récompenses uniques
+OK P14 en coeur0.1 rev message_brouille.txt
+OK P14 en coeur1.0 find ~/terrain_terminagotchi -name "fragment*"
+OK P14 en coeur1.1 cat coeur/.porte_secrete/fragment_1.txt grenier/fragment_2.txt tour/fragment_3.txt > coeur/coeur_repare.txt
+OK P14 en coeur1.2 chmod 444 coeur/coeur_repare.txt
+OK P14 en coeur2.1 grep -rl ABYSSOR ~/terrain_terminagotchi | wc -l
+OK P14 en coeur2.2 echo ? > coeur/reponse.txt
+OK P14 en cit1.1 chmod 600 coffre.txt
+OK P14 en cit1.2 chmod u+x ronde.sh
+OK P14 en cit2.1 grep veilleurs groupes.txt
+OK P14 en cit2.2 citadelle chown sentinelle:veilleurs tour_de_guet.txt
+OK P14 en cit3.0 umask
+OK P14 en cit3.1 (umask 077; touch carnet_secret.txt)
+OK P14 en cit3.2 citadelle masque 077
+OK P14 en cit4.0 tail -n 5 journaux/acces.log
+OK P14 en cit4.1 grep -c ECHEC journaux/acces.log
+OK P14 en cit4.2 grep ECHEC journaux/acces.log | cut -d " " -f 4 | sort | uniq -c | sort -n
+OK P14 en cit4.3 echo ? > intrus.txt
+OK P14 en cit5.0 find . -name "*.glitch"
+OK P14 en cit5.1 find . -newer repere.txt
+OK P14 en cit5.2 find . -name "*.glitch" -delete
+OK P14 en dn1.0 collection --csv > collection.csv
+OK P14 en dn1.1 head -3 collection.csv
+OK P14 en dn1.2 wc -l collection.csv
+OK P14 en dn1.3 donnees combien ?
+OK P14 en dn1.4 donnees trier
+OK P14 en dn1.5 sort especes.txt | uniq -c | sort -rn | head -3
+OK P14 en dn1.6 sort -nr forces.txt | head -3 > top3.txt
+OK P14 en dn2.0 donnees colonnes
+OK P14 en dn2.1 head -1 collection.csv | tr ',' '\n'
+OK P14 en dn2.2 cut -d, -f2 collection.csv | tail -n +2 | sort | uniq -c
+OK P14 en dn2.3 cut -d, -f10 collection.csv | grep -c 1
+OK P14 en dn2.4 donnees shiny ?
+OK P14 en dn2.5 cut -d, -f1 collection.csv > noms.txt && cut -d, -f2 collection.csv > types.txt
+OK P14 en dn2.6 paste -d: noms.txt types.txt | head -5
+OK P1.4 en : 222 refus, 3 annulations, reprise, récompense unique et témoins intacts
+OK P15 en scripts0.0 echo 'echo "Miam !"' > miam.sh
+OK P15 en scripts0.2 sh miam.sh
+OK P15 en scripts1.0 echo 'miam() { echo "Miam !"; }' >> ~/.tgrc
+OK P15 en scripts1.1 miam
+OK P15 en scripts2.0 for i in 1 2 3; do echo "Miam $i"; done
+OK P15 en scripts2.1 if [ -f miam.sh ]; then echo oui; else echo non; fi
+OK P15 en createur0.0 apercu
+OK P15 en createur1.0 edite carte.txt
+OK P15 en createur1.1 apercu
+OK P15 en createur2.0 edite reglages.txt
+OK P15 en createur2.1 apercu
+OK P1.5 en : 87 refus, 4 annulations, 4 retours, 16 reprises, édition et récompense unique
+OK P16 en dn3.0 donnees copiste
+OK P16 en dn3.2 sed 's/?/?/' carnet_du_soigneur.txt
+OK P16 en dn3.3 sed 's/?/?/g' carnet_du_soigneur.txt > carnet_corrige.txt
+OK P16 en dn3.4 diff carnet_du_soigneur.txt carnet_corrige.txt
+OK P16 en dn3.5 sed -n '2,4p' carnet_corrige.txt
+OK P16 en dn3.6 sed -i 's/?/?/g' carnet_du_soigneur.txt
+OK P16 en dn4.0 donnees calcul
+OK P16 en dn4.1 awk -F, 'NR<=5 {print $1, $4}' collection.csv
+OK P16 en dn4.2 awk -F, 'NR>1 {s+=$4} END {print s}' collection.csv
+OK P16 en dn4.3 awk -F, 'NR>1 {s+=$4; n++} END {print s/n}' collection.csv
+OK P16 en dn4.4 donnees moyenne ?
+OK P16 en dn4.5 cut -d, -f4 collection.csv | tail -n +2 | sort -n > attaques.txt
+OK P16 en dn4.6 donnees mediane ?
+OK P16 en dn4.7 sed -n '1p;$p' attaques.txt
+OK P16 en dn4.8 donnees etendue ?
+OK P16 en dn5.0 donnees chaine
+OK P16 en dn5.1 grep -E 'eau|glace' collection.csv
+OK P16 en dn5.2 cut -d, -f1 collection.csv | tail -n +2 | sort -u | xargs echo
+OK P16 en dn5.3 mkdir -p enclos && cut -d, -f1 collection.csv | tail -n +2 | sort -u | sed 's|.*|enclos/&.txt|' | xargs touch
+OK P16 en dn5.4 sort -t, -k4 -nr collection.csv | head -3 | tee rapport.txt
+OK P16 en dn5.5 awk -F, 'NR>1 {s+=$4; n++} END {print "moyenne", s/n}' collection.csv >> rapport.txt
+OK P16 en dn5.6 donnees bilan
+OK P16 en dn6.0 donnees base
+OK P16 en dn6.1 sqlite3 collection.db .tables
+OK P16 en dn6.2 sqlite3 collection.db ".schema creatures"
+OK P16 en dn6.3 sqlite3 collection.db "SELECT nom, attaque FROM creatures ORDER BY attaque DESC LIMIT 3;"
+OK P16 en dn6.4 sqlite3 collection.db "SELECT nom, variante FROM creatures WHERE type = 'eau';"
+OK P16 en dn6.5 sqlite3 collection.db "SELECT type, COUNT(*) FROM creatures GROUP BY type ORDER BY COUNT(*) DESC, type;"
+OK P16 en dn6.6 donnees sql ?
+OK P16 en dn6.7 sqlite3 collection.db "SELECT c.nom, e.habitat FROM creatures c JOIN especes e ON c.nom = e.nom LIMIT 5;"
+OK P16 en dn6.8 sqlite3 collection.db "SELECT AVG(attaque) FROM creatures;"
+OK P1.6 en : 204 refus, 6 annulations, 2 retours, 32 reprises, récompense unique
+OK P17 en cit6.1 grep rm cadeau.sh
+OK P17 en cit6.2 chmod -x cadeau.sh
+OK P17 en cit7.0 citadelle ps
+OK P17 en cit7.1 kill ?
+OK P17 en cit7.2 citadelle tableau
+OK P17 en cit8.0 sha256sum tresor/carte.txt
+OK P17 en cit8.1 sha256sum -c empreintes_tresor.sha256
+OK P17 en cit8.2 echo ? > altere.txt
+OK P17 en cit9.0 tar cf coffre_de_secours.tar parchemins
+OK P17 en cit9.1 tar xf coffre_de_secours.tar
+OK P17 en cit9.2 rm -f parchemins/*.verrou
+OK P17 en cit9.3 sha256sum -c parchemins.sha256
+OK P17 en fo1.0 forge recette
+OK P17 en fo1.1 echo '#!/bin/sh' > cabane.sh
+OK P17 en fo1.2 echo 'mkdir -p cabane' >> cabane.sh
+OK P17 en fo1.3 echo 'touch cabane/porte.txt cabane/toit.txt' >> cabane.sh
+OK P17 en fo1.5 sh cabane.sh
+OK P17 en fo2.0 forge boites
+OK P17 en fo2.1 nom=Pixel; echo "Bonjour $nom"
+OK P17 en fo2.2 echo 'echo "Bonjour $1 !"' > salut.sh
+OK P17 en fo2.3 sh salut.sh Léa
+OK P17 en fo2.4 echo 'echo "Tu as donné $# prénoms."' >> salut.sh
+OK P17 en fo2.5 sh salut.sh Léa Tom Sam
+OK P17 en fo2.6 echo 'read prenom' > question.sh && echo 'echo "Salut $prenom !"' >> question.sh
+OK P17 en fo2.7 echo Léa | sh question.sh
+OK P17 en fo3.0 forge aiguillage
+OK P17 en fo3.1 ls fantome; echo $?
+OK P17 en fo3.2 forge code ?
+OK P17 en fo3.3 if [ -f cabane/porte.txt ]; then echo "La porte est là !"; fi
+OK P17 en fo3.4 for i in 1 2 3; do echo "Tour $i"; done
+OK P17 en fo3.5 for i in $(seq 1 10); do mkdir -p village/cabane_$i; done
+OK P17 en fo3.6 ls village | wc -l
+OK P17 en fo3.7 n=3; while [ $n -gt 0 ]; do echo $n; n=$((n - 1)); done
+OK P17 en fo3.8 forge tours ?
+OK P1.7 en : 228 refus, 9 annulations, 3 retours, 39 reprises, récompenses uniques
+OK refus fo4 en doom
+OK P18 en fo4.0 forge serpent
+OK P18 en fo4.2 forge erreur ?
+OK P18 en fo4.3 forge apercu
+OK P18 en fo5.0 forge jeu
+OK P18 en fo5.2 seq 1 10 | sh mon_jeu/devinette.sh
+OK P18 en fo5.3 echo 'for s in 1 2 3; do mkdir -p mon_jeu/donjon/salle_$s; done' > donjon.sh
+OK P18 en fo5.4 sh donjon.sh
+OK P18 en fo5.5 echo "Le trésor est ici !" > mon_jeu/donjon/salle_3/tresor.txt
+OK P18 en fo5.6 forge carte "La grotte de Pixel"
+OK P18 en fo5.7 find mon_jeu
+OK P18 en fo6.0 forge site
+OK P18 en fo6.1 echo '<h1>Bienvenue chez Pixel</h1>' > site/index.html
+OK P18 en fo6.2 echo '<p>Ici vit ma créature. Elle adore les cabanes.</p>' >> site/index.html
+OK P18 en fo6.3 echo 'h1 { color: orange; }' > site/style.css
+OK P18 en fo6.4 echo '<link rel="stylesheet" href="style.css">' >> site/index.html
+OK P18 en fo6.6 forge serveur
+OK P18 en fo6.7 curl localhost:8642
+OK P18 en fo6.8 forge serveur stop
+OK P18 en fo6.9 forge publier
+OK P18 en fo7.0 forge multimedia
+OK P18 en fo7.2 forge exif multimedia/photo_exemple.jpg
+OK P18 en fo7.3 forge appareil ?
+OK P18 en fo7.4 forge nettoie multimedia/photo_exemple.jpg
+OK P18 en fo7.5 forge bilan
+OK P1.8 en : 162 refus, 24 annulations, 28 reprises, récompense unique
+OK P19 en at1.2 echo 1 > robot/led
+OK P19 en at1.3 atelier robot
+OK P19 en at1.4 echo 0 > robot/led
+OK P19 en at2.0 atelier grille
+OK P19 en at2.1 echo avance > robot/moteur
+OK P19 en at2.2 atelier pas
+OK P19 en at2.3 atelier ou ?
+OK P19 en at2.4 echo droite > robot/moteur
+OK P19 en at2.5 atelier pas
+OK P19 en at2.6 atelier cases ?
+OK P19 en at3.0 atelier logique
+OK P19 en at3.1 [ 5 -lt 10 ] && echo vrai || echo faux
+OK P19 en at3.2 d=$(cat robot/capteur_distance); if [ "$d" -lt 10 ]; then echo obstacle; else echo libre; fi
+OK P19 en at3.3 atelier verite
+OK P19 en at3.4 atelier verite ? ? ? ?
+OK P19 en at3.5 atelier choix
+OK P19 en at3.6 atelier choix ? ? ?
+OK P19 en at4.0 for i in 1 2 3; do cat robot/capteur_distance; sleep 1; done
+OK P19 en at4.2 cp cerveau_exemple.sh cerveau.sh
+OK P19 en at4.3 atelier essai
+OK P19 en at4.4 for i in $(seq 10); do sh cerveau.sh; atelier pas; done
+OK P19 en at4.5 edite cerveau.sh
+OK P19 en at5.0 atelier defi
+OK P19 en at5.1 for i in $(seq 20); do sh cerveau.sh; atelier pas; done
+OK P19 en at6.0 atelier pi
+OK P19 en at6.1 atelier gpio
+OK P19 en at6.2 atelier autonome
+OK P19 en at6.3 tail -5 robot/journal.txt
+OK P19 en at7.0 atelier embarque
+OK P19 en at7.1 atelier reflexe
+OK P19 en at7.2 atelier reflexe ?
+OK P19 en at7.3 atelier arduino
+OK P19 en at7.4 atelier lampe
+OK P19 en at7.5 atelier vibration
+OK P19 en at7.6 atelier batterie
+OK P19 en at7.7 atelier telephone
+OK P1.9 en : 240 refus, 36 annulations, 43 reprises, récompense unique
+OK P110 en on1.0 ondes onde
+OK P110 en on1.1 ondes onde lora
+OK P110 en on1.2 echo $((300000000 / 2400000))
+OK P110 en on1.3 ondes longueur ?
+OK P110 en on1.4 ondes mur
+OK P110 en on1.5 ondes traverse ?
+OK P110 en on2.0 ondes canaux
+OK P110 en on2.1 ondes voisins
+OK P110 en on3.0 ondes radios
+OK P110 en on4.0 ondes spectre
+OK P110 en on4.1 ondes regle
+OK P110 en on4.2 ondes regle ? ? ? ? ? ?
+OK P110 en on4.3 ondes libre
+OK P110 en on4.4 ondes libre ? ? ? ? ? ?
+OK P110 en on5.0 ondes lora
+OK P110 en on5.1 echo $((4096 * 1000000 / 125000))
+OK P110 en on5.2 ondes temps
+OK P110 en on5.3 ondes vallee
+OK P110 en on5.4 ondes vallee ?
+OK P110 en on5.5 echo $((3600 * 1 / 100))
+OK P110 en on5.6 ondes messages ?
+OK P110 en on6.0 ondes passerelle
+OK P110 en on6.1 ondes maillage
+OK P110 en on6.2 ondes choix
+OK P110 en on6.3 ondes choix ? ? ? ?
+OK P110 en on7.0 mesh-route
+OK P110 en on7.1 mesh-envoie feu "bonjour"
+OK P110 en on7.2 mesh-coupe roche
+OK P110 en on7.3 mesh-envoie feu "bonjour"
+OK P110 en on7.4 mesh-route feu
+OK P110 en on7.5 mesh-coupe -r
+OK P110 en on8.0 ondes defi
+OK P110 en on8.1 mesh-coupe ?
+OK P110 en on8.2 mesh-envoie ? "SOS"
+OK P110 en on9.0 ondes adulte
+OK P110 en on9.1 ondes noeud
+OK P110 en on10.0 ondes ecoute
+OK P110 en on10.1 ondes avions
+OK P110 en on10.3 grep -o '"temperature_C": [-0-9.]*' capteurs_exemple.json
+OK P110 en on10.4 ondes anonyme
+OK P1.10 en : 268 refus, 42 annulations, 46 reprises, récompense unique
+OK P111 en ob1.0 observatoire mission
+OK P111 en ob1.2 assistant mission_floue.txt
+OK P111 en ob1.3 echo "?" > mission.txt
+OK P111 en ob1.4 assistant mission.txt > rapport.txt
+OK P111 en ob2.0 observatoire verifier
+OK P111 en ob2.1 assistant mission_tri.txt > tri.txt
+OK P111 en ob2.2 wc -l creatures.txt tri.txt
+OK P111 en ob2.3 sort creatures.txt | diff - tri.txt
+OK P111 en ob2.4 sh test.sh
+OK P111 en ob2.5 observatoire oubli ?
+OK P111 en ob2.6 sort creatures.txt > tri.txt && sh test.sh
+OK P111 en ob3.0 observatoire secrets
+OK P111 en ob3.1 grep -n CLE config_partagee.txt
+OK P111 en ob3.2 sed -i '/CLE_API/d' config_partagee.txt
+OK P111 en ob3.3 echo "CLE_API=exemple-pas-une-vraie-cle" > .env
+OK P111 en ob3.4 chmod 600 .env
+OK P111 en ob3.5 echo .env >> .gitignore
+OK P111 en ob3.6 export CLE_API=exemple-pas-une-vraie-cle && echo ${#CLE_API}
+OK P111 en ob4.0 observatoire agent
+OK P111 en ob4.1 agent lance
+OK P111 en ob4.3 diff .avant/a_nourrir.txt a_nourrir.txt
+OK P111 en ob4.4 agent refuse ?
+OK P111 en ob4.5 agent valide
+OK P111 en ob4.6 agent boucle
+OK P111 en ob4.7 agent stop
+OK P111 en ob5.0 observatoire apprendre
+OK P111 en ob5.1 head -5 exemples.txt
+OK P111 en ob5.2 cut -d ' ' -f 4 exemples.txt | sort | uniq -c
+OK P111 en ob5.3 devine-type apprends exemples.txt
+OK P111 en ob5.5 devine-type teste nouvelle.txt
+OK P111 en ob5.6 observatoire piege ?
+OK P111 en ob6.0 observatoire biais
+OK P111 en ob6.1 cut -d ' ' -f 3 volcan.txt | sort | uniq -c
+OK P111 en ob6.2 cut -d ' ' -f 4 volcan.txt | sort | uniq -c
+OK P111 en ob6.3 devine-type apprends volcan.txt
+OK P111 en ob6.4 devine-type teste autres.txt
+OK P111 en ob6.5 observatoire biais ?
+OK P111 en ob6.6 devine-type apprends exemples.txt
+OK P111 en ob6.7 devine-type teste autres.txt
+OK P111 en ob7.0 observatoire mots
+OK P111 en ob7.1 tr ' ' '\n' < histoire.txt | sort | uniq -c | sort -rn | head -5
+OK P111 en ob7.2 tr ' ' '\n' < histoire.txt > mots.txt
+OK P111 en ob7.3 tail -n +2 mots.txt | paste -d ' ' mots.txt - | sort | uniq -c | sort -rn | head -5
+OK P111 en ob7.4 devine-mot suite ?
+OK P111 en ob7.5 devine-mot phrase ?
+OK P111 en ob7.6 observatoire perroquet ? ? ?
+OK P111 en ob8.0 observatoire esprit
+OK P111 en ob8.1 assistant questions
+OK P111 en ob8.2 wc -l exemples.txt
+OK P111 en ob8.3 echo $((17 % 5))
+OK P111 en ob8.4 explique rm
+OK P111 en ob8.5 assistant fausses ? ?
+OK P111 en ob8.6 observatoire confier
+OK P111 en ob8.7 observatoire confier ? ? ? ? ? ?
+OK P111 en ob8.8 observatoire nuances
+OK P111 en ob8.9 observatoire nuances ? ? ? ? ?
+OK P111 en ob9.0 observatoire equipe
+OK P111 en ob9.1 observatoire decoupe ? ? ?
+OK P111 en ob9.2 observatoire consigne ?
+OK P111 en ob9.3 agent equipe
+OK P111 en ob9.4 agent stop
+OK P111 en ob9.5 ls copies | wc -l
+OK P111 en ob9.7 agent refuse ?
+OK P111 en ob9.8 diff invites.txt liste.txt
+OK P111 en ob9.9 sh tests.sh
+OK P111 en ob9.10 wc -l < liste.txt > compte.txt
+OK P111 en ob9.11 sh tests.sh
+OK P111 en ob9.12 agent bilan
+OK P1.11 en : 426 refus, 68 annulations, 76 reprises, 15 trajets, 5 échecs attendus, récompense unique
+OK P112 en tp1.0 temps album
+OK P112 en tp1.1 git init -b main album
+OK P112 en tp1.3 git config user.name "Apprenti du Temps"
+OK P112 en tp1.4 git config user.email "apprenti@temps.invalid"
+OK P112 en tp1.5 echo "Jour 1" > chronique.txt
+OK P112 en tp1.6 git status
+OK P112 en tp1.7 git add chronique.txt
+OK P112 en tp1.8 git commit -m "Jour 1"
+OK P112 en tp2.0 temps grimoire
+OK P112 en tp2.2 git log --oneline
+OK P112 en tp2.3 echo "gribouillis" >> grimoire.txt
+OK P112 en tp2.4 git diff
+OK P112 en tp2.5 git restore grimoire.txt
+OK P112 en tp2.6 git log --oneline -S secret
+OK P112 en tp2.7 git show ?
+OK P112 en tp2.8 temps perdu ?
+OK P112 en tp2.9 git checkout ?~1 -- grimoire.txt
+OK P112 en tp2.10 git commit -am "Retrouve la formule secrete"
+OK P112 en tp3.0 temps branches
+OK P112 en tp3.1 git switch -c reve
+OK P112 en tp3.2 echo "Jour 2 : un reve" >> chronique.txt
+OK P112 en tp3.3 git commit -am "Le reve"
+OK P112 en tp3.4 git switch main
+OK P112 en tp3.5 echo "Jour 2 : une balade" >> chronique.txt
+OK P112 en tp3.6 git commit -am "La balade"
+OK P112 en tp3.7 git merge reve
+OK P112 en tp3.9 sed -i '/^[<=>]\{7\}/d' chronique.txt
+OK P112 en tp3.10 git commit -am "Reunit les deux histoires"
+OK P112 en tp3.11 git log --oneline --graph
+OK P112 en tp4.0 temps partage
+OK P112 en tp4.1 git clone . ../copie_de_mon_ami
+OK P112 en tp4.2 temps ami
+OK P112 en tp4.3 git log --oneline
+OK P112 en tp4.4 git pull ../copie_de_mon_ami
+OK P112 en tp4.5 echo "*.tmp" > .gitignore
+OK P112 en tp4.7 git status
+OK P112 en tp4.8 cd ../copie_de_mon_ami
+OK P112 en tp4.9 git remote -v
+OK P112 en tp4.10 temps bateau
+OK P112 en tp5.0 temps empreintes
+OK P112 en tp5.2 git hash-object mot.txt
+OK P112 en tp5.3 printf 'blob 6\0temps\n' | sha1sum
+OK P112 en tp5.4 echo "Temps" > mot.txt
+OK P112 en tp5.5 git hash-object mot.txt
+OK P112 en tp5.6 cd ../album
+OK P112 en tp5.7 git cat-file -p HEAD
+OK P112 en tp5.8 cd ../empreintes
+OK P112 en tp5.9 find . -type f -newer repere.txt
+OK P112 en tp5.10 temps bilan
+OK P1.12 en : 306 refus, 47 annulations, 57 reprises, 3 trajets, récompense unique
+OK P113 en gu1.0 guilde libertes
+OK P113 en gu1.1 guilde libertes ? ? ? ?
+OK P113 en gu1.3 guilde licence ?
+OK P113 en gu1.4 guilde gratuit
+OK P113 en gu1.5 guilde gratuit ? ? ? ?
+OK P113 en gu1.6 guilde licence terminagotchi
+OK P113 en gu2.0 guilde depot
+OK P113 en gu2.1 guilde copie
+OK P113 en gu2.2 ls -R code_du_jeu
+OK P113 en gu2.3 grep -rl "faim" code_du_jeu/pc/tg
+OK P113 en gu2.4 grep -rn "def etat_de" code_du_jeu/pc/tg
+OK P113 en gu2.5 guilde faim ?
+OK P113 en gu2.6 head -40 code_du_jeu/pc/tg/satiete.py
+OK P113 en gu2.7 head code_du_jeu/LICENSE
+OK P113 en gu3.0 guilde compiler
+OK P113 en gu3.2 guilde gcc
+OK P113 en gu4.0 guilde contribution
+OK P113 en gu4.2 sed -i 's/?/?/' langues/fr.txt
+OK P113 en gu4.3 diff .origine/fr.txt langues/fr.txt
+OK P113 en gu4.4 guilde fusion
+OK P113 en gu5.0 guilde piece
+OK P113 en gu5.2 guilde trou ? ?
+OK P113 en gu5.3 guilde volume ?
+OK P113 en gu5.4 guilde stl
+OK P113 en gu5.5 head -3 porte_cle.stl
+OK P113 en gu6.0 guilde sauver
+OK P113 en gu6.1 guilde cle
+OK P113 en gu6.2 sha256sum image_linux_exemple.iso
+OK P113 en gu6.3 sha256sum -c image_linux_exemple.iso.sha256
+OK P113 en gu6.4 guilde disques
+OK P113 en gu6.5 guilde disque ?
+OK P113 en gu6.6 dd if=image_linux_exemple.iso of=cle_usb.img bs=64k
+OK P113 en gu6.7 sha256sum image_linux_exemple.iso cle_usb.img
+OK P113 en gu6.8 guilde certificat
+OK P1.13 en : 245 refus, 38 annulations, 45 reprises, 5 trajets, récompense unique
+OK P114 en ct5.0 controle reveils
+OK P114 en ct5.2 controle cron "? ? ? ? ?"
+OK P114 en ct5.3 echo "*/15 * * * * echo RONDE >> ronde.log" >> reveils.crontab
+OK P114 en ct5.4 controle reveils
+OK P114 en ct6.1 controle distribution ?
+OK P114 en ct6.2 controle familles
+OK P114 en ct6.3 controle familles ? ? ? ? ?
+OK P114 en ct6.4 controle installer
+OK P114 en ct6.5 controle magasin
+OK P114 en ct6.6 controle services
+OK P114 en ct6.7 controle useradd ?
+OK P114 en ct6.8 tail -2 equipage.txt
+OK P114 en ct8.0 controle colis
+OK P114 en ct8.1 controle dependances
+OK P114 en ct8.2 controle construire ? ? ? ?
+OK P114 en ct8.3 controle depots
+OK P114 en ct8.4 controle formats
+OK P114 en ct8.5 controle conteneurs
+OK P114 en ct8.7 controle rayons ? ? ? ? ?
+OK P114 en ct7.0 controle alerte
+OK P114 en ct7.1 controle ps
+OK P114 en ct7.3 controle tableau
+OK P1.14 en : 174 refus, 26 annulations, 28 reprises, récompense unique
+OK P115 en sm7.0 machines adulte
+OK P115 en sm7.1 machines conteneur
+OK P115 en sm7.2 machines vm
+OK P115 en sm8.1 du -sh .
+OK P115 en sm8.2 machines ferme
+OK P115 en sm8.3 machines energie
+OK P115 en sm9.1 tar czf sauvegarde.tar.gz collection.txt
+OK P115 en sm9.2 sha256sum sauvegarde.tar.gz > sauvegarde.sha256
+OK P115 en sm9.3 cp sauvegarde.tar.gz sauvegarde.sha256 ferme/disque_2/
+OK P115 en sm9.4 cp sauvegarde.tar.gz sauvegarde.sha256 ferme/loin/
+OK P115 en sm9.5 machines panne
+OK P115 en sm9.7 sha256sum -c sauvegarde.sha256
+OK P115 en sm9.8 tar xzf sauvegarde.tar.gz -C ../..
+OK P115 en sm10.0 machines monte
+OK P115 en sm10.1 machines monte ? ? ? ? ? ?
+OK P115 en sm10.2 machines demarre
+OK P115 en sm10.3 machines drapeau ?
+OK P1.15 en : 120 refus, 18 annulations, 20 reprises, restauration fidèle, récompense unique
+OK P116 en som1.0 sommet fragile
+OK P116 en som1.2 sh fragile.sh "carnet de bord.txt"
+OK P116 en som1.3 echo $?
+OK P116 en som1.4 sed -i '2i set -euo pipefail' fragile.sh
+OK P116 en som1.5 sh fragile.sh "carnet de bord.txt"; echo $?
+OK P116 en som1.6 sed -i 's/cp $carnet/cp "$carnet"/' fragile.sh
+OK P116 en som1.7 sh fragile.sh
+OK P116 en som1.8 sh fragile.sh "carnet de bord.txt"
+OK P116 en som2.0 sommet bivouac
+OK P116 en som2.1 sh sale.sh
+OK P116 en som2.2 ls brouillon.*
+OK P116 en som2.4 sh bivouac.sh -n 3
+OK P116 en som2.5 ls brouillon.* | wc -l
+OK P116 en som2.6 sh bivouac.sh -x
+OK P116 en som2.7 rm brouillon.*
+OK P1.16 en : 103 refus, 15 annulations, 20 reprises, coffre et sac conservés, sans piolet
+OK P117 en som3.0 sommet journal
+OK P117 en som3.1 head -5 journal.log
+OK P117 en som3.2 grep -E '^[0-9]{4}-[0-9]{2}-[0-9]{2}' journal.log | wc -l
+OK P117 en som3.3 grep -oE '[0-9]{4}-[0-9]{2}-[0-9]{2}' journal.log | sort -u | wc -l
+OK P117 en som3.4 sommet dates ?
+OK P117 en som3.5 grep -cE 'ALERTE|ERREUR' journal.log
+OK P117 en som3.6 grep -E '^[0-9-]{10} \[(ALERTE|ERREUR)\]' journal.log > alertes.txt
+OK P117 en som3.7 sommet alertes ?
+OK P117 en som3.8 sed -E 's/^([0-9]{4})-([0-9]{2})-([0-9]{2})/\3\/\2\/\1/' alertes.txt
+OK P117 en som4.0 sommet eboulis
+OK P117 en som4.1 find eboulis -type f
+OK P117 en som4.2 find eboulis -type f | xargs wc -c
+OK P117 en som4.3 find eboulis -type f -print0 | xargs -0 wc -c | sort -nr | head -6
+OK P117 en som4.4 sommet lourd ?
+OK P117 en som4.5 echo "pierres : $(find eboulis -type f | wc -l)"
+OK P1.17 en : 100 refus, 15 annulations, 15 reprises, journal intact, classement en octets, sans piolet
+OK P118 en som5.0 sommet casse
+OK P118 en som5.1 sh -n casse.sh
+OK P118 en som5.2 sommet ligne ?
+OK P118 en som5.3 sed -i '6s/$/; then/' casse.sh
+OK P118 en som5.4 sh -n casse.sh && sh casse.sh
+OK P118 en som5.5 sh boucle.sh
+OK P118 en som5.6 sh -x boucle.sh
+OK P118 en som5.7 sommet bug ?
+OK P118 en som5.8 sed -i 's/totl=/total=/' boucle.sh && sh boucle.sh
+OK P118 en som5.9 sommet strace
+OK P118 en som6.0 sommet boussole
+OK P118 en som6.1 sh boussole.sh --help
+OK P118 en som6.2 sh boussole.sh -c ? -p ?
+OK P118 en som6.3 sommet arrivee ?
+OK P118 en som6.4 grep --help | grep -- '-o'
+OK P1.18 en : 101 refus, 15 annulations, 15 reprises, deux corrections et arrivée conservées, sans piolet
+OK P119 en som7.0 sommet ctf
+OK P119 en som7.1 grep -oE 'fragment1=[a-z]+' ctf/registre.log
+OK P119 en som7.2 find ctf -name '*.frag' -print0 | xargs -0 cat
+OK P119 en som7.3 sh ctf/porte.sh --help
+OK P119 en som7.4 sh ctf/porte.sh -k ?
+OK P119 en som7.5 sommet drapeau ?
+OK P119 en som7.6 sommet defi
+OK P119 en som7.7 badges grades
+OK P119 en som7.8 sommet records
+OK P1.19 en : 63 refus, 9 annulations, 9 reprises, 6 actions, 3 défis locaux, piolet unique
+OK P120 en tour0.1 ping -c 3 example.com
+OK P120 en tour1.1 web example.com
+OK P120 en telephone0.0 lampe on
+OK P120 en telephone0.1 lampe off
+OK P120 en telephone0.2 vibre 300
+OK P120 en telephone0.3 batterie
+OK P120 en telephone1.0 applis
+OK P120 en telephone1.1 ouvre parametres
+OK P120 en telephone1.2 web wikipedia.org
+OK P120 en telephone1.3 carte tour eiffel
+OK P120 en telephone2.0 dis bonjour
+OK P120 en telephone2.1 partage coucou
+OK P120 en telephone2.2 sms Pixou coucou
+OK P1.20 en : 100 refus, 13 annulations, 16 reprises, télescope et antenne uniques
+OK P121 en cr1.0 echo bonjour | base64
+OK P121 en cr1.1 base64 -d messages/message_1.txt
+OK P121 en cr1.2 xxd -r -p messages/message_2.txt
+OK P121 en cr1.3 crypte demasque
+OK P1.21 en : 38 refus, 4 annulations, 7 reprises, cinq cartes intactes, arrêt avant cr2
+OK P122 en cit10.1 openssl enc -aes-256-cbc -pbkdf2 -in lettre.txt -out lettre.enc -pass pass:licorne-violette-exemple
+OK P122 en cit10.2 openssl enc -d -aes-256-cbc -pbkdf2 -in lettre.enc -pass pass:mauvaise-cle
+OK P122 en cit10.3 openssl enc -d -aes-256-cbc -pbkdf2 -in lettre.enc -pass pass:licorne-violette-exemple
+OK P122 en cit11.0 diff vraie_lettre.txt lettre_du_facteur.txt
+OK P122 en cit11.1 curl -s http://localhost:8042/courrier
+OK P122 en cit11.2 citadelle facteur
+OK P122 en cit11.3 citadelle facteur ? ? ?
+OK P1.22 en : 53 refus, 7 annulations, 8 reprises, courrier fictif, arrêt avant cit12
+OK P123 en cit12.0 wc -l mots.txt
+OK P123 en cit12.1 shuf -n 4 mots.txt
+OK P123 en cit12.2 citadelle force
+OK P1.23 en : 26 refus, 3 annulations, 3 reprises, 128 mots, tirage stable, arrêt avant cit13
+OK P124 en cit13.0 citadelle boites
+OK P124 en cit13.2 grep -r "TG{" boites/enumeration
+OK P124 en cit13.3 citadelle drapeau ?
+OK P124 en cit13.4 chmod o-rwx boites/enumeration/.cave_oubliee
+OK P124 en cit13.5 citadelle inspecteur enumeration
+OK P124 en cit14.1 find boites/droits -perm -o+w
+OK P124 en cit14.2 grep -r "TG{" boites/droits
+OK P124 en cit14.3 citadelle drapeau ?
+OK P124 en cit14.4 chmod o-rwx boites/droits/*
+OK P124 en cit14.5 citadelle inspecteur droits
+OK P124 en cit15.1 grep -r mot_de_passe boites/secrets
+OK P124 en cit15.2 citadelle drapeau ?
+OK P124 en cit15.3 rm boites/secrets/.historique_fictif
+OK P124 en cit15.4 citadelle rotation secrets
+OK P124 en cit15.5 citadelle inspecteur secrets
+OK P1.24 en : 120 refus, 18 annulations, 21 reprises, trois boîtes, arrêt avant cit16
+OK P125 en cit16.1 citadelle vague
+OK P1.25 en : 59 refus, 8 annulations, 8 reprises, tableau vert et récompense unique
+OK P126 en cr2.0 crypte avance
+OK P126 en cr2.1 crypte recule
+OK P126 en cr2.2 crypte demi
+OK P126 en cr2.3 crypte fresque
+OK P126 en cr2.4 crypte etoiles ?
+OK P126 en cr3.0 crypte empreinte 1
+OK P126 en cr3.1 crypte empreinte 2
+OK P126 en cr3.2 crypte compare
+OK P126 en cr3.3 crypte sceau ?
+OK P1.26 en : 62 refus, 9 annulations, 9 reprises, cinq cartes intactes, arrêt avant cr4
+OK P127 en cr4.0 crypte secret ?
+OK P127 en cr4.1 crypte pression ?
+OK P127 en cr4.2 crypte aide ?
+OK P127 en cr4.3 crypte alerte ?
+OK P127 en cr5.0 crypte coffre ?
+OK P127 en cr5.1 crypte partage ?
+OK P127 en cr5.2 crypte attente ?
+OK P127 en cr5.3 crypte refus ?
+OK P127 en cr6.0 crypte dessin ?
+OK P127 en cr6.1 crypte accord ?
+OK P127 en cr6.2 crypte public ?
+OK P127 en cr6.3 crypte retrait ?
+OK P127 en cr6.4 crypte copie ?
+OK P127 en cr6.5 crypte erreur ?
+OK P127 en cr6.6 crypte soutien ?
+OK P1.27 en : 195 refus, 15 annulations, 15 reprises, 12 relectures, arrêt avant cr7
+OK P128 en cr7.0 crypte sac ?
+OK P128 en cr7.1 crypte possible ?
+OK P128 en cr7.2 crypte suite ?
+OK P128 en cr7.3 crypte certain ?
+OK P128 en cr8.0 crypte promesse ?
+OK P128 en cr8.1 crypte preuve ?
+OK P128 en cr9.0 crypte date ?
+OK P128 en cr9.1 crypte source ?
+OK P128 en cr9.2 crypte compte ?
+OK P128 en cr10.0 crypte origine ?
+OK P128 en cr10.1 crypte citation ?
+OK P128 en cr10.2 crypte contexte ?
+OK P128 en cr10.3 crypte omission ?
+OK P128 en cr10.4 crypte rumeur ?
+OK P128 en cr10.5 crypte correction ?
+OK P128 en cr10.6 crypte nuance ?
+OK P128 en cr11.0 crypte temoins ?
+OK P128 en cr11.1 crypte doublon ?
+OK P128 en cr11.2 crypte ecart ?
+OK P128 en cr11.3 crypte bilan ?
+OK P1.28 en : 260 refus, 20 annulations, 20 reprises, 15 relectures, arrêt avant cr12
+OK parcours : t0, reveil1, racine, nid0, debarras, nid1, secrets, biblio0, biblio1, tuyaux0, tuyaux1, port0, port1, port2, port3, port4, port5, grenier0, t4, cave0, t3, gardien, port6, port7, port8, port9, port10, port11, machines0, systeme1, systeme2, dortoir0, dortoir1, sm0, sm1, sm2, sm3, sm4, sm5, sm6, ct0, ct1, ct2, ct3, ct4, coeur0, coeur1, coeur2, cit0, cit1, cit2, cit3, cit4, cit5, dn0, dn1, dn2, atelier0, scripts0, scripts1, scripts2, createur0, createur1, createur2, dn3, dn4, dn5, dn6, cit6, cit7, cit8, cit9, fo0, fo1, fo2, fo3, fo4, fo5, fo6, fo7, at0, at1, at2, at3, at4, at5, at6, at7, on0, on1, on2, on3, on4, on5, on6, on7, on8, on9, on10, ob0, ob1, ob2, ob3, ob4, ob5, ob6, ob7, ob8, ob9, tp0, tp1, tp2, tp3, tp4, tp5, gu0, gu1, gu2, gu3, gu4, gu5, gu6, ct5, ct6, ct8, ct7, sm7, sm8, sm9, sm10, som0, som1, som2, som3, som4, som5, som6, som7, tour0, tour1, telephone0, telephone1, telephone2, cr0, cr1, cit10, cit11, cit12, cit13, cit14, cit15, cit16, cr2, cr3, cr4, cr5, cr6, cr7, cr8, cr9, cr10, cr11
+Profil de test fr
+Profil de test en
