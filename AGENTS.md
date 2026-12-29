@@ -1,5 +1,7 @@
 # AGENTS.md — Termina (dépôt terminagotchi)
 
+**Entrée de reprise Android** — Lire [PROGRESSION.md](PROGRESSION.md) puis travailler dans `p130/source` sur `handoff/latest`. Les commandes historiques de la racine ne ciblent pas ce candidat.
+
 Aventure éducative pixel art de culture numérique, destinée notamment aux enfants. Le projet reste libre/gratuit, hors ligne, sans publicité/achats ni mécanismes punitifs ; compte facultatif créé par parent, classe locale. Conserver l'Arbre-Racine, les illustrations de référence et le premier parcours pédagogique. Lire `CLAUDE.md`, `CONTRIBUTING.md`, `docs/programme.md`, `docs/plan_de_bataille.md` et les documents ciblés. L'ancienne consigne de fusion automatique dans main est remplacée par validation explicite et travail sur branche/candidat privé.
 
 ## Reprise au 28 décembre 2026 — état vérifiable dans Git
@@ -100,3 +102,9 @@ Adaptation du [guide de workflow cinématique](https://github.com/cth9191/cpp-mo
 Méthode documentée, pas encore appliquée ni validée ici. Pas d'installation du kit d'origine, de dépendance supplémentaire du jeu, de changement de main ni de publication.
 
 **Application à Termina :** préserver le pixel art officiel, la lisibilité et le rythme pédagogique. Éviter les coupes, flashs ou effets qui distraient de l'apprentissage. Les vidéos ne remplacent pas le terminal interactif, l'accessibilité des leçons ni le test de progression réel.
+
+## Passation du 29 décembre 2026 UTC
+
+Branche handoff/latest, base 1b1403738db32471d72113e956947414f7f45dd5, source récupérable f3e5bff872c213472a7f6ee9606e952fda209373. P1.30 reste le seul essai livré. Instantané Android, ressources, références de test et contrôles restaurés dans p130. Voir [PROGRESSION.md](PROGRESSION.md) pour les empreintes, commandes et résultats à froid. Aucun essai physique effectué. Prochain P0 sur appareil isolé, reprise et isolation du terminal. Décision de signature et migration en attente.
+
+Après chaque amélioration autonome testée, actualiser la passation, committer et pousser sans fusion dans main. Vérifier la branche distante et le point d’essai privé avant toute annonce de livraison. Un défaut indépendant ne doit pas retarder une tranche qui satisfait ses propres contrôles. Ne jamais publier les accès privés.
